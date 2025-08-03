@@ -1,0 +1,620 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>EduHighMySql4WS</name>
+    </assembly>
+    <members>
+        <member name="T:EduHighMySql4WS.ServiceReferenceav_user.clsav_user">
+            <remarks/>
+        </member>
+        <member name="T:EduHighMySql4WS.ServiceReferenceav_user.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.sessionid">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.userid">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.username">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.password">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.orgid">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.departid">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.callnumber">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.postcode">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.address">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.phone">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.email">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.useflag">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.anonymous">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.gender">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.birthday">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.question">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.answer">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.photo">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.photoupdatecount">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.idcard">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.mobile">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.edutypeid">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.adminflag">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.feeadminflag">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.feeloginflag">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.jobid">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.rankid">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.friendconfirm">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.public_secret">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.cancreateconference">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.cancreateavliving">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.cancreateavmonitor">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.feecardnumber">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.remindflag">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.registertime">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_user.lang">
+            <remarks/>
+        </member>
+        <member name="T:EduHighMySql4WS.ServiceReferenceav_user.clsav_userEx">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_userEx.usernameEx">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_user.clsav_userEx.addressEx">
+            <remarks/>
+        </member>
+        <member name="T:EduHighMySql4WS.clsav_userExWS">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:EduHighMySql4WS.clsav_userExWS.Getav_userServiceExSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:EduHighMySql4WS.clsav_userExWS.GetUserNameByUserId(System.String)">
+            <summary>
+            根据用户Id（userid）获取用户名
+            </summary>
+            <param name="strUserId">用户ID</param>
+            <returns>用户名</returns>
+        </member>
+        <member name="M:EduHighMySql4WS.clsav_userExWS.Getav_userObjByUserIdWithObjList(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            </summary>
+            <param name="strUserId">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:EduHighMySql4WS.clsav_userExWS.AddNewav_user(EduHighMySql4WS.ServiceReferenceav_userEx.clsav_userEx)">
+            <summary>
+            添加新的用户
+            </summary>
+            <param name="objav_user">用户对象</param>
+            <param name="strPrjId">工程ID</param>
+            <param name="strRoleId">角色ID</param>
+            <returns>是否成功？</returns>
+        </member>
+        <member name="M:EduHighMySql4WS.clsav_userExWS.AddNewRecordBySql2WsEx(EduHighMySql4WS.ServiceReferenceav_userEx.clsav_userEx)">
+            <summary>
+            
+            </summary>
+            <param name="objav_user"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHighMySql4WS.clsav_userExWS.Getav_userExObjList(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strCondition"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHighMySql4WS.clsav_userExWS.Getav_userExWs(EduHighMySql4WS.ServiceReferenceav_userEx.clsav_userEx@)">
+            <summary>
+            
+            </summary>
+            <param name="objav_user"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHighMySql4WS.clsav_userExWS.GetUserIDLst(System.String)">
+            <summary>
+            根据用户Id（UserId）列表
+            </summary>
+            <param name="strCondtion">条件</param>
+            <returns>用户ID列表</returns>
+        </member>
+        <member name="T:EduHighMySql4WS.clsSysPara">
+            <summary>
+            clsSysPara。
+            </summary>
+        </member>
+        <member name="F:EduHighMySql4WS.clsSysPara.CurrPrjId">
+            <summary>
+            当前工程ID
+            </summary>
+        </member>
+        <member name="F:EduHighMySql4WS.clsSysPara.CurrSelPrjId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHighMySql4WS.clsSysPara.strUserId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHighMySql4WS.clsSysPara.strXMLFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHighMySql4WS.clsSysPara.strXMLFileName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHighMySql4WS.clsSysPara.strXMLDirectory">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHighMySql4WS.clsSysPara.strXmlSpParaFileName">
+            <summary>
+            用于定义SQL存储过程的XML文件名称
+            </summary>
+        </member>
+        <member name="F:EduHighMySql4WS.clsSysPara.ConfigFileName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHighMySql4WS.clsSysPara.strXmlDataSourceFileName">
+            <summary>
+            Xml数据源
+            </summary>
+        </member>
+        <member name="F:EduHighMySql4WS.clsSysPara.bolIsUseXmlDataSource">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHighMySql4WS.clsSysPara.strConnectStrName">
+            连接串名称
+        </member>
+        <member name="F:EduHighMySql4WS.clsSysPara.bolIsUseConnectStrName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHighMySql4WS.clsSysPara.TempWebFolder">
+            <summary>
+            临时文件目录FOR WEB
+            </summary>
+        </member>
+        <member name="F:EduHighMySql4WS.clsSysPara.TempFileFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHighMySql4WS.clsSysPara.UpLoadFilesWebFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHighMySql4WS.clsSysPara.UpLoadFilesFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHighMySql4WS.clsSysPara.DownLoadFilesWebFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHighMySql4WS.clsSysPara.DownLoadFilesFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHighMySql4WS.clsSysPara.FileSvrFileName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHighMySql4WS.clsSysPara.ErrorPage">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHighMySql4WS.clsSysPara.SuccessPage">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHighMySql4WS.clsSysPara.strCurrIPAddressAndPort">
+            <summary>
+            当前机器的IPAddress
+            </summary>
+        </member>
+        <member name="F:EduHighMySql4WS.clsSysPara.strCurrIPAddressAndPort_Local">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHighMySql4WS.clsSysPara.strCurrPrx">
+            <summary>
+            当前机器的端口号
+            </summary>
+        </member>
+        <member name="F:EduHighMySql4WS.clsSysPara.bolIsLocalHost">
+            <summary>
+            是否本机调试状态
+            </summary>
+        </member>
+        <member name="T:EduHighMySql4WS.clsav_userWS">
+            <summary>
+            用户(av_user)
+            </summary>
+        </member>
+        <member name="M:EduHighMySql4WS.clsav_userWS.Getav_userServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:EduHighMySql4WS.clsav_userWS.#ctor">
+            <summary>
+            构造函数
+            </summary>
+        </member>
+        <member name="M:EduHighMySql4WS.clsav_userWS.GetDataTable_av_userWs(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strWhereCond"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHighMySql4WS.clsav_userWS.Getav_userWs(EduHighMySql4WS.ServiceReferenceav_user.clsav_user@)">
+            <summary>
+            
+            </summary>
+            <param name="objav_user"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHighMySql4WS.clsav_userWS.Getav_userObjList(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strCondition"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHighMySql4WS.clsav_userWS.DelRecordWs(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strUserId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHighMySql4WS.clsav_userWS.Delav_usersWs(System.Collections.ArrayList)">
+            <summary>
+            
+            </summary>
+            <param name="arrStdId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHighMySql4WS.clsav_userWS.AddNewRecordBySql2Ws(EduHighMySql4WS.ServiceReferenceav_user.clsav_user)">
+            <summary>
+            
+            </summary>
+            <param name="objav_user"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHighMySql4WS.clsav_userWS.UpdateBySql2Ws(EduHighMySql4WS.ServiceReferenceav_user.clsav_user)">
+            <summary>
+            
+            </summary>
+            <param name="objav_user"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHighMySql4WS.clsav_userWS.IsExistRecordWs(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strCondition"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHighMySql4WS.clsav_userWS.IsExistWs(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strUserId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHighMySql4WS.clsav_userWS.Getav_userWs(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strUserId"></param>
+            <returns></returns>
+        </member>
+        <member name="T:EduHighMySql4WS.ServiceReferenceav_conference.clsav_conference">
+            <remarks/>
+        </member>
+        <member name="T:EduHighMySql4WS.ServiceReferenceav_conference.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conference.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conference.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conference.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conference.clsav_conference.conferenceid">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conference.clsav_conference.conferencename">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conference.clsav_conference.conferencetopic">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conference.clsav_conference.conferencetype">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conference.clsav_conference.anonymous">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conference.clsav_conference.needpassword">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conference.clsav_conference.password">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conference.clsav_conference.masteruserid">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conference.clsav_conference.checkdog">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conference.clsav_conference.logofconferenceid">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conference.clsav_conference.activate">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conference.clsav_conference.template">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conference.clsav_conference.maxemcee">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conference.clsav_conference.maxattendee">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conference.clsav_conference.maxauditor">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conference.clsav_conference.multicastipaddress">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conference.clsav_conference.multicastport">
+            <remarks/>
+        </member>
+        <member name="T:EduHighMySql4WS.ServiceReferenceav_conferenceEx.clsav_conferenceEx">
+            <remarks/>
+        </member>
+        <member name="T:EduHighMySql4WS.ServiceReferenceav_conferenceEx.clsav_conference">
+            <remarks/>
+        </member>
+        <member name="T:EduHighMySql4WS.ServiceReferenceav_conferenceEx.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conferenceEx.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conferenceEx.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conferenceEx.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conferenceEx.clsav_conference.conferenceid">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conferenceEx.clsav_conference.conferencename">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conferenceEx.clsav_conference.conferencetopic">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conferenceEx.clsav_conference.conferencetype">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conferenceEx.clsav_conference.anonymous">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conferenceEx.clsav_conference.needpassword">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conferenceEx.clsav_conference.password">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conferenceEx.clsav_conference.masteruserid">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conferenceEx.clsav_conference.checkdog">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conferenceEx.clsav_conference.logofconferenceid">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conferenceEx.clsav_conference.activate">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conferenceEx.clsav_conference.template">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conferenceEx.clsav_conference.maxemcee">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conferenceEx.clsav_conference.maxattendee">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conferenceEx.clsav_conference.maxauditor">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conferenceEx.clsav_conference.multicastipaddress">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conferenceEx.clsav_conference.multicastport">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_conferenceEx.clsav_conferenceEx.conferencenameEx">
+            <remarks/>
+        </member>
+        <member name="T:EduHighMySql4WS.clsav_conferenceExWS">
+            <summary>
+            会议表(av_conferenceEx)
+            </summary>
+        </member>
+        <member name="M:EduHighMySql4WS.clsav_conferenceExWS.Getav_conferenceExServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:EduHighMySql4WS.clsav_conferenceExWS.#ctor">
+            <summary>
+            构造函数
+            </summary>
+        </member>
+        <member name="M:EduHighMySql4WS.clsav_conferenceExWS.GetDataTable_av_conferenceExWs(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strWhereCond"></param>
+            <returns></returns>
+        </member>
+        <member name="T:EduHighMySql4WS.clsav_memberofconferenceWS">
+            <summary>
+            会议人员(av_memberofconference)
+            </summary>
+        </member>
+        <member name="M:EduHighMySql4WS.clsav_memberofconferenceWS.Getav_memberofconferenceServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:EduHighMySql4WS.clsav_memberofconferenceWS.#ctor">
+            <summary>
+            构造函数
+            </summary>
+        </member>
+        <member name="T:EduHighMySql4WS.ServiceReferenceav_memberofconference.clsav_memberofconference">
+            <remarks/>
+        </member>
+        <member name="T:EduHighMySql4WS.ServiceReferenceav_memberofconference.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_memberofconference.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_memberofconference.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_memberofconference.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_memberofconference.clsav_memberofconference.conferenceid">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_memberofconference.clsav_memberofconference.userid">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_memberofconference.clsav_memberofconference.usertype">
+            <remarks/>
+        </member>
+        <member name="P:EduHighMySql4WS.ServiceReferenceav_memberofconference.clsav_memberofconference.presentflag">
+            <remarks/>
+        </member>
+    </members>
+</doc>

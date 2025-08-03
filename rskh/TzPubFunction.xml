@@ -1,0 +1,2917 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>TzPubFunction</name>
+    </assembly>
+    <members>
+        <member name="T:com.taishsoft.commdb4odbc.clsExcelSQL">
+            <summary>
+            clsExcelSQL 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.commdb4odbc.clsExcelSQL.GetExcelFirstTableName2">
+            <summary>
+            C#中获取Excel文件的第一个表名 
+            Excel文件中第一个表名的缺省值是Sheet1$, 但有时也会被改变为其他名字. 如果需要在C#中使用OleDb读写Excel文件, 就需要知道这个名字是什么. 以下代码就是实现这个功能的:
+            </summary>
+            <param name="excelFileName"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.commdb4odbc.clsExcelSQL.GetExcelTableNameLst2">
+            <summary>
+            C#中获取Excel文件的第一个表名 
+            Excel文件中第一个表名的缺省值是Sheet1$, 但有时也会被改变为其他名字. 如果需要在C#中使用OleDb读写Excel文件, 就需要知道这个名字是什么. 以下代码就是实现这个功能的:
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.commdb4odbc.clsExcelSQL.GetExcelFirstTableName1Bak(System.String)">
+            <summary>
+            C#中获取Excel文件的第一个表名 
+            Excel文件中第一个表名的缺省值是Sheet1$, 但有时也会被改变为其他名字. 如果需要在C#中使用OleDb读写Excel文件, 就需要知道这个名字是什么. 以下代码就是实现这个功能的:
+            </summary>
+            <param name="excelFileName"></param>
+            <returns></returns>
+        </member>
+        <member name="T:com.taishsoft.commexception.clsDbObjException">
+            <summary>
+            clsDbObjException 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.common.clsAggregate">
+            <summary>
+            clsAggregate 的摘要说明。
+            该类专门用处理一些集合方面的函数
+            </summary>
+            <summary>
+            clsAggregate 的摘要说明。
+            该类专门用处理一些集合方面的函数
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.common.clsAggregate.TwoAggrDiff(System.Collections.ArrayList,System.Collections.ArrayList)">
+            <summary>
+            求两个集合的差集
+            </summary>
+            <param name="arrAllSet">母集：是原集合中所有的元素</param>
+            <param name="arrSubSet">是某一子集</param>
+            <returns>母集减去子集得到的差</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsAggregate.UniteTwoAggr(System.Collections.ArrayList@,System.Collections.ArrayList)">
+            <summary>
+            求两个集合的并集
+            </summary>
+            <param name="arrAllSet">母集：是原集合中所有的元素</param>
+            <param name="arrSubSet">是某一子集</param>
+            <returns>母集减去子集得到的差</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsAggregate.IntersectTwoAggr(System.Collections.ArrayList,System.Collections.ArrayList)">
+            <summary>
+            求两个集合的交集
+            </summary>
+            <param name="arrSetA">子集A</param>
+            <param name="arrSetB">子集B</param>
+            <returns>两个子集的交集</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsAggregate.TwoAggrDiff(System.Collections.Generic.List{System.String},System.Collections.Generic.List{System.String})">
+            <summary>
+            求两个集合的差集
+            </summary>
+            <param name="arrAllSet">母集：是原集合中所有的元素</param>
+            <param name="arrSubSet">是某一子集</param>
+            <returns>母集减去子集得到的差</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsAggregate.UniteTwoAggr(System.Collections.Generic.List{System.String}@,System.Collections.Generic.List{System.String})">
+            <summary>
+            求两个集合的并集
+            </summary>
+            <param name="arrAllSet">母集：是原集合中所有的元素</param>
+            <param name="arrSubSet">是某一子集</param>
+            <returns>母集减去子集得到的差</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsAggregate.IntersectTwoAggr(System.Collections.Generic.List{System.String},System.Collections.Generic.List{System.String})">
+            <summary>
+            求两个集合的交集
+            </summary>
+            <param name="arrSetA">子集A</param>
+            <param name="arrSetB">子集B</param>
+            <returns>两个子集的交集</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsApplicatoin.GetAddressIP">
+            <summary>
+            获取当前主机的IP地址
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsApplicatoin.AppPath">
+            <summary>
+            获取当前执行文件所在的路径名称（当前应用程序所在的子目录名称）
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="P:com.taishsoft.common.clsApplicatoin.ApplicationName">
+            <summary>
+            当前应用程序名，需要设置后才能显示
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.common.clsApplicatoin.ExecutablePath">
+            <summary>
+            获取当前执行文件所在的路径名称（当前应用程序所在的子目录名称）
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.common.clsArray.GetSqlInStrByArray(System.Collections.ArrayList,System.Boolean)">
+            <summary>
+            根据列表获取SQL中的IN串
+            </summary>
+            <param name="arrValues">关键字列表</param>
+            <param name="bolIsHaveQuote">是否有引号</param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsArray.GetSqlInStrByArray(System.Collections.Generic.List{System.String},System.Boolean)">
+            <summary>
+            根据列表获取SQL中的IN串
+            </summary>
+            <param name="arrValues">关键字列表</param>
+            <param name="bolIsHaveQuote">是否有引号</param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsArray.GetSqlInStrByArray(System.Collections.Generic.List{System.Int64})">
+            <summary>
+            根据列表获取SQL中的IN串
+            </summary>
+            <param name="arrValues">关键字列表</param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsArray.GetSqlInStrByArray(System.Collections.Generic.List{System.Int32})">
+            <summary>
+            根据列表获取SQL中的IN串
+            </summary>
+            <param name="arrValues">关键字列表</param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsArray.GetSqlInStrByArray(System.Collections.Generic.List{System.Int16})">
+            <summary>
+            根据列表获取SQL中的IN串
+            </summary>
+            <param name="arrValues">关键字列表</param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsArray.Join(System.Collections.ArrayList,System.String)">
+            <summary>
+            把列表拼接成字符串，并可以指定分隔串
+            </summary>
+            <param name="arrValues">关键字列表</param>
+            <param name="strSplitStr">分隔串</param>
+            <returns>组合成的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsArray.CopyTo(System.Collections.Generic.List{System.String})">
+            <summary>
+            把字符串列表转换为ArrayList
+            </summary>
+            <param name="arrString">原字符列表</param>
+            <returns>ArrayList形式的字符列表</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsArray.CopyArrayListToList_String(System.Collections.ArrayList)">
+            <summary>
+            把ArrayList转换为字符串列表(list(string))
+            </summary>
+            <param name="arrString">原ArrayList列表</param>
+            <returns>list(string)形式的字符列表</returns>
+        </member>
+        <member name="T:com.taishsoft.common.clsBoolObj_TrueOrFalse">
+            <summary>
+            Bind_TrueOrFalse 的摘要说明。//
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.common.clsCommonRegular">
+            <summary>
+            正则表达式类的摘要说明
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.common.clsCommonRegular.REGEXP_IS_VALID_EMAIL">
+            <summary>
+            电子邮件校验常量
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.common.clsCommonRegular.REGEXP_IS_VALID_URL">
+            <summary>
+            网址校验常量
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.common.clsCommonRegular.REGEXP_IS_VALID_ZIP">
+            <summary>
+            邮编校验常量
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.common.clsCommonRegular.REGEXP_IS_VALID_SSN">
+            <summary>
+            身份证校验常量
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.common.clsCommonRegular.REGEXP_IS_VALID_INT">
+            <summary>
+            整数校验常量
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.common.clsCommonRegular.REGEXP_IS_DECODE_HTML">
+            <summary>
+            HEML解码校验
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.common.clsCommonRegular.REGEXP_IS_VALID_DEMICAL">
+            <summary>
+            浮点数校验（数值校验常量）
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.common.clsCommonRegular.REGEXP_IS_HTML">
+            <summary>
+            是否是HTML代码
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.common.clsCommonRegular.REGEXP_TEXT">
+            <summary>
+            字符、数字、下划线检验常量
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.common.clsCommonRegular.REGEXP_TEXT_NUM">
+            <summary>
+            数字检验
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.common.clsCommonRegular.REGEXP_TEXT_CHINESE">
+            <summary>
+            汉字
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.common.clsCommonRegular.REGEXP_TEXT_NOT_LETTER_NUM">
+            <summary>
+            非字符数字
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.common.clsCommonRegular.REGEXP_TEXT_CHINESE_LETTER_NUM">
+            <summary>
+            汉字字母
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.common.clsCommonRegular.REGEXP_TEXT_CHINEST_LETTER_NUM_UNDERLINE">
+            <summary>
+            汉字字符数字非下划线
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.common.clsCommonRegular.REGEXP_TEXT_CHINEST_LETTER_NUM_LINE">
+            <summary>
+            汉字字符数字下划线
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.common.clsCommonRegular.IsValidEmail(System.String,System.String@)">
+            <summary>
+            校验给定的值格式与电子邮箱是否相符
+            </summary>
+            <param name="SrcEmail"></param>
+            <param name="Error"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsCommonRegular.IsValidZip(System.String,System.String@)">
+            <summary>
+            校验给定的值格式与邮编是否相符
+            </summary>
+            <param name="SrcZip"></param>
+            <param name="Error"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsCommonRegular.IsValidSSN(System.String,System.String@)">
+            <summary>
+            校验给定的值格式与身份证是否相符
+            </summary>
+            <param name="SrcSSNField"></param>
+            <param name="Error"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsCommonRegular.GetUrlFieldError(System.String)">
+            <summary>
+            判断给定的值格式与URL是否相符
+            </summary>
+            <param name="ErrorField"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsCommonRegular.IsValidDate(System.String,System.String@)">
+            <summary>
+            判断给定的是否为日期类型
+            </summary>
+            <param name="SrcDate">给定的字符串</param>
+            <param name="Error"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsCommonRegular.IsValidNumber(System.String,System.String@)">
+            <summary>
+            判断给定的是否为数值型
+            </summary>
+            <param name="SrcNumber"></param>
+            <param name="Error"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsCommonRegular.ReplaceHTML(System.String)">
+            <summary>
+            去除含有HTML的数据
+            </summary>
+            <param name="SrcHTML"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsCommonRegular.ReplaceDECODEHTML(System.String)">
+            <summary>
+            去除含有HTML的数据
+            </summary>
+            <param name="SrcHTML"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsCommonRegular.CheckStrSQL_strong(System.String)">
+            <summary>
+            校验给定的字符串含有SQL注入-强检查
+            </summary>
+            <param name="strSQLWhere">供检查的源字符串</param>
+            <returns>检查结果，如果有注入就返回TRUE，否则返回FALSE</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsCommonRegular.CheckStrSQL(System.String)">
+            <summary>
+            校验给定的字符串含有SQL注入
+            </summary>
+            <param name="strSQLWhere">供检查的源字符串</param>
+            <returns>检查结果，如果有注入就返回TRUE，否则返回FALSE</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsCommonRegular.GetExcludeStr(System.String)">
+            <summary>
+            获取组装后的排除串。例如：源串“or|delete”,组合后的串：“[Exclude]or|delete[/Exclude]”
+            </summary>
+            <param name="strSource">源串</param>
+            <returns>以组装后排除串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsCommonRegular.CheckStrSQL_Weak(System.String)">
+            <summary>
+            校验给定的字符串含有SQL注入,弱检查，不检查Select
+            </summary>
+            <param name="strSQLWhere">供检查的源字符串</param>
+            <returns>检查结果，如果有注入就返回TRUE，否则返回FALSE</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsCommonRegular.DetailCheckOr(System.String)">
+            <summary>
+            详细检查'or '
+            </summary>
+            <param name="?"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsCommonRegular.CheckStrSQL_Weak(System.String,System.Collections.Generic.List{System.String})">
+            <summary>
+            校验给定的字符串含有SQL注入,弱检查，不检查Select
+            </summary>
+            <param name="strSQLWhere">供检查的源字符串</param>
+            <param name="lstExclude">排除的检查字符串列表</param>
+            <returns>检查结果，如果有注入就返回TRUE，否则返回FALSE</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsCommonRegular.CheckStrScript(System.String)">
+            <summary>
+            校验给定的字符串含有Html脚本注入
+            </summary>
+            <param name="strSQLWhere">供检查的源字符串</param>
+            <returns>检查结果，如果有注入就返回TRUE，否则返回FALSE</returns>
+        </member>
+        <member name="T:com.taishsoft.common.clsDataTypeTrans">
+            <summary>
+            clsDataTypeTrans 的摘要说明。
+            该类主要用于：数据类型转换
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.common.clsDataTypeTrans.FloatToStr(System.Single,System.Int32)">
+            <summary>
+            浮点型-->格式字符串
+            </summary>
+            <param name="fltValue">浮点型值</param>
+            <param name="intPrecision">小数位数</param>
+            <returns></returns>
+        </member>
+        <member name="T:com.taishsoft.common.clsDateTime">
+            <summary>
+            clsDateTime 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.#ctor(System.Int32)">
+            <summary>
+            构造日期
+            </summary>
+            <param name="intYear">年</param>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.#ctor(System.Int32,System.Int32)">
+            <summary>
+            构造日期
+            </summary>
+            <param name="intYear">年</param>
+            <param name="intMonth">月</param>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.#ctor(System.Int32,System.Int32,System.Int32)">
+            <summary>
+            构造日期
+            </summary>
+            <param name="intYear">年</param>
+            <param name="intMonth">月</param>
+            <param name="intDay">日</param>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.GetFirstDayOfMonth(System.DateTime)">
+            <summary>
+            获取当前月的第1天的日期对象
+            </summary>
+            <param name="objDateTime">提供的日期对象</param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.GetFirstRowColDayOfMonth(System.DateTime)">
+            <summary>
+            获取当前月的第1行第1列的日期对象
+            </summary>
+            <param name="objDateTime">提供的日期对象</param>
+            <returns>当前月的第1行第1列的日期对象</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.GetFirstRowColDayOfMonth(System.String)">
+            <summary>
+            获取当前月的第1行第1列的日期对象
+            </summary>
+            <param name="strDateStr8">提供的日期串</param>
+            <returns>当前月的第1行第1列的日期对象</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.GetFirstDayOfWeek(System.DateTime)">
+            <summary>
+            获取当前周的第1天的日期对象
+            </summary>
+            <param name="objDateTime">提供的日期对象</param>
+            <returns>当前周的第1天的日期对象</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.GetFirstDayOfWeek(System.String)">
+            <summary>
+            获取当前周的第1天的日期对象
+            </summary>
+            <param name="strDateStr8">提供的日期串</param>
+            <returns>当前周的第1天的日期对象</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.GetWeekNoByDateObj(System.String)">
+            <summary>
+            获取所给日期的在年中的周序号
+            </summary>
+            <param name="strDateStr8">提供的日期字符串</param>
+            <returns>在当前年的周序号</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.GetWeekNoByCurrDate">
+            <summary>
+            获取当天日期的在年中的周序号
+            </summary>
+            <returns>当天在当前年的周序号</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.GetCurrYear">
+            <summary>
+            获取当前年
+            </summary>
+            <returns>当前年</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.GetWeekNoByDateObj(System.DateTime)">
+            <summary>
+            获取所给日期的在年中的周序号
+            </summary>
+            <param name="objDateTime">提供的日期对象</param>
+            <returns>在当前年的周序号</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.GetFirstDateByWeekNo(System.Int32,System.Int32)">
+            <summary>
+            获取所给周序号的周第1天的日期对象
+            </summary>
+            <param name="intYear">提供的年</param>
+            <param name="intWeekNo">提供的周序号</param>
+            <returns>所给周序号的周第1天日期对象</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.GetDateTimeByDateStr8(System.String)">
+            <summary>
+            根据日期串获取日期对象
+            </summary>
+            <param name="strDateStr8">8位日期串</param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.getTodayStr(System.Int32)">
+            <summary>
+            功能：获取当前日期的字符串
+            日期格式：
+               日期的字符串的格式有三种：
+            	1、YYYYMMDD。	例如20050120
+            	2、YYYY-MM-DD	例如2005-01-20
+            	3、YYYY/MM/DD	例如2005/01/20
+            </summary>
+            <param name="intFormat">日期格式，共有3种，传入参数0,1，2
+            						参数不同，函数返回值就不同，
+            						参见上面的日期格式
+            </param>
+            <returns>返回当前日期的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.getTodayStr2(System.Int32)">
+            <summary>
+            功能：获取当前日期时间的字符串
+            日期格式：
+               日期的字符串的格式有三种：
+            	1、YYYYMMDD。	例如20050120
+            	2、YYYY-MM-DD	例如2005-01-20
+            	3、YYYY/MM/DD	例如2005/01/20
+            </summary>
+            <param name="intFormat">日期格式，共有3种，传入参数0,1，2
+            						参数不同，函数返回值就不同，
+            						参见上面的日期格式
+            </param>
+            <returns>返回当前日期的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.getTodayDateTimeStr(System.Int32)">
+            <summary>
+            功能：获取当前日期时间的字符串
+            日期格式：
+               日期的字符串的格式有三种：
+            	1、YYYYMMDDHHMMSS。	例如20050120
+            	2、YYYY-MM-DD	例如2005-01-20
+            	3、YYYY/MM/DD	例如2005/01/20
+            </summary>
+            <param name="intFormat">日期格式，共有3种，传入参数0,1，2
+            						参数不同，函数返回值就不同，
+            						参见上面的日期格式
+            </param>
+            <returns>返回当前日期的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.getCurrMonth(System.Int32)">
+            <summary>
+            功能：获取当前月的字符串
+            月的格式：
+               月的字符串的格式有三种：
+            	1、YYYYMM。	例如200501
+            	2、YYYY-MM-DD	例如2005-01
+            	3、YYYY/MM/DD	例如2005/01
+            </summary>
+            <param name="intFormat">月的格式，共有3种，传入参数0,1，2
+            						参数不同，函数返回值就不同，
+            						参见上面的月的格式
+            </param>
+            <returns>返回当前月的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.getCurrMonth">
+            <summary>
+            功能：获取当前月的数字
+            </summary>
+            <returns>返回当前月（整型）</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.getCurrTime(System.Int32)">
+            <summary>
+            功能：获取当前时间的字符串
+            日期格式：
+               日期的字符串的格式有三种：
+            	1、HHMMSS。	例如182505
+            	2、HH:MM:SS	例如18:25:05
+            </summary>
+            <param name="intFormat">日期格式，共有2种，传入参数0,1
+            						参数不同，函数返回值就不同，
+            						参见上面的日期格式
+            </param>
+            <returns>返回当前时间的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.IsDate(System.String)">
+            <summary>
+            判断给定字符串是否是日期型数据
+            </summary>
+            <param name="strValue">需要判断的字符串</param>
+            <returns>True/False</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.IsDigit(System.String)">
+            <summary>
+            判断是否是数字
+            </summary>
+            <param name="strValue">需要判断的字符串</param>
+            <returns>True/False</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.IsFloat(System.String)">
+            <summary>
+            判断是否是浮点型数值
+            </summary>
+            <param name="strValue">需要判断的字符串</param>
+            <returns>True/False</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.IsNumeric(System.String)">
+            <summary>
+            判断是否是整型数值
+            </summary>
+            <param name="strValue">需要判断的字符串</param>
+            <returns>True/False</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.GetUpdDateByFile(System.String)">
+            <summary>
+            功能:获取所给文件的最后修改日期
+            </summary>
+            <param name="strFile">所给文件全名</param>
+            <returns>返回的8位日期串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.getDateStr(System.DateTime,System.Int32)">
+            <summary>
+            功能：获取所给标准日期的日期字符串
+            日期格式：
+               日期的字符串的格式有三种：
+            	1、YYYYMMDD。	例如20050120
+            	2、YYYY-MM-DD	例如2005-01-20
+            	3、YYYY/MM/DD	例如2005/01/20
+            </summary>
+            <param name="dtTemp">所给标准日期</param>
+            <param name="intFormat">日期格式,0:8位日期,1:10位横杠日期,2:10位斜杠日期</param>
+            <returns>返回:指定格式的日期串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.ChangeDateToDate8(System.DateTime)">
+            <summary>
+            把所给标准日期转换成8位日期
+            </summary>
+            <param name="dtDate">标准日期</param>
+            <returns>8位日期</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.ChangeDateToDate14(System.DateTime)">
+            <summary>
+            把所给标准日期转换成14位日期时间
+            </summary>
+            <param name="dtDate">标准日期</param>
+            <returns>14位日期时间串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.ChangeDateToDate10(System.String)">
+            <summary>
+            把8位日期转换成带斜杠"/"的函数
+            </summary>
+            <param name="strDate">所给的8位日期</param>
+            <returns>返回的10位斜杠日期</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.ChangeDateToDate10(System.String,System.Int32)">
+            <summary>
+            把8位日期转换成带斜杠"/","-"的函数
+            </summary>
+            <param name="strDate">所给的8位日期</param>
+            <param name="intFormat">日期格式,0:8位日期,1:10位横杠日期,2:10位斜杠日期</param>
+            <returns>返回的10位斜杠日期</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.GetDateStrWithYMD(System.String)">
+            <summary>
+            把8位日期转换成带斜杠"年月日"的函数
+            </summary>
+            <param name="strDate">8位标准的日期串</param>
+            <returns>带有年月日的标准日期串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.GetDateStrWithYMD2(System.String)">
+            <summary>
+            把8位日期转换成带斜杠"年月日"的函数,月日前不带“0”
+            </summary>
+            <param name="strDate">8位标准的日期串</param>
+            <returns>带有年月日的标准日期串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.GetDateStrWithYMD">
+            <summary>
+            把日期转换成带斜杠"年月日"的函数
+            </summary>
+            <returns>带有年月日的标准日期串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.GetDateStr10(System.String)">
+            <summary>
+            把日期转换成带斜杠"/"的函数
+            </summary>
+            <returns>返回的10位斜杠日期</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.getDateStr(System.Int32)">
+            <summary>
+            功能：获取所给标准日期的日期字符串
+            日期格式：
+               日期的字符串的格式有三种：
+            	0、YYYYMMDD。	例如20050120
+            	1、YYYY-MM-DD	例如2005-01-20
+            	2、YYYY/MM/DD	例如2005/01/20
+            	3、DD/MM/YYYY	例如01/20/2005
+            	4、MM/DD/YYYY	例如20/01/2005
+            </summary>
+            <param name="dtTemp">所给标准日期</param>
+            <param name="intFormat">日期格式,0:8位日期,1:10位横杠日期,2:10位斜杠日期</param>
+            <returns>返回:指定格式的日期串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.getDateStr(System.String)">
+            <summary>
+            功能：获取所给标准日期的日期字符串
+            日期格式：
+               日期的字符串的格式有三种：
+            	1、YYYYMMDD。	例如20050120
+            	2、YYYY-MM-DD	例如2005-01-20
+            	3、YYYY/MM/DD	例如2005/01/20
+            	4、DD/MM/YYYY	例如20/01/2005
+            	5、MM/DD/YYYY	例如01/20/2005
+            	6、YYYYMM	    例如200501
+            	7、YYYY年MM月 	例如2005年01月
+            	8、YYYY年M月 	例如2005年1月
+            	9、YYYY年MM月DD日	例如2005年01月20日
+            	10、YYYY年M月D日	例如2005年1月20日
+            </summary>
+            <param name="dtTemp">所给标准日期</param>
+            <param name="intFormat">日期格式,0:8位日期,1:10位横杠日期,2:10位斜杠日期</param>
+            <returns>返回:指定格式的日期串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.getRowColByDate(System.String)">
+            <summary>
+            获取8位日期串的行（Row，整型）列（Col，整型），用Row*10+Col返回
+            </summary>
+            <param name="strDate">8位日期串</param>
+            <returns>行（Row，整型）列（Col，整型），用Row*10+Col返回</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.GetEnglighOrdinalByNum(System.Int32)">
+            <summary>
+            序号数字转换成英文
+            </summary>
+            <param name="intOrdinal">序号数字</param>
+            <returns>转换后的英文</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.getEnglighMonthByNum(System.Int32)">
+            <summary>
+            获取英文月，通过数字得到英文月
+            </summary>
+            <returns>数字月份</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.getEnglighDay_EN">
+            <summary>
+            获取英文日期, 例如： Novermber 15, 1990
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.getBirthDay_EN">
+            <summary>
+            获取英文的出生年月, 例如： 5th Novermber , 1990
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.getBirthDay_EN2">
+            <summary>
+            获取英文的出生年月, 例如： 5th Novermber , 1990
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.CheckYearMonth6(System.String)">
+            <summary>
+            检查6位年月是否正确
+            日期：20140410
+            编写人：潘以锋
+            </summary>
+            <param name="strYearMonth"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.CheckDate8(System.String)">
+            <summary>
+            检查8位日期是否正确
+            日期：20140410
+            编写人：潘以锋
+            </summary>
+            <param name="strDate"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.CheckYear(System.String)">
+            <summary>
+            检查年是否正确
+            日期：20140410
+            编写人：潘以锋
+            </summary>
+            <param name="strYear"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.CheckMonth(System.String)">
+            <summary>
+            检查月是否正确
+            日期：20140410
+            编写人：潘以锋
+            </summary>
+            <param name="strMonth"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.CheckDay(System.String)">
+            <summary>
+            检查日是否正确
+            日期：20140410
+            编写人：潘以锋
+            </summary>
+            <param name="strDay"></param>
+            <returns></returns>
+        </member>
+        <member name="T:com.taishsoft.common.clsLog">
+            <summary>
+            日志类
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.common.clsLog.LogErrorS(System.Exception,System.String)">
+            <summary>
+            处理错误日志的函数
+            </summary>
+            <param name="objException">异常对象</param>
+            <param name="strModuleName">模块名称</param>
+        </member>
+        <member name="M:com.taishsoft.common.clsLog.LogErrorS3(System.String,System.String,System.String,System.String,System.String)">
+            <summary>
+            处理错误日志的函数
+            </summary>
+            <param name="strModuleName">模块名称</param>
+            <param name="strSource">来源</param>
+            <param name="strMessage">错误信息</param>
+            <param name="strStackTrace">跟踪信息</param>
+            <param name="strTargetSite">目标站点</param>
+        </member>
+        <member name="M:com.taishsoft.common.clsLog.LogInfoS1(System.String,System.String,System.String,System.String,System.String,System.Boolean)">
+            <summary>
+            处理提示信息日志的函数
+            </summary>
+            <param name="strModuleName">模块名称</param>
+            <param name="strSource">来源</param>
+            <param name="strMessage">提示信息</param>
+            <param name="strStackTrace">跟踪信息</param>
+            <param name="strTargetSite">目标站点</param>
+        </member>
+        <member name="M:com.taishsoft.common.clsLog.WriteLog(System.String)">
+            <summary>
+            写日志内容
+            </summary>
+            <param name="strLogContent"></param>
+        </member>
+        <member name="M:com.taishsoft.common.clsLog.WriteDebugLog(System.String)">
+            <summary>
+            写日志调试内容
+            姓名：潘以锋
+            日期：2010-10-04
+            </summary>
+            <param name="strLogContent"></param>
+        </member>
+        <member name="P:com.taishsoft.common.clsLog.LogDir">
+            <summary>
+            日志目录名
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.common.clsLog.LogFileName">
+            <summary>
+            日志文件名
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.common.clsLog.LogFullFileName">
+            <summary>
+            日志的完全文件名，包含目录名。
+            姓名：潘以锋
+            日期：2010-10-04
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.combineStr(System.String,System.Int32)">
+            <summary>
+            组装字符串，
+            </summary>
+            <param name="mStr">原来的字符串</param>
+            <param name="count">该字符串的重复次数</param>
+            <returns>组装好的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.combineStrS(System.String,System.Int32)">
+            <summary>
+            组装字符串，
+            </summary>
+            <param name="mStr">原来的字符串</param>
+            <param name="count">该字符串的重复次数</param>
+            <returns>组装好的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.FstUcase(System.String@)">
+            <summary>
+            功能:使给定的字符串首字母大写
+            </summary>
+            <param name="mStr"></param>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.GetBinaryS(System.Int32)">
+            <summary>
+            把一个整型转换成一个二进制的字符串
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.GetSimpleFName(System.String)">
+            <summary>
+            从带有目录的文件名中获取简单的文件名
+            </summary>
+            <param name="strFileName">带有目录的文件名</param>
+            <returns>不带目录的简单的文件名</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.GetSimpleFName_S(System.String)">
+            <summary>
+            从带有目录的文件名中获取简单的文件名
+            </summary>
+            <param name="strFileName">带有目录的文件名</param>
+            <returns>不带目录的简单的文件名</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.GetSimplePath(System.String)">
+            <summary>
+            从多级目录中获取最后一层目录名
+            </summary>
+            <param name="strFileName">带有目录的文件名</param>
+            <returns>不带目录的简单的文件名</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.GetFileExtName(System.String)">
+            <summary>
+            根据文件名，获取该文件的扩展名
+            </summary>
+            <param name="strFileName">给定的文件名</param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.GetPureFileName(System.String)">
+            <summary>
+            根据文件名，获取该文件的去除扩展名的纯粹文件名
+            </summary>
+            <param name="strFileName">给定的文件名</param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.IsDate(System.String)">
+            <summary>
+            判断给定字符串是否是日期型数据
+            </summary>
+            <param name="strValue">需要判断的字符串</param>
+            <returns>True/False</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.IsBoolean(System.String)">
+            <summary>
+            判断给定字符串是否是布尔型数据
+            </summary>
+            <param name="strValue">需要判断的字符串</param>
+            <returns>True/False</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.IsBit(System.String)">
+            <summary>
+            判断给定字符串是否是Bit型数据
+            </summary>
+            <param name="strValue">需要判断的字符串</param>
+            <returns>True/False</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.IsDigit(System.String)">
+            <summary>
+            判断是否是数字
+            </summary>
+            <param name="strValue">需要判断的字符串</param>
+            <returns>True/False</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.IsLetter(System.String)">
+            <summary>
+            判断是否是字母
+            </summary>
+            <param name="strValue">需要判断的字符串</param>
+            <returns>True/False</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.IsFloat(System.String)">
+            <summary>
+            判断是否是浮点型数值
+            </summary>
+            <param name="strValue">需要判断的字符串</param>
+            <returns>True/False</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.IsNumeric(System.String)">
+            <summary>
+            判断是否是整型数值
+            </summary>
+            <param name="strValue">需要判断的字符串</param>
+            <returns>True/False</returns>
+        </member>
+        <!-- 对于成员“M:com.taishsoft.common.clsString.getTodayStr(System.Int32)”忽略有格式错误的 XML 注释 -->
+        <member name="M:com.taishsoft.common.clsString.getCurrMonth(System.Int32)">
+            <summary>
+            功能：获取当前月的字符串
+            月的格式：
+               月的字符串的格式有三种：
+            	1、YYYYMM。	例如200501
+            	2、YYYY-MM-DD	例如2005-01
+            	3、YYYY/MM/DD	例如2005/01
+            	4、YYYY年MM月DD日
+            	5、YYYY年MM月DD日 星期X
+            </summary>
+            <param name="intFormat">月的格式，共有3种，传入参数0,1，2，3,4
+            						参数不同，函数返回值就不同，
+            						参见上面的月的格式
+            </param>
+            <returns>返回当前月的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.getTodayStr_S(System.Int32)">
+            <summary>
+            功能：获取当前日期的字符串
+            日期格式：
+               日期的字符串的格式有三种：
+            	1、YYYYMMDD。	例如20050120
+            	2、YYYY-MM-DD	例如2005-01-20
+            	3、YYYY/MM/DD	例如2005/01/20
+            </summary>
+            <param name="intFormat">日期格式，共有3种，传入参数0,1，2
+            						参数不同，函数返回值就不同，
+            						参见上面的日期格式
+            </param>
+            <returns>返回当前日期的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.getCurrMonth_S(System.Int32)">
+            <summary>
+            功能：获取当前月的字符串
+            月的格式：
+               月的字符串的格式有三种：
+            	1、YYYYMM。	例如200501
+            	2、YYYY-MM-DD	例如2005-01
+            	3、YYYY/MM/DD	例如2005/01
+            </summary>
+            <param name="intFormat">月的格式，共有3种，传入参数0,1，2
+            						参数不同，函数返回值就不同，
+            						参见上面的月的格式
+            </param>
+            <returns>返回当前月的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.ToSBC(System.String)">
+            
+             <summary>
+             转全角的函数(SBC case)
+             </summary>
+             <param name="input">任意字符串</param>
+             <returns>全角字符串</returns>
+            <remarks>
+            全角空格为12288，半角空格为32
+            其他字符半角(33-126)与全角(65281-65374)的对应关系是：均相差65248
+            </remarks>        
+        </member>
+        <member name="M:com.taishsoft.common.clsString.ToDBC(System.String)">
+            
+             <summary>
+             转半角的函数(DBC case)
+             </summary>
+             <param name="input">任意字符串</param>
+             <returns>半角字符串</returns>
+            <remarks>
+            全角空格为12288，半角空格为32
+            其他字符半角(33-126)与全角(65281-65374)的对应关系是：均相差65248
+            </remarks>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.ToDBC_S(System.String)">
+            
+             <summary>
+             转半角的函数(DBC case)
+             </summary>
+             <param name="input">任意字符串</param>
+             <returns>半角字符串</returns>
+            <remarks>
+            全角空格为12288，半角空格为32
+            其他字符半角(33-126)与全角(65281-65374)的对应关系是：均相差65248
+            </remarks>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.ToDBC_S160(System.String)">
+             <summary>
+             转半角的函数(DBC case)
+             </summary>
+             <param name="input">任意字符串</param>
+             <returns>半角字符串</returns>
+            <remarks>
+            全角空格为12288，半角空格为32
+            其他字符半角(33-126)与全角(65281-65374)的对应关系是：均相差65248
+            </remarks>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.getStrLenS(System.String)">
+            <summary>
+            获取字符串的实际字节长度，其中汉字是2个字节，字母是一个字节
+            </summary>
+            <param name="strTemp">提供的字符串</param>
+            <returns>返回的字节长度</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.FindRelaRightBrackets(System.String,System.Int32)">
+            <summary>
+            找相应的右括号（Brackets：括号）
+            </summary>
+            <param name="strValue">字符串值</param>
+            <param name="iStartPos">起始位置</param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.RemoveEndsBrackets(System.String)">
+            <summary>
+            去除两端（Ends）的括号（Brackets）
+            </summary>
+            <param name="strValue"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.GB2312ToUtf8(System.String)">
+            <summary>
+            把gb2312的字符串转换成UTF8的字符串
+            </summary>
+            <param name="strSource">源字符串</param>
+            <returns>转换成的目标字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.GB2312ToUtf8Bytes(System.String)">
+            <summary>
+            把gb2312的字符串转换成UTF8的字节数组
+            </summary>
+            <param name="strSource">源字符串</param>
+            <returns>目标字节数组</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.GetBirthdayByIDNumber(System.String)">
+            <summary>
+            根据身份证获取出生年月
+            </summary>
+            <param name="ID">身份证号</param>
+            <returns>年月日 如:19990101</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.RemoveStringValueInSingleQuotation(System.String)">
+            <summary>
+            删除在单引号里的字符串值
+            </summary>
+            <param name="strSourceStr">源字符串</param>
+            <returns>删除字符串值后的内容</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.GetElementValue(System.String,System.String)">
+            <summary>
+            获取源字符串的元素值，例如："abcde[ss]111[/ss]", 获取元素"ss"的值，为："111"
+            </summary>
+            <param name="strSourceStr">源字符串</param>
+            <param name="strElementName">元素名</param>
+            <returns>获取元素值</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.RemoveElementValue(System.String,System.String)">
+            <summary>
+            从源字符串去除元素值，例如："abcde[ss]111[/ss]44", 去除元素"ss"的值，为："abcde44"
+            </summary>
+            <param name="strSourceStr">源字符串</param>
+            <param name="strElementName">元素名</param>
+            <returns>获取元素值</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.MakeRandom">
+            <summary>
+            随机生成n位字符
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.GetStringLength(System.String)">
+            <summary>
+            获得字节块的长度
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.ReplaceBothWord(System.Object)">
+            <summary>
+            屏蔽“号
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.GetPayStringLength(System.String,System.Int32,System.Int32,System.Boolean)">
+            <summary>
+            获得指定字符串的长度字符串
+            </summary>
+            <param name="strOld">字符串</param>
+            <param name="intStart">字符串开始获取的位置，U</param>
+            <param name="intCount">获得字符的字节数</param>
+            <param name="bolSign">是否在返回的后面加"..."</param>
+            <returns>返回指定长度的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.GetString(System.String,System.Boolean)">
+            <summary>
+            获取字符串后加省略号
+            </summary>
+            <param name="strOld">原字符串</param>
+            <param name="bolSign"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.GetPayStringLength(System.String,System.String,System.Int32,System.Int32@)">
+            <summary>
+            指定字符串中指定长度的字符串
+            </summary>
+            <param name="strOld">原字符串</param>
+            <param name="strNow">新字符符串</param>
+            <param name="intCount">获得字符的字节数</param>
+            <param name="intLength">获取字符串的长度 </param>
+            <returns>返回指定长度的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.getStrBr(System.String,System.Int32)">
+            <summary>
+            在字符串中指定长度的字符串中加《br》
+            </summary>
+            <param name="strBr">字符串</param>
+            <param name="intSum" >字符串间隔数</param>
+            <returns>字符串中加《br》</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.GetHostName(System.String)">
+            <summary>
+            屏蔽“号
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.GetHtmlFormString(System.String,System.Int32)">
+            <summary>
+            对指定长度的字符串进行编码（如果长度超出len，则自动会截取）
+            </summary>
+            <param name="strSrc">源字符串</param>
+            <param name="len">长度</param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.CombineArrayList(System.Collections.ArrayList,System.Collections.ArrayList)">
+            <summary>
+            把集合合并起来
+            </summary>
+            <param name="aryBefore">前一个集合</param>
+            <param name="aryEnd">后一个集合</param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.CombineArrayList(System.Collections.Generic.List{System.String},System.Collections.Generic.List{System.String})">
+            <summary>
+            把集合合并起来
+            </summary>
+            <param name="aryBefore">前一个集合</param>
+            <param name="aryEnd">后一个集合</param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.ConvertDateTimeFormate(System.String,System.Int32)">
+            <summary>
+            转换字符的格式
+            </summary>
+            <param name="SourceDateTime"></param>
+            <param name="Type"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.InsertSignOnfixationLengthOfstring(System.String,System.String,System.Int32)">
+            <summary>
+            要转换的字符串
+            </summary>
+            <param name="DataofDateTime">源字符串</param>
+            <param name="sign">符号 EG:“-”</param>
+            <param name="length">子串的长度</param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.HtmlEncode(System.String)">
+            <summary>
+            HTML编码
+            </summary>
+            <param name="txtstr">源串</param>
+            <returns>生成不能进行HTML解释的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.HtmlDecode(System.String)">
+            <summary>
+            Html代码的解码
+            </summary>
+            <param name="txtstr">源串</param>
+            <returns>生成可以解释的HTML代码</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.FilterSpecilizeString(System.String)">
+            <summary>
+            过滤特殊的字符
+            </summary>
+            <param name="SourceData">源字符串</param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.HexStringToByteArray(System.String)">
+            <summary>
+            把二进制字符串转换成相应的二进制数组
+            </summary>
+            <param name="s"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.ByteArrayToHexString(System.Byte[])">
+            <summary>
+            把二进制数组转换成字符串
+            </summary>
+            <param name="data"></param>
+            <returns></returns>
+        </member>
+        <member name="T:com.taishsoft.common.clsSysPara_TzPubFunction">
+            <summary>
+            clsSysPara 的摘要说明。
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.common.clsSysPara_TzPubFunction.strXmlSpParaFileName">
+            <summary>
+            用于定义SQL存储过程的XML文件名称
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.common.clsSysPara_TzPubFunction.strConnectStrName">
+            连接串名称
+        </member>
+        <member name="F:com.taishsoft.common.clsSysPara_TzPubFunction.bolIsUseConnectStrName">
+            <summary>
+            是否使用连接串名
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.common.clsSysPara_TzPubFunction.strUserId">
+            <summary>
+            用户ID
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.common.clsSysPara_TzPubFunction.strConnectString">
+            <summary>
+            连接串
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.common.clsSysPara_TzPubFunction.strVersion">
+            <summary>
+            PubDataBase的版本
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.common.clsTranslate.TransNullToStr(System.Object)">
+            <summary>
+            把可能为null的对象转换为字符串,如果为NULL就返回空串
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsTranslate.TransNullToStr_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为字符串,如果为NULL就返回空串
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsTranslate.TransNullToInt(System.Object)">
+            <summary>
+            把可能为null的对象转换为整型,如果为NULL就返回0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的整型值</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsTranslate.TransNullToInt_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为整型,如果为NULL就返回0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的整型值</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsTranslate.TransNullToShort(System.Object)">
+            <summary>
+            把可能为null的对象转换为短整型,如果为NULL就返回0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的短整型值</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsTranslate.TransNullToShort_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为短整型,如果为NULL就返回0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的短整型值</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsTranslate.TransNullToDate(System.Object)">
+            <summary>
+            把可能为null的对象转换为日期型,如果为NULL就返回#1/1/1900#(最小的日期)
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的日期型值</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsTranslate.TransNullToDate_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为日期型,如果为NULL就返回#1/1/1900#(最小的日期)
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的日期型值</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsTranslate.TransNullToFloat(System.Object)">
+            <summary>
+            把可能为null的对象转换为浮点型,如果为NULL就返回0.0f
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的浮点型值</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsTranslate.TransNullToFloat_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为浮点型,如果为NULL就返回0.0f
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的浮点型值</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsTranslate.TransNullToDouble(System.Object)">
+            <summary>
+            把可能为null的对象转换为双精浮点型,如果为NULL就返回0.0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的双精浮点型值</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsTranslate.TransNullToDouble_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为双精浮点型,如果为NULL就返回0.0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的双精浮点型值</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsTranslate.TransNullToBool(System.Object)">
+            <summary>
+            把可能为null的对象转换为布尔型,如果为NULL就返回假(false)
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的布尔型值</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsTranslate.TransNullToBool_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为布尔型,如果为NULL就返回假(false)
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的布尔型值</returns>
+        </member>
+        <member name="T:com.taishsoft.common.clsIntCollection">
+            <summary>
+            整数集合
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.common.clsIntCollection.ToIntArray">
+            <summary>
+            导出整数集合
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="P:com.taishsoft.common.clsIntCollection.Item(System.Int32)">
+            <summary>
+            根据索引（index）获取集合中元素值
+            </summary>
+            <param name="index">索引</param>
+            <returns>集合中元素值</returns>
+        </member>
+        <member name="P:com.taishsoft.common.clsIntCollection.Count">
+            <summary>
+            集合中元素个数
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.comm_db_obj.clsEntityBase.htProperty">
+            <summary>
+            用于记录在修改属性过程中哪些属性被设置过
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.#ctor">
+            该函数不存在:
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.SetInit">
+            <summary>
+            设置类的有些属性初始值
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.TransNullToStr(System.Object)">
+            <summary>
+            把可能为null的对象转换为字符串,如果为NULL就返回空串
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.TransNullToStr_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为字符串,如果为NULL就返回空串
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.TransNullToInt(System.Object)">
+            <summary>
+            把可能为null的对象转换为整型,如果为NULL就返回0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的整型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.TransNullToInt_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为整型,如果为NULL就返回0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的整型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.TransNullToShort(System.Object)">
+            <summary>
+            把可能为null的对象转换为短整型,如果为NULL就返回0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的短整型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.TransNullToShort_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为短整型,如果为NULL就返回0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的短整型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.TransNullToDate(System.Object)">
+            <summary>
+            把可能为null的对象转换为日期型,如果为NULL就返回#1/1/1900#(最小的日期)
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的日期型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.TransNullToDate_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为日期型,如果为NULL就返回#1/1/1900#(最小的日期)
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的日期型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.TransNullToFloat(System.Object)">
+            <summary>
+            把可能为null的对象转换为浮点型,如果为NULL就返回0.0f
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的浮点型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.TransNullToFloat_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为浮点型,如果为NULL就返回0.0f
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的浮点型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.TransNullToDouble(System.Object)">
+            <summary>
+            把可能为null的对象转换为双精浮点型,如果为NULL就返回0.0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的双精浮点型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.TransNullToDouble_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为双精浮点型,如果为NULL就返回0.0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的双精浮点型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.TransNullToBool(System.Object)">
+            <summary>
+            把可能为null的对象转换为布尔型,如果为NULL就返回假(false)
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的布尔型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.TransNullToBool_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为布尔型,如果为NULL就返回假(false)
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的布尔型值</returns>
+        </member>
+        <member name="P:com.taishsoft.comm_db_obj.clsEntityBase.ErrNo">
+            <summary>
+            错误号
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.comm_db_obj.clsEntityBase.DispErrMsg">
+            <summary>
+            错误信息
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.comm_db_obj.clsEntityBase.TabName_Curr">
+            <summary>
+            当前类(对象)的表名
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.comm_db_obj.clsEntityBase.TabKeyFldName">
+            <summary>
+            当前类(对象)的表关键字段名
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.comm_db_obj.clsEntityBase2">
+            <summary>
+            实体对象的基类2
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.comm_db_obj.clsEntityBase2.EXCEPTION_MSG">
+            <summary>
+            异常信息
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.comm_db_obj.clsEntityBase2.CurrTabName">
+            <summary>
+            当前表名，与该类相关的表名
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.comm_db_obj.clsEntityBase2.lstUpdatedFldCol">
+            <summary>
+            用于记录在修改属性过程中哪些属性被设置过
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.comm_db_obj.clsEntityBase2.lstKeyFldNames">
+            <summary>
+            当前对象的关键字名集合
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.comm_db_obj.clsEntityBase2.mstrErrMsg_Tz">
+            <summary>
+            出错信息
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.comm_db_obj.clsEntityBase2.mintErrNo">
+            <summary>
+            错误信息号 0:正常,1:房间号为空,2:学号为空
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.comm_db_obj.clsEntityBase2.mstrDispErrMsg">
+            <summary>
+            对外显示的错误信息
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.comm_db_obj.clsEntityBase2.mstrModuleName">
+            <summary>
+            当前模块名，即当前类名
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.comm_db_obj.clsEntityBase2.mblnDisposed">
+            <summary>
+            是否已经释放对象(用于析构函数)
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.#ctor">
+            <summary>
+            构造函数
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.SetInit">
+            <summary>
+            给类的有些通用属性进行初始值
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.TransNullToStr(System.Object)">
+            <summary>
+            把可能为null的对象转换为字符串,如果为NULL就返回空串
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.TransNullToStr_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为字符串,如果为NULL就返回空串
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.TransNullToInt(System.Object)">
+            <summary>
+            把可能为null的对象转换为整型,如果为NULL就返回0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的整型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.TransNullToInt_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为整型,如果为NULL就返回0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的整型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.TransNullToShort(System.Object)">
+            <summary>
+            把可能为null的对象转换为短整型,如果为NULL就返回0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的短整型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.TransNullToShort_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为短整型,如果为NULL就返回0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的短整型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.TransNullToDate(System.Object)">
+            <summary>
+            把可能为null的对象转换为日期型,如果为NULL就返回#1/1/1900#(最小的日期)
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的日期型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.TransNullToDate_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为日期型,如果为NULL就返回#1/1/1900#(最小的日期)
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的日期型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.TransNullToFloat(System.Object)">
+            <summary>
+            把可能为null的对象转换为浮点型,如果为NULL就返回0.0f
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的浮点型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.TransNullToFloat_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为浮点型,如果为NULL就返回0.0f
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的浮点型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.TransNullToDouble(System.Object)">
+            <summary>
+            把可能为null的对象转换为双精浮点型,如果为NULL就返回0.0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的双精浮点型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.TransNullToDouble_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为双精浮点型,如果为NULL就返回0.0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的双精浮点型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.TransNullToBool(System.Object)">
+            <summary>
+            把可能为null的对象转换为布尔型,如果为NULL就返回假(false)
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的布尔型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.TransNullToBool_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为布尔型,如果为NULL就返回假(false)
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的布尔型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.AddUpdatedFld(System.String)">
+            <summary>
+            添加已经修改的字段
+            </summary>
+            <param name="strFldName">字段名</param>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.IsUpdated(System.String)">
+            <summary>
+            检查字段是否修改过。
+            </summary>
+            <param name="strFldName">字段名</param>
+            <returns>返回 true:修改过；false:未修改</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.ClearUpdateState">
+            <summary>
+            清除修改状态,即清空存储脏字段信息的lstUpdatedFldCol集合.
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.comm_db_obj.clsEntityBase2.ErrNo">
+            <summary>
+            错误号
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.comm_db_obj.clsEntityBase2.DispErrMsg">
+            <summary>
+            错误信息
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.comm_db_obj.clsEntityBase2.TabName_Curr">
+            <summary>
+            当前类(对象)的表名
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.comm_db_obj.clsEntityBase2.TabKeyFldNames">
+            <summary>
+            当前类(对象)的表关键字段名
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.encrypt.clsEncrypt.EncryptXmlDoc(System.Xml.XmlElement)">
+            <summary>
+            对xml文件进行加密
+            </summary>
+            <param name="Doc">xml文件名</param>
+            <param name="ElementName">所要加密节点名</param>
+            <param name="Key">密钥</param>
+        </member>
+        <member name="M:com.taishsoft.encrypt.clsEncrypt.getXmlElementEx(System.Xml.XmlDocument,System.String)">
+            <summary>
+            到XML文档中查找某个结点
+            </summary>
+            <param name="xmldoc"></param>
+            <param name="strNodeName"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.encrypt.clsEncrypt.getXmlElement(System.Xml.XmlDocument,System.String)">
+            <summary>
+            到XML文档中查找某个结点
+            </summary>
+            <param name="xmldoc"></param>
+            <param name="strNodeName"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.encrypt.clsEncrypt.EncryptXmlDoc(System.String,System.String)">
+            <summary>
+            对xml文件进行加密
+            </summary>
+            <param name="Doc">xml文件名</param>
+            <param name="ElementName">所要加密节点名</param>
+            <param name="Key">密钥</param>
+        </member>
+        <member name="M:com.taishsoft.encrypt.clsEncrypt.EncryptXmlDocEx(System.String,System.String)">
+            <summary>
+            对xml文件进行加密
+            </summary>
+            <param name="Doc">xml文件名</param>
+            <param name="ElementName">所要加密节点名</param>
+            <param name="Key">密钥</param>
+        </member>
+        <member name="M:com.taishsoft.encrypt.clsEncrypt.DecryptXmlDoc(System.String,System.String)">
+            <summary>
+            对xml文件进行解密
+            </summary>
+            <param name="strXmlDocName">xml文件名</param>
+            <param name="strNodeName">所要加密节点名</param>
+        </member>
+        <member name="M:com.taishsoft.encrypt.clsEncrypt.GetConnectStringForEncrypt(System.String,System.String)">
+            <summary>
+            对xml文件进行解密
+            </summary>
+            <param name="strXmlDocName">xml文件名</param>
+            <param name="strNodeName">所要加密节点名</param>
+        </member>
+        <member name="M:com.taishsoft.encrypt.clsEncrypt.GetConnectStringForEncryptEx(System.String,System.String)">
+            <summary>
+            对xml文件进行解密
+            </summary>
+            <param name="strXmlDocName">xml文件名</param>
+            <param name="strNodeName">所要加密节点名</param>
+        </member>
+        <member name="M:com.taishsoft.encrypt.clsEncrypt.GetConnectStringForEncrypt(System.String,System.String,System.String)">
+            <summary>
+            对xml文件进行解密
+            </summary>
+            <param name="strXmlDocName">xml文件名</param>
+            <param name="strNodeName">所要加密节点名</param>
+            <param name="strConnStrName">连接串名称</param>
+        </member>
+        <member name="M:com.taishsoft.encrypt.clsEncrypt.LoadXML(System.String)">
+            <summary>
+            加载xml文档
+            </summary>
+            <param name="xmlfilename">xml文件名</param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.encrypt.clsEncrypt.MD5(System.String)">
+            <summary>
+            MD5加密函数
+            </summary>
+            <param name="str"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.file.clsFile.CreateFileByString(System.String,System.String)">
+            <summary>
+            根据文件内容来建立一个文件
+            </summary>
+            <param name="strFullFileName"></param>
+            <param name="strFileContent"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.file.clsFile.CreateFileByString(System.String,System.String,System.Text.Encoding)">
+            <summary>
+            根据文件内容来建立一个文件
+            </summary>
+            <param name="strFullFileName"></param>
+            <param name="strFileContent"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.file.clsFile.GetContentFromTextFile_Lines(System.String,System.Int32)">
+            <summary>
+            获取文本文件的前几行文本
+            </summary>
+            <param name="strFullFileName">文件标识符</param>
+            <param name="intLine">前N行</param>
+            <returns>读取的文本</returns>
+        </member>
+        <member name="M:com.taishsoft.file.clsFile.FindFilePathByFileName(System.String,System.String)">
+            <summary>
+            从一个目录中去查询一个文件，并返回这个文件的所在目录
+            </summary>
+            <param name="strFileName">需要查找的文件名</param>
+            <param name="strFilePath">查找的目录</param>
+            <returns>返回所找到的文件目录名，如果找不到就返回空串。</returns>
+        </member>
+        <member name="M:com.taishsoft.file.clsFile.FindFilePathByFileName(System.String,System.IO.DirectoryInfo)">
+            <summary>
+            从一个目录中去查询一个文件，并返回这个文件的所在目录
+            </summary>
+            <param name="strFileName">需要查找的文件名</param>
+            <param name="objDirInfo">查找的目录（DirectoryInfo objDirInfo）</param>
+            <returns>返回所找到的文件目录名，如果找不到就返回空串。</returns>
+        </member>
+        <member name="M:com.taishsoft.file.clsFile.FindFileFromFolder(System.String,System.String)">
+            <summary>
+            从一个目录中去查询一个文件，并返回这个文件的所在目录
+            </summary>
+            <param name="strSimpleFileName">需要查找的文件名</param>
+            <param name="strFolder">查找的目录</param>
+            <returns>返回所找到的文件目录名，如果找不到就返回空串。</returns>
+        </member>
+        <member name="M:com.taishsoft.file.clsFile.FindFileFromFolder(System.IO.DirectoryInfo,System.String)">
+            <summary>
+            从一个目录中去查询一个文件，并返回这个文件的所在目录
+            </summary>
+            <param name="strSimpleFileName">需要查找的文件名</param>
+            <param name="objDirectoryP">查找的目录（DirectoryInfo objDirInfo）</param>
+            <returns>返回所找到的文件目录名，如果找不到就返回空串。</returns>
+        </member>
+        <member name="M:com.taishsoft.file.clsFile.FileBackup(System.String)">
+            <summary>
+            文件备份
+            </summary>
+            <param name="fName">原文件</param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.file.clsFile.ParentDir(System.String)">
+            <summary>
+            获取当前目录的父目录
+            </summary>
+            <param name="strPath">给定的目录</param>
+            <returns>返回父目录</returns>
+        </member>
+        <member name="M:com.taishsoft.file.clsFile.GetDirName_S(System.String)">
+            <summary>
+            获取当前目录的父目录
+            </summary>
+            <param name="strPath">给定的目录</param>
+            <returns>返回父目录</returns>
+        </member>
+        <member name="M:com.taishsoft.file.clsFile.ParentDir_S(System.String)">
+            <summary>
+            获取当前目录的父目录
+            </summary>
+            <param name="strPath">给定的目录</param>
+            <returns>返回父目录</returns>
+        </member>
+        <member name="M:com.taishsoft.file.clsFile.GetSimpleFName(System.String)">
+            <summary>
+            从带有目录的文件名中获取简单的文件名
+            </summary>
+            <param name="strFileName">带有目录的文件名</param>
+            <returns>不带目录的简单的文件名</returns>
+        </member>
+        <member name="M:com.taishsoft.file.clsFile.GetSimpleFName_S(System.String)">
+            <summary>
+            从带有目录的文件名中获取简单的文件名
+            </summary>
+            <param name="strFileName">带有目录的文件名</param>
+            <returns>不带目录的简单的文件名</returns>
+        </member>
+        <member name="M:com.taishsoft.file.clsFile.GetSimplePath(System.String)">
+            <summary>
+            从多级目录中获取最后一层目录名
+            </summary>
+            <param name="strFileName">带有目录的文件名</param>
+            <returns>不带目录的简单的文件名</returns>
+        </member>
+        <member name="M:com.taishsoft.file.clsFile.GetFileExtName(System.String)">
+            <summary>
+            根据文件名，获取该文件的扩展名
+            </summary>
+            <param name="strFileName">给定的文件名</param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.file.clsFile.GetPureFileName(System.String)">
+            <summary>
+            根据文件名，获取该文件的去除扩展名的纯粹文件名
+            </summary>
+            <param name="strFileName">给定的文件名</param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.file.clsFile.GetFileList(System.String)">
+            <summary>
+            根据文件目录获取文件列表，并且以文件对象列表的方式返回
+            </summary>
+            <param name="strFolder">文件目录</param>
+            <returns>返回文件对象列表</returns>
+        </member>
+        <member name="M:com.taishsoft.file.clsFile.GetFileList(System.String,System.String)">
+            <summary>
+            根据文件目录获取文件列表，并且以文件对象列表的方式返回
+            </summary>
+            <param name="strFolder">文件目录</param>
+            <param name="strCreateDate8">建立日期（8位）</param>
+            <returns>返回文件对象列表</returns>
+        </member>
+        <member name="M:com.taishsoft.file.clsFile.GetUserFileObjByFile(System.String)">
+            <summary>
+            根据物理文件信息获取文件对象
+            </summary>
+            <param name="strFullFileName">物理文件名</param>
+            <returns>返回文件对象</returns>
+        </member>
+        <member name="T:com.taishsoft.file.FileCollection">
+            <summary>
+            文件集合管理类
+            注：ObservableCollection是个泛型集合类，往其中添加或去除条目时（或者其中的条目实现了INotifyPropertyChanged的话，在属性变动时），
+            它会发出变化通知事件（先执行集合类中的同名属性）。这在做数据绑定时会非常方便，因为UI控件可以使用这些通知来知道自动刷新它们的值，
+            而不用开发人员编写代码来显式地这么做。
+            </summary>
+            
+        </member>
+        <member name="F:com.taishsoft.file.FileCollection._currentUpload">
+            <summary>
+            当前正在上传的文件序号
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.file.FileCollection.#ctor">
+            <summary>
+            构造方法
+            </summary>
+            <param name="customParams"></param>
+            <param name="maxUploads"></param>
+        </member>
+        <member name="M:com.taishsoft.file.FileCollection.Add(com.taishsoft.file.UserFile)">
+            <summary>
+            依次加入所选的上传文件信息
+            </summary>
+            <param name="item"></param>
+        </member>
+        <member name="M:com.taishsoft.file.FileCollection.item_PropertyChanged(System.Object,System.ComponentModel.PropertyChangedEventArgs)">
+            <summary>
+            单个上传文件属性改变时
+            </summary>
+            <param name="sender"></param>
+            <param name="e"></param>
+        </member>
+        <member name="T:com.taishsoft.file.FileConstants.FileStates">
+            <summary>
+            可能的状态
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.file.FileConstants.FileStates.Pending">
+            <summary>
+            暂停
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.file.FileConstants.FileStates.Uploading">
+            <summary>
+            上传中
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.file.FileConstants.FileStates.Finished">
+            <summary>
+            结束
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.file.FileConstants.FileStates.Deleted">
+            <summary>
+            移除
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.file.FileConstants.FileStates.Error">
+            <summary>
+            错误
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.file.UserFile">
+            <summary>
+            上传文件信息类
+            </summary>
+            
+        </member>
+        <member name="F:com.taishsoft.file.UserFile._fileName">
+            <summary>
+            上传文件名称
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.file.UserFile._isDeleted">
+            <summary>
+            是否取消上传该文件
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.file.UserFile._fileStream">
+            <summary>
+            上传文件的流信息
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.file.UserFile._state">
+            <summary>
+            当前上传文件状态
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.file.UserFile._bytesUploaded">
+            <summary>
+            当前已上传的字节数（这里与FileCollection中的同名属性意义不同，FileCollection中的是已上传的所有文件的字节总数）
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.file.UserFile._fileSize">
+            <summary>
+            当前文件大小
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.file.UserFile._percentage">
+            <summary>
+            已上传文件的百分比
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.file.UserFile.ResourceTypeName">
+            <summary>
+            资源类型名
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.file.UserFile.Extension">
+            <summary>
+            文件扩展名
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.file.UserFile.IsAccess">
+            <summary>
+            是否处理
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.file.UserFile.UploadDate">
+            <summary>
+            上传日期
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.file.UserFile.FileName">
+            <summary>
+            上传文件名称
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.file.UserFile.State">
+            <summary>
+            当前上传文件的状态，注意这时使用了NotifyPropertyChanged来通知FileRowControl控件中的FileRowControl_PropertyChanged事件
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.file.UserFile.IsDeleted">
+            <summary>
+            当前上传文件是否已被移除，注意这时使用了NotifyPropertyChanged来通知FileCollection类中的item_PropertyChanged事件
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.file.UserFile.FileStream">
+            <summary>
+            上传文件的流信息
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.file.UserFile.FileSize">
+            <summary>
+            当前文件大小
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.file.UserFile.BytesUploaded">
+            <summary>
+            当前已上传的字节数（这里与FileCollection中的同名属性意义不同，FileCollection中的是已上传的所有文件的字节总数）
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.file.UserFile.Percentage">
+            <summary>
+            已上传文件的百分比（这里与FileCollection中的同名属性意义不同，FileCollection中的是已上传字符数占全部字节数的百分比,该字段的修改事件通知会发给page.xmal中的TotalProgress）
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.ftp.FTPclient">
+            
+            <summary>
+            A wrapper class for .NET 2.0 FTP
+            </summary>
+            <remarks>
+            This class does not hold open an FTP connection but
+            instead is stateless: for each FTP request it
+            connects, performs the request and disconnects.
+            </remarks>
+        </member>
+        <member name="M:com.taishsoft.ftp.FTPclient.#ctor">
+            
+            <summary>
+            Blank constructor
+            </summary>
+            <remarks>Hostname, username and password must be set manually</remarks>
+        </member>
+        <member name="M:com.taishsoft.ftp.FTPclient.#ctor(System.String)">
+            
+            <summary>
+            Constructor just taking the hostname
+            </summary>
+            <param name="Hostname">in either ftp://ftp.host.com or ftp.host.com form</param>
+            <remarks></remarks>
+        </member>
+        <member name="M:com.taishsoft.ftp.FTPclient.#ctor(System.String,System.String,System.String)">
+            
+            <summary>
+            Constructor taking hostname, username and password
+            </summary>
+            <param name="Hostname">in either ftp://ftp.host.com or ftp.host.com form</param>
+            <param name="Username">Leave blank to use 'anonymous' but set password to your email</param>
+            <param name="Password"></param>
+            <remarks></remarks>
+        </member>
+        <member name="M:com.taishsoft.ftp.FTPclient.ListDirectory(System.String)">
+            
+            <summary>
+            Return a simple directory listing
+            </summary>
+            <param name="directory">Directory to list, e.g. /pub</param>
+            <returns>A list of filenames and directories as a List(of String)</returns>
+            <remarks>For a detailed directory listing, use ListDirectoryDetail</remarks>
+        </member>
+        <member name="M:com.taishsoft.ftp.FTPclient.ListDirectoryDetail(System.String)">
+            
+            <summary>
+            Return a detailed directory listing
+            </summary>
+            <param name="directory">Directory to list, e.g. /pub/etc</param>
+            <returns>An FTPDirectory object</returns>
+        </member>
+        <member name="M:com.taishsoft.ftp.FTPclient.GetCredentials">
+            
+            <summary>
+            Get the credentials from username/password
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.ftp.FTPclient.GetFullPath(System.String)">
+            
+            <summary>
+            returns a full path using CurrentDirectory for a relative file reference
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.ftp.FTPclient.AdjustDir(System.String)">
+            
+            <summary>
+            Amend an FTP path so that it always starts with /
+            </summary>
+            <param name="path">Path to adjust</param>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:com.taishsoft.ftp.FTPclient.GetStringResponse(System.Net.FtpWebRequest)">
+            
+            <summary>
+            Obtains a response stream as a string
+            </summary>
+            <param name="ftp">current FTP request</param>
+            <returns>String containing response</returns>
+            <remarks>FTP servers typically return strings with CR and
+            not CRLF. Use respons.Replace(vbCR, vbCRLF) to convert
+            to an MSDOS string</remarks>
+        </member>
+        <member name="M:com.taishsoft.ftp.FTPclient.GetSize(System.Net.FtpWebRequest)">
+            
+            <summary>
+            Gets the size of an FTP request
+            </summary>
+            <param name="ftp"></param>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="F:com.taishsoft.ftp.FTPclient._currentDirectory">
+            
+            <summary>
+            The CurrentDirectory value
+            </summary>
+            <remarks>Defaults to the root '/'</remarks>
+        </member>
+        <member name="P:com.taishsoft.ftp.FTPclient.Hostname">
+            
+            <summary>
+            Hostname
+            </summary>
+            <value></value>
+            <remarks>Hostname can be in either the full URL format
+            ftp://ftp.myhost.com or just ftp.myhost.com
+            </remarks>
+        </member>
+        <member name="P:com.taishsoft.ftp.FTPclient.Username">
+            
+            <summary>
+            Username property
+            </summary>
+            <value></value>
+            <remarks>Can be left blank, in which case 'anonymous' is returned</remarks>
+        </member>
+        <member name="T:com.taishsoft.ftp.FTPfileInfo">
+            
+            <summary>
+            Represents a file or directory entry from an FTP listing
+            </summary>
+            <remarks>
+            This class is used to parse the results from a detailed
+            directory list from FTP. It supports most formats of
+            </remarks>
+        </member>
+        <member name="M:com.taishsoft.ftp.FTPfileInfo.#ctor(System.String,System.String)">
+            
+            <summary>
+            Constructor taking a directory listing line and path
+            </summary>
+            <param name="line">The line returned from the detailed directory list</param>
+            <param name="path">Path of the directory</param>
+            <remarks></remarks>
+        </member>
+        <member name="F:com.taishsoft.ftp.FTPfileInfo._ParseFormats">
+            
+            <summary>
+            List of REGEX formats for different FTP server listing formats
+            </summary>
+            <remarks>
+            The first three are various UNIX/LINUX formats, fourth is for MS FTP
+            in detailed mode and the last for MS FTP in 'DOS' mode.
+            I wish VB.NET had support for Const arrays like C# but there you go
+            </remarks>
+        </member>
+        <member name="T:com.taishsoft.ftp.FTPfileInfo.DirectoryEntryTypes">
+            
+            <summary>
+            Identifies entry as either File or Directory
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.ftp.FTPdirectory">
+            
+            <summary>
+            Stores a list of files and directories from an FTP result
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="M:com.taishsoft.ftp.FTPdirectory.#ctor(System.String,System.String)">
+            
+            <summary>
+            Constructor: create list from a (detailed) directory string
+            </summary>
+            <param name="dir">directory listing string</param>
+            <param name="path"></param>
+            <remarks></remarks>
+        </member>
+        <member name="M:com.taishsoft.ftp.FTPdirectory.GetFiles(System.String)">
+            
+            <summary>
+            Filter out only files from directory listing
+            </summary>
+            <param name="ext">optional file extension filter</param>
+            <returns>FTPdirectory listing</returns>
+        </member>
+        <member name="M:com.taishsoft.ftp.FTPdirectory.GetDirectories">
+            
+            <summary>
+            Returns a list of only subdirectories
+            </summary>
+            <returns>FTPDirectory list</returns>
+            <remarks></remarks>
+        </member>
+        <member name="T:com.taishsoft.net.clsFTPClient">
+            <summary>
+            面向客户端的FTP类
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.net.clsFTPClient.#ctor">
+            <summary>
+            构造函数
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.net.clsFTPClient.DownloadBak(System.String,System.Uri)">
+            <summary>
+            下载函数
+            </summary>
+            <param name="destinationFile"></param>
+            <param name="downloadUri"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.net.clsFTPClient.Download(System.String,System.String,System.String,System.String)">
+            <summary>
+            下载函数
+            </summary>
+            <param name="strFilePath">本地的目录路径</param>
+            <param name="destinationFile">本地的目标文件名</param>
+            <param name="ftpServerIP">FTP服务器地址</param>
+            <param name="strFtpFileName">FTP服务器上的文件名</param>
+            <returns>FTP下载状态</returns>
+        </member>
+        <member name="M:com.taishsoft.net.clsFTPClient.DownloadDir(System.String,System.String,System.String)">
+            <summary>
+            下载整个子目录，包括下属子目录和文件
+            </summary>
+            <param name="strFilePath">本地的目录路径</param>
+            <param name="ftpServerIP">FTP服务器地址</param>
+            <param name="strFtpFilePath">FTP服务器上的目录路径</param>
+            <returns>下载状态</returns>
+        </member>
+        <member name="M:com.taishsoft.net.clsFTPClient.Download(System.String,System.String,System.String,System.String,System.String,System.String)">
+            <summary>
+            下载函数，静态函数
+            </summary>
+            <param name="strFilePath">本地的目录路径</param>
+            <param name="strFtpFileName">FTP服务器上的文件名</param>
+            <param name="destinationFile">本地的目标文件名</param>
+            <param name="ftpServerIP">FTP服务器地址</param>
+            <param name="ftpUserName">FTP 用户名</param>
+            <param name="ftpPwd">FTP 口令</param>
+        </member>
+        <member name="M:com.taishsoft.net.clsFTPClient.Download2(System.String,System.String,System.String,System.String)">
+            <summary>
+            下载函数，
+            </summary>
+            <param name="strFilePath">本地的目录路径</param>
+            <param name="strFtpFileName">FTP服务器上的文件名</param>
+            <param name="destinationFile">本地的目标文件名</param>
+            <param name="ftpServerIP">FTP服务器地址</param>
+        </member>
+        <member name="M:com.taishsoft.net.clsFTPClient.UploadFile(System.String,System.String,System.String)">
+            <summary>
+            上传文件，同名传到FTP上
+            </summary>
+            <param name="strSouFullFileName">本地的源文件名，带完全目录</param>
+            <param name="strFtpFolderName">FTP服务器上目录路径</param>
+            <param name="ftpServerIP">FTP服务器地址</param>
+            <returns>FTP状态</returns>
+        </member>
+        <member name="M:com.taishsoft.net.clsFTPClient.Rename(System.String,System.String,System.String,System.String)">
+            <summary>
+            上传文件，同名传到FTP上
+            </summary>
+            <param name="strSouFullFileName">本地的源文件名，带完全目录</param>
+            <param name="strFtpFolderName">FTP服务器上目录路径</param>
+            <param name="newFilename">FTP上新文件名</param>
+            <param name="ftpServerIP">FTP服务器地址</param>
+            <returns>FTP状态</returns>
+        </member>
+        <member name="M:com.taishsoft.net.clsFTPClient.UploadFile(System.String,System.String,System.String,System.String)">
+            <summary>
+            上传文件，在服务器上可以改名
+            </summary>
+            <param name="strSouFullFileName">本地的源文件名，带完全目录</param>
+            <param name="strFtpFolderName">FTP服务器上目录路径</param>
+            <param name="strFtpFileName">FTP服务器上目标文件名</param>
+            <param name="ftpServerIP">FTP服务器地址</param>
+            <returns>FTP状态</returns>
+        </member>
+        <member name="M:com.taishsoft.net.clsFTPClient.UpLoadDir(System.String,System.String,System.String,System.String,System.String)">
+            <summary>
+            上传整个目录，静态函数
+            </summary>
+            <param name="strFilesDir">本地的源目录名</param>
+            <param name="strFtpDir">FTP服务器上目标路径</param>
+            <param name="ftpServerIP">FTP服务器地址</param>
+            <param name="ftpUserName">FTP 用户名</param>
+            <param name="ftpPwd">FTP 口令</param>
+            <returns>上传是否成功？</returns>
+        </member>
+        <member name="M:com.taishsoft.net.clsFTPClient.UpLoadDir(System.String,System.String,System.String)">
+            <summary>
+            上传整个目录
+            </summary>
+            <param name="strFilesDir">本地的源目录名</param>
+            <param name="strFtpDir">FTP服务器上目标路径</param>
+            <param name="ftpServerIP">FTP服务器地址</param>
+            <returns>上传是否成功？</returns>
+        </member>
+        <member name="M:com.taishsoft.net.clsFTPClient.CreateDirectory(System.String,System.String,System.String,System.String)">
+            <summary>
+            创建目录，静态函数
+            </summary>
+            <param name="FolderName">目录名</param>
+            <param name="ftpServerIP">FTP服务器地址</param>
+            <param name="ftpUserName">FTP 用户名</param>
+            <param name="ftpPwd">FTP 口令</param>
+        </member>
+        <member name="M:com.taishsoft.net.clsFTPClient.MakeDirectory(System.String,System.String)">
+            <summary>
+            创建目录
+            </summary>
+            <param name="FolderName">目录名</param>
+            <param name="ftpServerIP">FTP服务器地址</param>
+        </member>
+        <member name="M:com.taishsoft.net.clsFTPClient.UploadSmall(System.String,System.String,System.String,System.String,System.String)">
+            <summary>
+            上传文件，另一种方式。该文件可能是小文件
+            </summary>
+            <param name="strSouFullFileName">本地的源文件名，带完全目录</param>
+            <param name="strFtpFolderName">FTP服务器上目标路径</param>
+            <param name="ftpServerIP">FTP服务器地址</param>
+            <param name="ftpUserName">FTP 用户名</param>
+            <param name="ftpPwd">FTP 口令</param>
+        </member>
+        <member name="M:com.taishsoft.net.clsFTPClient.GetFileList(System.String,System.String,System.String,System.String)">
+            <summary>
+            获取FTP服务器目录列表，静态函数
+            </summary>
+            <param name="strFolderName">FTP服务器上路径</param>
+            <param name="ftpServerIP">FTP服务器地址</param>
+            <param name="ftpUserName">FTP 用户名</param>
+            <param name="ftpPwd">FTP 口令</param>
+            <returns>返回的目录列表，用字符串数组表示</returns>
+        </member>
+        <member name="M:com.taishsoft.net.clsFTPClient.GetFileListDetails(System.String,System.String)">
+            <summary>
+            获取目录文件详细列表（包括文件和目录）
+            </summary>
+            <param name="strFolderName">FTP服务器上路径</param>
+            <param name="ftpServerIP">FTP服务器地址</param>
+            <returns>返回的目录列表，用字符串数组表示</returns>
+        </member>
+        <member name="M:com.taishsoft.net.clsFTPClient.GetFileList(System.String,System.String)">
+            <summary>
+            获取FTP服务器目录列表
+            </summary>
+            <param name="strFolderName">FTP服务器上路径</param>
+            <param name="ftpServerIP">FTP服务器地址</param>
+            <returns>返回的目录列表，用字符串数组表示</returns>
+        </member>
+        <member name="M:com.taishsoft.net.clsFTPClient.UploadFtp(System.Web.HttpPostedFile,System.String,System.String,System.String,System.String,System.String)">
+            <summary>
+            上传文件，同名传到FTP上
+            </summary>
+            <param name="sHttpPostedFile"></param>
+            <param name="filename">FTP服务器上目标文件名</param>
+            <param name="FolderName">FTP服务器上目标路径</param>
+            <param name="ftpServerIP">FTP服务器地址</param>
+            <param name="ftpUserName">用户名</param>
+            <param name="ftpPwd">口令</param>        
+        </member>
+        <member name="M:com.taishsoft.net.clsFTPClient.CheckFileOrPath(System.String,System.String,System.String,System.String)">
+            <summary>
+            检查目录或者文件名是否存在，静态函数
+            </summary>
+            <param name="strFolderName">文件名或者目录名</param>
+            <param name="ftpServerIP">FTP服务器地址</param>
+            <param name="ftpUserName">FTP 用户名</param>
+            <param name="ftpPwd">FTP 口令</param>
+            <returns>是否存在？</returns>
+        </member>
+        <member name="M:com.taishsoft.net.clsFTPClient.CheckFileOrPath(System.String,System.String,System.String)">
+            <summary>
+            检查目录或者文件名是否存在
+            </summary>
+            <param name="strFolderName">文件名或者目录名</param>
+            <param name="ftpServerIP">FTP服务器地址</param>
+            <returns>是否存在？</returns>
+        </member>
+        <member name="M:com.taishsoft.net.clsFTPClient.DeleteFtpFile(System.String[],System.String,System.String,System.String,System.String)">
+            <summary>
+            删除FTP上的多个文件，静态函数
+            </summary>
+            <param name="strFileNameLst">需要删除的文件名列表</param>
+            <param name="FolderName">文件名或者目录名</param>
+            <param name="ftpServerIP">FTP服务器地址</param>
+            <param name="ftpUserName">FTP 用户名</param>
+            <param name="ftpPwd">FTP 口令</param>
+        </member>
+        <member name="M:com.taishsoft.net.clsFTPClient.DeleteFtpFile(System.String[],System.String,System.String)">
+            <summary>
+            删除FTP上的多个文件
+            </summary>
+            <param name="strFileNameLst">需要删除的文件名列表</param>
+            <param name="FolderName">文件名或者目录名</param>
+            <param name="ftpServerIP">FTP服务器地址</param>
+        </member>
+        <member name="M:com.taishsoft.net.clsFTPClient.DeleteFtpFile(System.String,System.String,System.String)">
+            <summary>
+            删除FTP上的单个文件
+            </summary>
+            <param name="strFileName">需要删除的文件名</param>
+            <param name="FolderName">文件名或者目录名</param>
+            <param name="ftpServerIP">FTP服务器地址</param>
+        </member>
+        <member name="M:com.taishsoft.net.clsFTPClient.DeleteFtpFolder(System.String,System.String)">
+            <summary>
+            删除FTP上的单个目录
+            </summary>
+            <param name="strFolderName">文件名或者目录名</param>
+            <param name="ftpServerIP">FTP服务器地址</param>    
+        </member>
+        <member name="P:com.taishsoft.net.clsFTPClient.UserName">
+            <summary>
+            ftp用户名
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.net.clsFTPClient.Password">
+            <summary>
+            ftp口令
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.net.clsFTPClient.IsAnonymousUser">
+            <summary>
+            是否匿名？
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.util.IPk2GetWeekValueFromDS">
+            <summary>
+            IBindListView 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.util.IPk2GetWeekValueFromDS.GetDGValue(System.Int32,System.Int32,System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="intRow">周序号</param>
+            <param name="intCol">每日的节次</param>
+            <param name="intTimesliceNumPerDay">每日排课的时间片</param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.util.IPk2GetWeekValueFromDS.GetDGValue_IsShowContextMenu(System.Int32,System.Int32,System.String,System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="intRow">周序号</param>
+            <param name="intCol">每日的节次</param>
+            <param name="strid_EduClassTask"></param>
+            <param name="intTimesliceNumPerDay">每日排课的时间片</param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.util.IPk2GetWeekValueFromDS.GetDGValue_IsCanSelected(System.Int32,System.Int32,System.String,System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="intRow">周序号</param>
+            <param name="intCol">每日的节次</param>
+            <param name="strValue"></param>
+            <param name="intTimesliceNumPerDay">每日排课的时间片</param>
+            <returns></returns>
+        </member>
+        <member name="T:com.taishsoft.util.IPk2SetValueToDS">
+            <summary>
+            ISetValueToDS 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.util.IPk2SetValueToDS.SetDSValue(System.Int32,System.Int32,System.String,System.String,System.String,System.String,System.String,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="intRow">周序号</param>
+            <param name="intCol">每日的节次</param>
+            <param name="strMenuName"></param>
+            <param name="Value"></param>
+            <param name="strReservedMemo">预留备注</param>
+            <param name="strWeekStatusId">周状态Id</param>
+            <param name="strCustomerWeek">用户自定义周</param>
+            <param name="intTimesliceNumPerDay">每日排课的时间片</param>
+            <param name="intPk2WeeksNumPerSchoolTerm">学期排课周数</param>
+            <param name="intWeeksNumPerSchoolTerm">学期周数</param>
+            <returns></returns>
+        </member>
+        <member name="T:com.taishsoft.util.IPk2GetMemoInfo">
+            <summary>
+            GetMemoInfo 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.util.IPk2GetMemoInfo.GetMemoInfo(System.Int32,System.Int32,System.String,System.Int32)">
+            <summary>
+            获取备注的值
+            </summary>
+            <param name="intRow">周序号</param>
+            <param name="intCol">每日的节次</param>
+            <param name="Value">获取的值</param>
+            <param name="intTimesliceNumPerDay">每日排课的时间片</param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.util.IPk2GetMemoInfo.GetMemoInfos(System.Int32,System.Int32,System.String,System.Int32)">
+            <summary>
+            获取备注的值
+            </summary>
+            <param name="intRow">周序号</param>
+            <param name="intCol">每日的节次</param>
+            <param name="Value">获取的值</param>
+            <param name="intTimesliceNumPerDay">每日排课的时间片</param>
+            <returns></returns>
+        </member>
+        <member name="F:com.taishsoft.util.OrderWay.RowMainOrder">
+            <summary>
+            以行为主序
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.util.OrderWay.ColMainOrder">
+            <summary>
+            以列为主序
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.util.clsPosition">
+            <summary>
+            行列位置，包括行号、列号
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.util.clsPosition.iRow">
+            <summary>
+            行号
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.util.clsPosition.iCol">
+            <summary>
+            列号
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.util.clsBiDimDistribute">
+            <summary>
+            clsBiDimDistribute 的摘要说明。
+            主要用于二维控件的分布，例如一组控件，一行3列显示
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.util.clsBiDimDistribute.GetPosition(System.Int32)">
+            <summary>
+            获取某序号(index)点的当前位置
+            </summary>
+            <param name="intIndex">点序号</param>
+            <returns>序号点的位置</returns>
+        </member>
+        <member name="M:com.taishsoft.util.clsBiDimDistribute.GetPosition_RowCol(System.Int32)">
+            <summary>
+            获取某序号(index)点的当前行列位置
+            </summary>
+            <param name="intIndex">点序号</param>
+            <returns>序号点的行列位置</returns>
+        </member>
+        <member name="M:com.taishsoft.util.clsBiDimDistribute.CalcRowHeightSum4First_n_Terms(System.Int32)">
+            <summary>
+            计算前N项行高和
+            </summary>
+            <param name="intN">前N项</param>
+            <returns>行高和</returns>
+        </member>
+        <member name="M:com.taishsoft.util.clsBiDimDistribute.CalcColWidthSum4First_n_Terms(System.Int32)">
+            <summary>
+            计算前N项列宽和
+            </summary>
+            <param name="intN">前N项</param>
+            <returns>行高和</returns>
+        </member>
+        <member name="M:com.taishsoft.util.clsBiDimDistribute.GetCtlHeigh(System.Int32)">
+            <summary>
+            获取用户控件的高度，根据内部的子控件数
+            </summary>
+            <param name="intCtlNum">子控件数</param>
+            <returns>用户控件的高度</returns>
+        </member>
+        <member name="M:com.taishsoft.util.clsBiDimDistribute.GetCtlWidth">
+            <summary>
+            获取用户控件的宽度，根据内部的控件列数
+            </summary>
+            <returns>用户控件的宽度</returns>
+        </member>
+        <member name="M:com.taishsoft.util.clsBiDimDistribute.CalcRowHeightByWeights">
+            <summary>
+            通过权重来计算行高和列宽
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.util.clsBiDimDistribute.CalcColWidthByWeights">
+            <summary>
+            通过权重来计算行高和列宽
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.util.clsBiDimDistribute.IsCalcRowHeightByWeights">
+            <summary>
+            是否通过权限来计算行高
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.util.clsBiDimDistribute.IsCalcColWidthByWeights">
+            <summary>
+            是否通过权限来计算列宽
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.util.clsBiDimDistribute.TotalTableHeight">
+            <summary>
+            总的表高
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.util.clsBiDimDistribute.TotalTableWidth">
+            <summary>
+            总的表宽
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.util.clsBiDimDistribute.HeightWeights">
+            <summary>
+            行高权重
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.util.clsBiDimDistribute.WidthWeights">
+            <summary>
+            列宽权重
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.util.clsBiDimDistribute.MinHeights">
+            <summary>
+            最小行高
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.util.clsBiDimDistribute.MinWidths">
+            <summary>
+            最小列宽
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.util.clsBiDimDistribute.UnitRowHeight">
+            <summary>
+            每单位行高
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.util.clsBiDimDistribute.UnitColWidth">
+            <summary>
+            每单位列宽
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.util.clsBiDimDistribute.CalcRowHeight">
+            <summary>
+            计算后的行高
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.util.clsBiDimDistribute.CalcColWidth">
+            <summary>
+            每单位列宽
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.util.clsExportField">
+            <summary>
+            Bind_TrueOrFalse 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.util.clsListViewSorter">
+            <summary>
+            mySorter 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.util.clsNodeObj">
+            <summary>
+            clsNodeObj 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.util.clsQueryModel">
+            <summary>
+            clsNodeObj 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.util.IBindListView">
+            <summary>
+            IBindListView 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.util.IFindClm">
+            <summary>
+            IFindClm 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.util.IGetMemoInfo">
+            <summary>
+            GetMemoInfo 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.util.IGetValueFromDialog">
+            <summary>
+            IBindListView 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.util.IGetValueFromDialog.SetValue(System.String)">
+            <summary>
+            设置值
+            </summary>
+            <param name="strValue">设置的值</param>
+        </member>
+        <member name="T:com.taishsoft.util.IGetValueFromDialog2">
+            <summary>
+            IBindListView 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.util.IGetValueFromDialog2.SetValue(System.String,System.String)">
+            <summary>
+            设置值，利用接口的可能有多个字段
+            </summary>
+            <param name="strFieldName">字段名称</param>
+            <param name="strFieldValue">字段值</param>
+        </member>
+        <member name="T:com.taishsoft.util.IGetArrayValueFromDialog">
+            <summary>
+            IBindListView 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.util.IGetArrayValueFromDialog.SetValue(System.String,System.Collections.ArrayList)">
+            <summary>
+            设置值，利用接口的可能有多个字段
+            </summary>
+            <param name="strFieldName">字段名称</param>
+            <param name="arrValue">多个字段值</param>
+        </member>
+        <member name="T:com.taishsoft.util.IGetWeekValueFromDS">
+            <summary>
+            IBindListView 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.util.INotifyEditEnd">
+            <summary>
+            INotifyEditEnd 的功能是通知结束编辑（添加、修改）。
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.util.ISetAdminCls">
+            <summary>
+            ISetTeacherInfo 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.util.ISetClassRoom">
+            <summary>
+            ISetClassRoom 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.util.ISetClassRoom.SetClassRoom(System.String,System.Int32)">
+            <summary>
+            设置教室
+            </summary>
+            <param name="id_ClassRoom">教室流水号</param>
+            <param name="intNum">序号</param>
+        </member>
+        <member name="T:com.taishsoft.util.ISetPkEduCls">
+            <summary>
+            ISetPkEduCls 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.util.ISetTeacherInfo">
+            <summary>
+            ISetTeacherInfo 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.util.ISetTeacherInfo.SetTeacherInfo(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="id_Teacher"></param>
+        </member>
+        <member name="T:com.taishsoft.util.ISetValueToDS">
+            <summary>
+            ISetValueToDS 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.util.IShceGroup">
+            <summary>
+            IShceGroup 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.util.IShceGroup.GaoShceGroup(System.Int32)">
+            <summary>
+            高ShceGroup
+            </summary>
+            <param name="intNum"></param>
+        </member>
+        <member name="M:com.taishsoft.util.IShceGroup.ZhongShceGroup(System.Int32)">
+            <summary>
+            中ShceGroup
+            </summary>
+            <param name="intNum"></param>
+        </member>
+        <member name="M:com.taishsoft.util.IShceGroup.DiShceGroup(System.Int32)">
+            <summary>
+            低ShceGroup
+            </summary>
+            <param name="intNum"></param>
+        </member>
+        <member name="M:com.taishsoft.util.IShceGroup.DelShceGroup(System.Int32)">
+            <summary>
+            删除ShceGroup
+            </summary>
+            <param name="intNum"></param>
+        </member>
+    </members>
+</doc>

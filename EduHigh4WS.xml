@@ -1,0 +1,1748 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>EduHigh4WS</name>
+    </assembly>
+    <members>
+        <member name="T:EduHigh4WS.clsCourseLearningCaseWS">
+            <summary>
+            课程学习案例(CourseLearningCase)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsCourseLearningCaseWS.arrCourseLearningCaseObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsCourseLearningCaseWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:EduHigh4WS.clsCourseLearningCaseWS.GetCourseLearningCaseServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh4WS.clsCourseLearningCaseWS.BindLv_CourseLearningCase(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:EduHigh4WS.clsCourseLearningCaseWS.CheckPropertyNew(EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN)">
+            <summary>
+            检查对象字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4WS_CheckPropertyNew)
+            </summary>
+        </member>
+        <member name="M:EduHigh4WS.clsCourseLearningCaseWS.GetDataTable_CourseLearningCaseWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsCourseLearningCaseWS.GetDataTable_TopCourseLearningCaseWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsCourseLearningCaseWS.GetDataTable_CourseLearningCaseByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsCourseLearningCaseWS.GetCourseLearningCaseWs(EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objCourseLearningCaseEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsCourseLearningCaseWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsCourseLearningCaseWS.GetFirstCourseLearningCase_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsCourseLearningCaseWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:EduHigh4WS.clsCourseLearningCaseWS.GetObjById_CourseLearningCase_Cache(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "strId_CourseLearningCase">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsCourseLearningCaseWS.UpdateBySqlWithCondition(EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN,System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_UpdateBySqlWithCondition)
+            </summary>
+            <param name = "objCourseLearningCaseEN">需要修改的对象</param>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsCourseLearningCaseWS.GetMaxStrIdWs">
+            <summary>
+            获取当前表关键字值的最大值,再加1,避免重复
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetMaxStrId)
+            </summary>
+            <returns>当前表关键字值的最大值,再加1</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsCourseLearningCaseWS.GetMaxStrIdByPrefixWs(System.String)">
+            <summary>
+            根据前缀获取当前表关键字值的最大值,再加1,避免重复
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetMaxStrIdByPrefix)
+            </summary>
+            <returns>当前表关键字值的最大值,再加1</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsCourseLearningCaseWS.getStrLen(System.String)">
+            <summary>
+            获取字符串长度,其中汉字为2个字节,英文为1个字节
+            (AutoGCLib.AutoGCPubFuncV6:GengetStrLen)
+            </summary>
+            <param name = "strTemp">给定的原字符串</param>
+            <returns>返回字符串长度</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsCourseLearningCaseWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:EduHigh4WS.clsvCourseLearningCaseWS">
+            <summary>
+            v课程学习案例(vCourseLearningCase)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsvCourseLearningCaseWS.arrvCourseLearningCaseObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsvCourseLearningCaseWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:EduHigh4WS.clsvCourseLearningCaseWS.GetvCourseLearningCaseServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh4WS.clsvCourseLearningCaseWS.BindLv_vCourseLearningCase(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:EduHigh4WS.clsvCourseLearningCaseWS.GetDataTable_vCourseLearningCaseWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsvCourseLearningCaseWS.GetDataTable_TopvCourseLearningCaseWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsvCourseLearningCaseWS.GetDataTable_vCourseLearningCaseByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsvCourseLearningCaseWS.GetvCourseLearningCaseWs(EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objvCourseLearningCaseEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsvCourseLearningCaseWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsvCourseLearningCaseWS.GetFirstvCourseLearningCase_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsvCourseLearningCaseWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:EduHigh4WS.clsvCourseLearningCaseWS.GetObjById_CourseLearningCase_Cache(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "strId_CourseLearningCase">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsvCourseLearningCaseWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:EduHigh4WS.clsvCourseLearningCase_BaseWS">
+            <summary>
+            v课程学习案例_Base(vCourseLearningCase_Base)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsvCourseLearningCase_BaseWS.arrvCourseLearningCase_BaseObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsvCourseLearningCase_BaseWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:EduHigh4WS.clsvCourseLearningCase_BaseWS.GetvCourseLearningCase_BaseServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh4WS.clsvCourseLearningCase_BaseWS.BindCbo_Id_CourseLearningCase(System.Windows.Forms.ComboBox)">
+            <summary>
+            绑定基于Win的下拉框
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_ComboBoxBindFunction)
+            </summary>
+            <param name="objComboBox">需要绑定当前表的下拉框</param>
+        </member>
+        <member name="M:EduHigh4WS.clsvCourseLearningCase_BaseWS.BindDdl_Id_CourseLearningCase(System.Web.UI.WebControls.DropDownList)">
+            <summary>
+            绑定基于Web的下拉框
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_DdlBindFunction)
+            </summary>
+            <param name="objDDL">需要绑定当前表的下拉框</param>
+        </member>
+        <member name="M:EduHigh4WS.clsvCourseLearningCase_BaseWS.BindLv_vCourseLearningCase_Base(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:EduHigh4WS.clsvCourseLearningCase_BaseWS.GetDataTable_vCourseLearningCase_BaseWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsvCourseLearningCase_BaseWS.GetDataTable_TopvCourseLearningCase_BaseWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsvCourseLearningCase_BaseWS.GetDataTable_vCourseLearningCase_BaseByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsvCourseLearningCase_BaseWS.GetvCourseLearningCase_BaseWs(EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objvCourseLearningCase_BaseEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsvCourseLearningCase_BaseWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsvCourseLearningCase_BaseWS.GetFirstvCourseLearningCase_Base_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsvCourseLearningCase_BaseWS.GetCourseLearningCaseNameById_CourseLearningCase_Cache(System.String)">
+            <summary>
+            根据关键字获取相关名称, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecNameByKey_Cache)
+            </summary>
+            <param name = "strId_CourseLearningCase">所给的关键字</param>
+            <returns>根据关键字获取的名称</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsvCourseLearningCase_BaseWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:EduHigh4WS.clsvCourseLearningCase_BaseWS.GetObjById_CourseLearningCase_Cache(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "strId_CourseLearningCase">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsvCourseLearningCase_BaseWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:EduHigh4WS.clsMicroteachAppraiseWS">
+            <summary>
+            微格案例定性评议表(MicroteachAppraise)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsMicroteachAppraiseWS.arrMicroteachAppraiseObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsMicroteachAppraiseWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:EduHigh4WS.clsMicroteachAppraiseWS.GetMicroteachAppraiseServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh4WS.clsMicroteachAppraiseWS.BindLv_MicroteachAppraise(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:EduHigh4WS.clsMicroteachAppraiseWS.CheckPropertyNew(EduHigh4WS.ServiceReferenceMicroteachAppraise.clsMicroteachAppraiseEN)">
+            <summary>
+            检查对象字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4WS_CheckPropertyNew)
+            </summary>
+        </member>
+        <member name="M:EduHigh4WS.clsMicroteachAppraiseWS.GetDataTable_MicroteachAppraiseWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsMicroteachAppraiseWS.GetDataTable_TopMicroteachAppraiseWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsMicroteachAppraiseWS.GetDataTable_MicroteachAppraiseByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsMicroteachAppraiseWS.GetMicroteachAppraiseWs(EduHigh4WS.ServiceReferenceMicroteachAppraise.clsMicroteachAppraiseEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objMicroteachAppraiseEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsMicroteachAppraiseWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsMicroteachAppraiseWS.GetFirstMicroteachAppraise_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsMicroteachAppraiseWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:EduHigh4WS.clsMicroteachAppraiseWS.GetObjByid_MicroteachAppraise_Cache(System.Int64)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "lngid_MicroteachAppraise">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsMicroteachAppraiseWS.AddNewRecordBySql2WithReturnKey(EduHigh4WS.ServiceReferenceMicroteachAppraise.clsMicroteachAppraiseEN)">
+            <summary>
+            把表对象添加到数据库中,并且返回该记录的关键字(针对Identity关键字)
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_AddNewRecordBySql2WithReturnKey)
+            </summary>
+            <param name = "objMicroteachAppraiseEN">需要添加的表对象</param>
+            <returns>返回新添加记录的关键字</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsMicroteachAppraiseWS.UpdateBySqlWithCondition(EduHigh4WS.ServiceReferenceMicroteachAppraise.clsMicroteachAppraiseEN,System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_UpdateBySqlWithCondition)
+            </summary>
+            <param name = "objMicroteachAppraiseEN">需要修改的对象</param>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsMicroteachAppraiseWS.getStrLen(System.String)">
+            <summary>
+            获取字符串长度,其中汉字为2个字节,英文为1个字节
+            (AutoGCLib.AutoGCPubFuncV6:GengetStrLen)
+            </summary>
+            <param name = "strTemp">给定的原字符串</param>
+            <returns>返回字符串长度</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsMicroteachAppraiseWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:EduHigh4WS.clsvMicroteachAppraiseWS">
+            <summary>
+            微格案例评议信息表视图(vMicroteachAppraise)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsvMicroteachAppraiseWS.arrvMicroteachAppraiseObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsvMicroteachAppraiseWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:EduHigh4WS.clsvMicroteachAppraiseWS.GetvMicroteachAppraiseServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh4WS.clsvMicroteachAppraiseWS.BindLv_vMicroteachAppraise(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:EduHigh4WS.clsvMicroteachAppraiseWS.GetDataTable_vMicroteachAppraiseWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsvMicroteachAppraiseWS.GetDataTable_TopvMicroteachAppraiseWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsvMicroteachAppraiseWS.GetDataTable_vMicroteachAppraiseByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsvMicroteachAppraiseWS.GetvMicroteachAppraiseWs(EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objvMicroteachAppraiseEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsvMicroteachAppraiseWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsvMicroteachAppraiseWS.GetFirstvMicroteachAppraise_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsvMicroteachAppraiseWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:EduHigh4WS.clsvMicroteachAppraiseWS.GetObjByid_MicroteachAppraise_Cache(System.Int64)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "lngid_MicroteachAppraise">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:EduHigh4WS.clsvMicroteachAppraiseWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:EduHigh4WS.clsCollegeWS">
+            <summary>
+            学院表(College)
+            </summary>
+        </member>
+        <member name="M:EduHigh4WS.clsCollegeWS.GetCollegeServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh4WS.clsCollegeWS.BindDdl_id_College(System.Web.UI.WebControls.DropDownList)">
+            绑定下拉框的函数代码
+        </member>
+        <member name="T:EduHigh4WS.clsDict_PageName_Dic">
+            <summary>
+            页面、目录字典
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsDict_PageName_Dic.arrPageName">
+            <summary>
+            页面名称
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsDict_PageName_Dic.arrDir">
+            <summary>
+            目录名称
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsDict_PageName_Dic.mbolIsInitDict">
+            <summary>
+            是否初始化字典
+            </summary>
+        </member>
+        <member name="M:EduHigh4WS.clsDict_PageName_Dic.InitDict">
+            <summary>
+            初始化页面、目录字典
+            </summary>
+        </member>
+        <member name="M:EduHigh4WS.clsDict_PageName_Dic.GetDir4PageName(System.String)">
+            <summary>
+            根据页面名称获取相应的目录
+            </summary>
+            <param name="strPageName"></param>
+            <returns></returns>
+        </member>
+        <member name="T:EduHigh4WS.clsPubClass4WS">
+            <summary>
+            针对转换类的公共类函数
+            </summary>
+        </member>
+        <member name="M:EduHigh4WS.clsPubClass4WS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AGC_CSV7.BusinessLogicEx.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:EduHigh4WS.clsSysPara">
+            <summary>
+            clsSysPara。
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsSysPara.CurrPrjId">
+            <summary>
+            当前工程ID
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsSysPara.CurrSelPrjId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsSysPara.strUserId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsSysPara.strXMLFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsSysPara.strXMLFileName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsSysPara.strXMLDirectory">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsSysPara.strXmlSpParaFileName">
+            <summary>
+            用于定义SQL存储过程的XML文件名称
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsSysPara.ConfigFileName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsSysPara.strXmlDataSourceFileName">
+            <summary>
+            Xml数据源
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsSysPara.bolIsUseXmlDataSource">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsSysPara.strConnectStrName">
+            连接串名称
+        </member>
+        <member name="F:EduHigh4WS.clsSysPara.bolIsUseConnectStrName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsSysPara.TempWebFolder">
+            <summary>
+            临时文件目录FOR WEB
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsSysPara.T1empFileFolderBak">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsSysPara.UpLoadFilesWebFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsSysPara.UpLoadFilesFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsSysPara.DownLoadFilesWebFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsSysPara.DownLoadFilesFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsSysPara.FileSvrFileName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsSysPara.ErrorPage">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsSysPara.SuccessPage">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsSysPara.strCurrIPAddressAndPort">
+            <summary>
+            当前机器的IPAddress
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsSysPara.strCurrIPAddressAndPort_Local">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsSysPara.strCurrPrx">
+            <summary>
+            当前机器的端口号
+            </summary>
+        </member>
+        <member name="F:EduHigh4WS.clsSysPara.bolIsLocalHost">
+            <summary>
+            是否本机调试状态
+            </summary>
+        </member>
+        <member name="P:EduHigh4WS.clsSysPara.IsLocalHost">
+            <summary>
+            是否本机调试状态
+            </summary>
+        </member>
+        <member name="T:EduHigh4WS.clsSysPara4WS">
+            <summary>
+            clsSysPara。
+            </summary>
+        </member>
+        <member name="P:EduHigh4WS.clsSysPara4WS.strCurrIPAddressAndPort">
+            <summary>
+            当前机器的IPAddress
+            </summary>
+        </member>
+        <member name="P:EduHigh4WS.clsSysPara4WS.strCurrIPAddressAndPort_Local">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:EduHigh4WS.clsSysPara4WS.strCurrPrx">
+            <summary>
+            当前机器的端口号
+            </summary>
+        </member>
+        <member name="P:EduHigh4WS.clsSysPara4WS.bolIsLocalHost">
+            <summary>
+            是否本机调试状态
+            </summary>
+        </member>
+        <member name="T:EduHigh4WS.ServiceReferenceCollege.clsCollegeEN">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCollege.clsCollegeEN.id_College">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCollege.clsCollegeEN.CollegeID">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCollege.clsCollegeEN.CollegeName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCollege.clsCollegeEN.IsVisible">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCollege.clsCollegeEN.Memo">
+            <remarks/>
+        </member>
+        <member name="T:EduHigh4WS.ServiceReferenceCollege.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCollege.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCollege.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCollege.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="T:EduHigh4WS.clsDBAWS">
+            <summary>
+            学院表(DBA)
+            </summary>
+        </member>
+        <member name="M:EduHigh4WS.clsDBAWS.GetDBAServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.Id_CourseLearningCase">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.CourseLearningCaseID">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.CourseLearningCaseName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.CourseLearningCaseText">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.CourseLearningCaseTheme">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.CourseLearningCaseDate">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.CourseLearningCaseTime">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.CourseLearningCaseDateIn">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.CourseLearningCaseTimeIn">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.id_CaseType">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.id_CourseLearningCaseType">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.OwnerId">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.id_StudyLevel">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.id_TeachingPlan">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.id_Discipline">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.BrowseCount">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.id_SenateGaugeVersion">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.id_TeachSkill">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.CaseLevelId">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.DocFile">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.IsNeedGeneWord">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.WordCreateDate">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.IsVisible">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.IsDualVideo">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.id_XzCollege">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.id_XzMajor">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.CourseId">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.TeachingSolutionId">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.CourseChapterId">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.ViewCount">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.IsShow">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.DownloadNumber">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.FileIntegration">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.LikeCount">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.CollectionCount">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.RecommendedDegreeId">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.ftpFileType">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.VideoUrl">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.VideoPath">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.ResErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.UpdUserId">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsCourseLearningCaseEN.Memo">
+            <remarks/>
+        </member>
+        <member name="T:EduHigh4WS.ServiceReferenceCourseLearningCase.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceCourseLearningCase.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="T:EduHigh4WS.ServiceReferenceMicroteachAppraise.clsMicroteachAppraiseEN">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceMicroteachAppraise.clsMicroteachAppraiseEN.id_MicroteachAppraise">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceMicroteachAppraise.clsMicroteachAppraiseEN.FuncModuleId">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceMicroteachAppraise.clsMicroteachAppraiseEN.id_MicroteachCase">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceMicroteachAppraise.clsMicroteachAppraiseEN.id_AppraiseType">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceMicroteachAppraise.clsMicroteachAppraiseEN.AppraiseTheme">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceMicroteachAppraise.clsMicroteachAppraiseEN.AppraiseContent">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceMicroteachAppraise.clsMicroteachAppraiseEN.AppraiseDate">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceMicroteachAppraise.clsMicroteachAppraiseEN.AppraiseTime">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceMicroteachAppraise.clsMicroteachAppraiseEN.IsVisual">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceMicroteachAppraise.clsMicroteachAppraiseEN.IsElite">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceMicroteachAppraise.clsMicroteachAppraiseEN.ExcellentOne">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceMicroteachAppraise.clsMicroteachAppraiseEN.ExcellentTwo">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceMicroteachAppraise.clsMicroteachAppraiseEN.SuggestOne">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceMicroteachAppraise.clsMicroteachAppraiseEN.SuggestTwo">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceMicroteachAppraise.clsMicroteachAppraiseEN.MicroteachAppriseScore">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceMicroteachAppraise.clsMicroteachAppraiseEN.VideoStopTime">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceMicroteachAppraise.clsMicroteachAppraiseEN.BrowseCount">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceMicroteachAppraise.clsMicroteachAppraiseEN.UserId">
+            <remarks/>
+        </member>
+        <member name="T:EduHigh4WS.ServiceReferenceMicroteachAppraise.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceMicroteachAppraise.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceMicroteachAppraise.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceMicroteachAppraise.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceMicroteachAppraise.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceMicroteachAppraise.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferenceMicroteachAppraise.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="T:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.Id_CourseLearningCase">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.CourseLearningCaseID">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.CourseLearningCaseName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.CourseLearningCaseText">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.CourseLearningCaseTheme">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.CourseLearningCaseDate">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.CourseLearningCaseTime">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.CourseLearningCaseDateIn">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.CourseLearningCaseTimeIn">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.id_CaseType">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.CaseTypeName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.id_CourseLearningCaseType">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.CourseLearningCaseTypeName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.OwnerId">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.id_StudyLevel">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.StudyLevelName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.id_TeachingPlan">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.id_Discipline">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.DisciplineID">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.DisciplineName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.id_SenateGaugeVersion">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.senateGaugeVersionID">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.senateGaugeVersionName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.senateGaugeVersionTtlScore">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.IsUse">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.VersionNo">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.id_TeachSkill">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.TeachSkillID">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.SkillTypeName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.TeachSkillName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.TeachSkillTheory">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.TeachSkillOperMethod">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.id_SkillType">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.SkillTypeID">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.CaseLevelId">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.CaseLevelName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.DocFile">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.IsNeedGeneWord">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.WordCreateDate">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.IsVisible">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.IsDualVideo">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.id_XzCollege">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.CollegeID">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.CollegeName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.CollegeNameA">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.id_XzMajor">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.MajorID">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.MajorName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.CourseId">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.CourseCode">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.CourseName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.CourseChapterId">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.CourseChapterName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.ChapterId">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.ParentNodeID">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.CourseChapterReferred">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.SectionId">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.ParentNodeReferred">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.ParentNodeName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.ViewCount">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.IsShow">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.DownloadNumber">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.FileIntegration">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.LikeCount">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.CollectionCount">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.RecommendedDegreeId">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.RecommendedDegreeName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.ftpFileType">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.VideoUrl">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.VideoPath">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.ResErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.UpdUserId">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.IsHaveVideo">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.BrowseCount4Case">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.OwnerName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsvCourseLearningCaseEN.OwnerNameWithId">
+            <remarks/>
+        </member>
+        <member name="T:EduHigh4WS.ServiceReferencevCourseLearningCase.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="T:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.Id_CourseLearningCase">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.CourseLearningCaseID">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.CourseLearningCaseName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.CourseLearningCaseText">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.CourseLearningCaseTheme">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.CourseLearningCaseDate">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.CourseLearningCaseTime">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.CourseLearningCaseDateIn">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.CourseLearningCaseTimeIn">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.id_CaseType">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.CaseTypeName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.id_CourseLearningCaseType">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.CourseLearningCaseTypeName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.OwnerId">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.id_StudyLevel">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.StudyLevelName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.id_TeachingPlan">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.id_Discipline">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.DisciplineID">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.DisciplineName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.id_SenateGaugeVersion">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.senateGaugeVersionID">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.senateGaugeVersionName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.senateGaugeVersionTtlScore">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.IsUse">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.VersionNo">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.id_TeachSkill">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.TeachSkillID">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.SkillTypeName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.TeachSkillName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.TeachSkillTheory">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.TeachSkillOperMethod">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.id_SkillType">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.SkillTypeID">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.CaseLevelId">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.CaseLevelName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.DocFile">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.IsNeedGeneWord">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.WordCreateDate">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.IsVisible">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.IsDualVideo">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.id_XzCollege">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.CollegeID">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.CollegeName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.CollegeNameA">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.id_XzMajor">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.MajorID">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.MajorName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.CourseId">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.CourseCode">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.CourseName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.CourseChapterId">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.CourseChapterName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.ChapterId">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.ParentNodeID">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.CourseChapterReferred">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.ChapterName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.ChapterName_Sim">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.SectionName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.SectionName_Sim">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.SectionId">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.ParentNodeReferred">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.ParentNodeName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.ViewCount">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.IsShow">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.DownloadNumber">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.FileIntegration">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.LikeCount">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.CollectionCount">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.RecommendedDegreeId">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.RecommendedDegreeName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.ftpFileType">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.VideoUrl">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.VideoPath">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.ResErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.BrowseCount4Case">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.OwnerName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsvCourseLearningCase_BaseEN.OwnerNameWithId">
+            <remarks/>
+        </member>
+        <member name="T:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevCourseLearningCase_Base.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="T:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.id_MicroteachAppraise">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.FuncModuleId">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.FuncModuleName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.id_MicroteachCase">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.MicroteachCaseID">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.MicroteachCaseName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.id_AppraiseType">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.AppraiseTypeName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.OwnerId">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.OwnerName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.UserId">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.UserName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.AppraiseTheme">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.AppraiseContent">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.AppraiseDate">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.AppraiseTime">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.ExcellentOne">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.ExcellentTwo">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.SuggestOne">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.SuggestTwo">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.MicroteachAppriseScore">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.BrowseCount">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.CollegeID">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.CollegeName">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.VideoStopTime">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.IsElite">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.IsVisual">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.MicroteachCaseDate">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.OwnerNameWithId">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.UserNameWithUserId">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.BrowseCount4Case">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.id_XzCollege">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsvMicroteachAppraiseEN.CollegeNameA">
+            <remarks/>
+        </member>
+        <member name="T:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:EduHigh4WS.ServiceReferencevMicroteachAppraise.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>MyRequestFilter</name>
+    </assembly>
+    <members>
+        <member name="P:MyRequestFilter.inputFilter.IsValid">
+            <summary>
+            是否合法
+            </summary>
+        </member>
+        <member name="P:MyRequestFilter.inputFilter.ErrMsg">
+            <summary>
+            错误信息
+            </summary>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,393 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>AGCCS4WS</name>
+    </assembly>
+    <members>
+        <member name="T:AGCCS4WS.clsTestWS">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:AGCCS4WS.clsTestWS.GetTestSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:AGCCS4WS.clsTestWS.HelloWorld(System.String)">
+            <summary>
+            根据用户登录名获取Hello
+            </summary>
+            <param name="strLoginName">用户登录名</param>        
+            <returns>返回Hello</returns>
+        </member>
+        <member name="T:AGC_CSV74WS.clsUserCodePathWS">
+            <summary>
+            用户生成路径(UserCodePath)
+            </summary>
+        </member>
+        <member name="M:AGC_CSV74WS.clsUserCodePathWS.GetUserCodePathServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:AGC_CSV74WS.clsUserCodePathWS.BindLv_UserCodePath(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:AGC_CSV74WS.clsUserCodePathWS.CheckPropertyNew(AGCCS4WS.ServiceReferenceUserCodePath.clsUserCodePathEN)">
+            <summary>
+            检查字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            </summary>
+        </member>
+        <member name="M:AGC_CSV74WS.clsUserCodePathWS.GetUserCodePathObjList(System.String)">
+            该函数不存在:Gen_4Ws_GetFirstID_S
+            该函数不存在:Gen_4Ws_GetFirstObject_S
+        </member>
+        <member name="M:AGC_CSV74WS.clsUserCodePathWS.AddNewRecordBySql2WithReturnKey(AGCCS4WS.ServiceReferenceUserCodePath.clsUserCodePathEN)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC_CSV74WS.clsUserCodePathWS.UpdateBySqlWithCondition(AGCCS4WS.ServiceReferenceUserCodePath.clsUserCodePathEN,System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="T:AGCCS4WS.clsTranslateWS">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:AGCCS4WS.clsTranslateWS.GetSrv_PrjTabSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:AGCCS4WS.clsTranslateWS.GetFieldCnNameByFieldName(System.String,System.String,System.String)">
+            <summary>
+            用户登录函数
+            </summary>
+            <param name="strUserId">用户ID</param>
+            <param name="strPassword">口令</param>
+            <returns>是否成功？</returns>
+        </member>
+        <member name="M:AGCCS4WS.clsTranslateWS.HelloWorld(System.String)">
+            <summary>
+            根据用户登录名获取用户Id
+            </summary>
+            <param name="strLoginName">用户登录名</param>        
+            <returns>返回strUserId</returns>
+        </member>
+        <member name="T:AGCCS4WS.clsSysPara4WS">
+            <summary>
+            clsSysPara。
+            </summary>
+        </member>
+        <member name="P:AGCCS4WS.clsSysPara4WS.strCurrIPAddressAndPort">
+            <summary>
+            当前机器的IPAddress
+            </summary>
+        </member>
+        <member name="P:AGCCS4WS.clsSysPara4WS.strCurrIPAddressAndPort_Local">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:AGCCS4WS.clsSysPara4WS.strCurrPrx">
+            <summary>
+            当前机器的端口号
+            </summary>
+        </member>
+        <member name="P:AGCCS4WS.clsSysPara4WS.bolIsLocalHost">
+            <summary>
+            是否本机调试状态
+            </summary>
+        </member>
+        <member name="T:AGCCS4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN">
+            <remarks/>
+        </member>
+        <member name="T:AGCCS4WS.ServiceReferencevUserCodePath.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferencevUserCodePath.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferencevUserCodePath.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferencevUserCodePath.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.mId">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.UserId">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.UserName">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.PrjId">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.PrjName">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.CodeTypeId">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.CodeTypeName">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.CodePath">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.CodePathBackup">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.UserStateId">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.UserStateName">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.DepartmentName">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.IsTemplate">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.UpdUserId">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.DepartMentId">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="T:AGCCS4WS.ServiceReferenceUserCodePath.clsUserCodePathEN">
+            <remarks/>
+        </member>
+        <member name="T:AGCCS4WS.ServiceReferenceUserCodePath.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferenceUserCodePath.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferenceUserCodePath.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferenceUserCodePath.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.mId">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.PrjId">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.CodeTypeId">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.CodePath">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.CodePathBackup">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.IsTemplate">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.UpdUserId">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.UserId">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:AGCCS4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="T:AGC_CSV74WS.clsvUserCodePathWS">
+            <summary>
+            vUserCodePath(vUserCodePath)
+            </summary>
+        </member>
+        <member name="M:AGC_CSV74WS.clsvUserCodePathWS.GetvUserCodePathServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:AGC_CSV74WS.clsvUserCodePathWS.BindLv_vUserCodePath(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="T:AGCCS4WS.clsSysPara">
+            <summary>
+            clsSysPara。
+            </summary>
+        </member>
+        <member name="F:AGCCS4WS.clsSysPara.CurrPrjId">
+            <summary>
+            当前工程ID
+            </summary>
+        </member>
+        <member name="F:AGCCS4WS.clsSysPara.CurrSelPrjId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGCCS4WS.clsSysPara.strUserId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGCCS4WS.clsSysPara.strXMLFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGCCS4WS.clsSysPara.strXMLFileName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGCCS4WS.clsSysPara.strXMLDirectory">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGCCS4WS.clsSysPara.strXmlSpParaFileName">
+            <summary>
+            用于定义SQL存储过程的XML文件名称
+            </summary>
+        </member>
+        <member name="F:AGCCS4WS.clsSysPara.ConfigFileName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGCCS4WS.clsSysPara.strXmlDataSourceFileName">
+            <summary>
+            Xml数据源
+            </summary>
+        </member>
+        <member name="F:AGCCS4WS.clsSysPara.bolIsUseXmlDataSource">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGCCS4WS.clsSysPara.strConnectStrName">
+            连接串名称
+        </member>
+        <member name="F:AGCCS4WS.clsSysPara.bolIsUseConnectStrName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGCCS4WS.clsSysPara.TempWebFolder">
+            <summary>
+            临时文件目录FOR WEB
+            </summary>
+        </member>
+        <member name="F:AGCCS4WS.clsSysPara.TempFileFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGCCS4WS.clsSysPara.UpLoadFilesWebFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGCCS4WS.clsSysPara.UpLoadFilesFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGCCS4WS.clsSysPara.DownLoadFilesWebFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGCCS4WS.clsSysPara.DownLoadFilesFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGCCS4WS.clsSysPara.FileSvrFileName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGCCS4WS.clsSysPara.ErrorPage">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGCCS4WS.clsSysPara.SuccessPage">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGCCS4WS.clsSysPara.strCurrIPAddressAndPort">
+            <summary>
+            当前机器的IPAddress
+            </summary>
+        </member>
+        <member name="F:AGCCS4WS.clsSysPara.strCurrIPAddressAndPort_Local">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGCCS4WS.clsSysPara.strCurrPrx">
+            <summary>
+            当前机器的端口号
+            </summary>
+        </member>
+        <member name="F:AGCCS4WS.clsSysPara.bolIsLocalHost">
+            <summary>
+            是否本机调试状态
+            </summary>
+        </member>
+    </members>
+</doc>

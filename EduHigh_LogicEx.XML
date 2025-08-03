@@ -1,0 +1,2123 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>EduHigh_LogicEx</name>
+    </assembly>
+    <members>
+        <member name="T:EduHigh.clsPracticeScoreEx">
+            <summary>
+            实习成绩表(PracticeScore)
+            </summary>
+        </member>
+        <member name="M:EduHigh.clsPracticeScoreEx.BindLv_PracticeScore(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduHigh.clsPracticeScoreEx.GetPracticeScoreObjByid_PracticeScore(System.Int64)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            </summary>
+            <param name="lngid_PracticeScore">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:EduHigh.clsPracticeScoreEx.DelRecordEx(System.Int64,System.String)">
+            <summary>
+            功能：删除关键字所指定的记录
+            </summary>
+            <param name="lngid_PracticeScore">给定的关键字值</param>
+            <returns>如果删除成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:EduHigh.clsPracticeScoreEx.PracticeScoreUpDate(System.String,System.String,System.String)">
+            <summary>
+            重新计算一个学生某学段的实习成绩
+            </summary>
+            <param name="strId_StudentInfo">学生流水号</param>
+            <param name="strId_PracticeEntry">实习项目流水号</param>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseSenateGaugeSubItemsEx.ValidateIsUserSubItem(System.String)">
+            <summary>
+            检查此子指标是否被使用，如使用则返回TRUE，否则为FALSE
+            </summary>
+            <param name="SubItemID">SubItemID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseSenateGaugeItemsEx.GetTotalWeightFromVersion(System.String)">
+            <summary>
+            获取给定版本指标的权重的总和
+            </summary>
+            <param name="VersionID">给定版本</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseSenateGaugeItemsEx.GetOtherTotalWeightFromVersion(System.String,System.String)">
+            <summary>
+            获取给定版本指标的权重的总和
+            </summary>
+            <param name="VersionID">给定版本</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseSenateGaugeItemsEx.GetWeightFromItem(System.String)">
+            <summary>
+            获取给定指标的权重
+            </summary>
+            <param name="ItemID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseSenateGaugeItemsEx.ValidateIsUserItem(System.String)">
+            <summary>
+            检查此指标是否被使用，如使用则返回TRUE，否则为FALSE
+            </summary>
+            <param name="ItemID">ItemID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseSenateGaugeItemsEx.ValidateHasSubItem(System.String)">
+            <summary>
+            检查此指标是否有子项，如使用则返回TRUE，否则为FALSE
+            </summary>
+            <param name="ItemID">ItemID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseSenateGaugeItemsEx.GetScoreFromVersion(System.String)">
+            <summary>
+            获取给定案例ID的量规版本总分
+            </summary>
+            <param name="MicroteachCaseID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsSenateGaugeEx.SetCurrentVersion(System.String)">
+            <summary>
+            设给定id_senateGauge为当前版本
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsSenateGaugeEx.GetTotalWeightFromVersion(System.String)">
+            <summary>
+            获取给定版本的权重的总和
+            </summary>
+            <param name="VersionID">给定版本</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsSenateGaugeEx.GetScoreFromVersion(System.String)">
+            <summary>
+            获取给定版本ID的权重
+            </summary>
+            <param name="VersionID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsSenateGaugeEx.IsFullVersion(System.String)">
+            <summary>
+            检测指定ID是否满足条件
+            </summary>
+            <param name="versionID">ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsSenateGaugeEx.GetVersionIDFromSenageID(System.String)">
+            <summary>
+            获取当前定量ID所属版本
+            </summary>
+            <param name="SenageID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsSenateGaugeEx.ValidateIsUserVersion(System.String)">
+            <summary>
+            检查此版本是否被使用，如使用则返回TRUE，否则为FALSE
+            </summary>
+            <param name="VersionID">版本ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsvUserOfStudent.IsExist(System.String)">
+            <summary>
+            判断当前表中是否存在给定关键字值的记录
+            </summary>
+            <param name="strid_User">给定的关键字值</param>
+            <returns>返回是否存在?</returns>
+        </member>
+        <member name="M:EduHigh.clsvUserOfStudent.GetID(System.String)">
+            <summary>
+            获取当前表满足条件的所有记录的关键字值列表
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的关键字值列表</returns>
+        </member>
+        <member name="M:EduHigh.clsvUserOfStudent.GetFirstID(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:EduHigh.clsvUserOfStudent.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.id_User">
+            <summary>
+            用户流水号
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.UserID">
+            <summary>
+            用户ID
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.Password">
+            <summary>
+            密码
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.Birthday">
+            <summary>
+            出生日期
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.Duty">
+            <summary>
+            职位
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.PostCode">
+            <summary>
+            邮编
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.HomePhone">
+            <summary>
+            住宅电话
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.Email">
+            <summary>
+            电子邮箱
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.id_Grade">
+            <summary>
+            年级流水号
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.GradeName">
+            <summary>
+            年级名称
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.id_Major">
+            <summary>
+            专业流水号
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.MajorName">
+            <summary>
+            专业名称
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.SexDesc">
+            <summary>
+            性别名称
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.StuTypeDesc">
+            <summary>
+            学生类别名称
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.PoliticsName">
+            <summary>
+            政治面貌
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.UniZoneDesc">
+            <summary>
+            校区名称
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.id_Identity">
+            <summary>
+            身份流水号
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.id_College">
+            <summary>
+            学院流水号
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.CollegeName">
+            <summary>
+            学院名称
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.UserStateId">
+            <summary>
+            用户状态ID
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.StuTeacherID">
+            <summary>
+            学工号
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.AdminClassName">
+            <summary>
+            行政班级名称
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.id_StudentInfo">
+            <summary>
+            学生流水号
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.StuID">
+            <summary>
+            学号
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.StuName">
+            <summary>
+            姓名
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.NativePlace">
+            <summary>
+            籍贯
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.IDCardNo">
+            <summary>
+            身份证号
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.StuCardNo">
+            <summary>
+            学生证号
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.LiveAddress">
+            <summary>
+            居住地址
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.EnrollmentDate">
+            <summary>
+            入校日期
+            </summary>
+        </member>
+        <member name="P:EduHigh.clsvUserOfStudent.NickName">
+            <summary>
+            昵称
+            </summary>
+        </member>
+        <member name="M:EduHigh.clsTeacherInfoEx.GetTeacherIDByID(System.String)">
+            <summary>
+            通过教职工号，获取相应的流水号
+            </summary>
+            <param name="ID">教职工号</param>
+            <returns>流水号</returns>
+        </member>
+        <member name="M:EduHigh.clsTeacherInfoEx.GetTeacherID(System.String)">
+            <summary>
+            判断教师表中当前用户是否存在
+            </summary>
+            <param name="UserID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsTeacherInfoEx.GetTeacherInfoObjByid_Teacher(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            </summary>
+            <param name="strid_Teacher">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="T:EduHigh.clsPubVar">
+            <summary>
+            clsPubVar 的摘要说明
+            </summary>
+        </member>
+        <member name="M:EduHigh.clsPubVar.GetGPLoginScript(System.String,System.String)">
+            <summary>
+            获取登录BB的脚本代码
+            </summary>
+            <param name="strUserId">用户ID</param>
+            <returns></returns>
+        </member>
+        <member name="T:EduHigh.PlayClassBak">
+             <summary>
+             PlayClass 的摘要说明。
+            原作CSDN,经本人稍加修改
+             </summary>
+        </member>
+        <member name="M:EduHigh.PlayClassBak.huaping(System.String)">
+            <summary>
+            华平格式文件播放
+            </summary>
+            <param name="url"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.PlayClassBak.wmv(System.String,System.Int32,System.Int32)">
+            <summary>
+            wmv格式文件播放
+            </summary>
+            <param name="url"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.PlayClassBak.avi(System.String,System.Int32,System.Int32)">
+            <summary>
+            avi格式文件播放
+            </summary>
+            <param name="url"></param>
+            <returns></returns>
+        </member>
+        <member name="T:EduHigh.clsPracticeGaugeScoreEx">
+            <summary>
+            实习量标得分(PracticeGaugeScore)
+            </summary>
+        </member>
+        <member name="M:EduHigh.clsPracticeGaugeScoreEx.GetPracticeGaugeScoreObjByid_PracticeGaugeScore(System.Int32)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            </summary>
+            <param name="intid_PracticeGaugeScore">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:EduHigh.clsPracticeGaugeScoreEx.DelRecordEx(System.String,System.String)">
+            <summary>
+            功能：删除关键字所指定的记录
+            </summary>
+            <param name="lngid_PracticeScore">给定的关键字值</param>
+            <returns>如果删除成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="T:EduHigh.clsDisciplineEx">
+            <summary>
+            学科表(Discipline)
+            </summary>
+        </member>
+        <member name="M:EduHigh.clsDisciplineEx.BindDdl_id_Discipline(System.Web.UI.WebControls.DropDownList)">
+            绑定下拉框的函数代码
+        </member>
+        <member name="M:EduHigh.clsDisciplineEx.BindLv_Discipline(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduHigh.clsDisciplineEx.GetDisciplineObjByid_Discipline(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            </summary>
+            <param name="strid_Discipline">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:EduHigh.clsDisciplineEx.GetDisciplineNameByID(System.String)">
+            <summary>
+            根据学科ID获取学科名称
+            </summary>
+            <param name="ID">学科ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsDisciplineEx.AdjustSequenceNumber(System.String,System.String)">
+            <summary>
+            调整表记录的序号
+            </summary>
+            <param name="strDirect">方向：上（UP）、下（DOWN）</param>
+            <param name="strid_Discipline"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsDisciplineEx.ReOrder">
+            <summary>
+            重新排序
+            </summary>
+            <param name="strTabId"></param>
+        </member>
+        <member name="T:EduHigh.PlayClass">
+             <summary>
+             PlayClass 的摘要说明。
+            原作CSDN,经本人稍加修改
+             </summary>
+        </member>
+        <member name="M:EduHigh.PlayClass.huaping(System.String)">
+            <summary>
+            华平格式文件播放
+            </summary>
+            <param name="url"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.PlayClass.huaping_avc(System.String)">
+            <summary>
+            华平格式文件播放
+            </summary>
+            <param name="url"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.PlayClass.wmv(System.String,System.Int32,System.Int32)">
+            <summary>
+            wmv格式文件播放
+            </summary>
+            <param name="url"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.PlayClass.wmvWithSilverLight(System.String,System.Int32,System.Int32)">
+            <summary>
+            wmv格式文件播放,非华平方式
+            </summary>
+            <param name="url"></param>
+            <param name="width"></param>
+            <param name="height"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.PlayClass.wmvWithSilverLight(System.String,System.Int32,System.Int32,System.String)">
+            <summary>
+            wmv格式文件播放,非华平方式
+            </summary>
+            <param name="url"></param>
+            <param name="width"></param>
+            <param name="height"></param>
+            <param name="currentPosition"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.PlayClass.avi(System.String,System.Int32,System.Int32)">
+            <summary>
+            avi格式文件播放
+            </summary>
+            <param name="url"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseSenateGaugeEx.GetVersionIDOnID">
+            <summary>
+            获取当前版本的ID
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseSenateGaugeEx.GetSenateGaugeOfOther(System.String)">
+            <summary>
+            根据给定的条件获取相应的非版本TABLE
+            </summary>
+            <param name="strCondition"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseSenateGaugeEx.GetTotalWeightFromVersion(System.String)">
+            <summary>
+            获取给定版本的权重的总和
+            </summary>
+            <param name="VersionID">给定版本</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseSenateGaugeEx.IsFullVersion(System.String)">
+            <summary>
+            检测指定ID是否满足条件
+            </summary>
+            <param name="versionID">ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseSenateGaugeEx.GetScoreFromVersion(System.String)">
+            <summary>
+            获取给定ID的权重
+            </summary>
+            <param name="VersionID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseSenateGaugeEx.SetCurrentVersion(System.String)">
+            <summary>
+            设给定id_microteachCaseSenateGauge为当前版本
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseSenateGaugeEx.GetSenateGaugeData(System.String)">
+            <summary>
+            根据给定的条件获取相应的版本TABLE
+            </summary>
+            <param name="strCondition"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseSenateGaugeEx.GetVersionOnID(System.String)">
+            <summary>
+            获取给定ID的版本名
+            </summary>
+            <param name="version"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseSenateGaugeEx.ValidateIsUserVersion(System.String)">
+            <summary>
+            检查此版本是否被使用，如使用则返回TRUE，否则为FALSE
+            </summary>
+            <param name="VersionID">版本ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseSenateGaugeEx.GetVersionIDFromSenageID(System.String)">
+            <summary>
+            获取当前定量ID所属版本
+            </summary>
+            <param name="SenageID"></param>
+            <returns></returns>
+        </member>
+        <member name="T:EduHigh.clsMicroCaseQuanSenate_TeaEx">
+            <summary>
+            微格量化评价结果表_教师(MicroCaseQuanSenate_Tea)
+            </summary>
+        </member>
+        <member name="M:EduHigh.clsMicroCaseQuanSenate_TeaEx.BindLv_MicroCaseQuanSenate_Tea(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduHigh.clsMicroCaseQuanSenate_TeaEx.GetMicroCaseQuanSenate_TeaObjByid_MicroCaseQuanSenate(System.Int64)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            </summary>
+            <param name="lngid_MicroCaseQuanSenate">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="T:EduHigh.clsav_conferenceEx">
+            <summary>
+            会议表(av_conference)
+            </summary>
+        </member>
+        <member name="M:EduHigh.clsav_conferenceEx.BindDdl_conferenceid(System.Web.UI.WebControls.DropDownList)">
+            绑定下拉框的函数代码
+        </member>
+        <member name="M:EduHigh.clsav_conferenceEx.BindLv_av_conference(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduHigh.clsav_conferenceEx.Getav_conferenceObjByconferenceid(System.Int32)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            </summary>
+            <param name="intconferenceid">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:EduHigh.clsUserGroupEx.SaveData(System.Data.DataTable,System.String,System.String)">
+            <summary>
+            保存数据
+            </summary>
+            <param name="dtUser">用户表，其中包括用户ID和用户名</param>
+            <param name="RoleID">有某种角色人的ID，比如具有指导老师权限的李老师的ID号</param>
+            <param name="GroupType">0 微格教学 1 成长档案</param>
+            <returns>1 成功 0 失败</returns>
+        </member>
+        <member name="M:EduHigh.clsUserGroupEx.IsGroupUser(System.String,System.Data.DataTable@)">
+            <summary>
+            判断UserID用户是否是分组中的老师，如果是，则把它的子集取出来
+            </summary>
+            <param name="UserID">用户ID（学生ID号或是老师ID号）</param>
+            <param name="dtSubUser"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsTeachCase_Resource_RelEx.GetvTeachCaseResourceRel(System.String)">
+            <summary>
+            获取vTeachCaseResourceRel，根据相应的条件
+            </summary>
+            <param name="strWhere"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsTeachCase_Resource_RelEx.GetFileTotalLength(System.Data.DataRow[])">
+            <summary>
+            获取给定行的文件大小的总和
+            </summary>
+            <param name="drlist"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsTeachCase_Resource_RelEx.ConvertResult(System.Data.DataTable)">
+            <summary>
+            转换DataTable的形式
+            </summary>
+            <param name="dtResult">目标</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsTeachCase_Resource_RelEx.GetResourceIdFromId_TeachCase(System.String)">
+            <summary>
+            根据课例IDstrId_PubClassCase获取资源Id
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsTeachCaseEx.DelTeachCaseEx(System.String)">
+            <summary>
+            删除相应的课例,包括它的相关信息
+            </summary>
+            <param name="teachCaseID">课例ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCaseQuantitySenateEx.GetDelCommandSql4PublicCaseQuantitySenateList(System.String)">
+            <summary>
+            根据课例ID获取删除该课例量化评价的SQL语句
+            </summary>
+            <param name="publiccaseID">课例ID</param>
+            <returns>删除该课例量化评价的SQL语句</returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCaseQuantitySenateEx.IsExistID(System.String)">
+            <summary>
+            检查该用户是否存在，存在为TRUE,不存在为FALSE
+            </summary>
+            <param name="UserID">用户ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseSiteSenateTypeEx.BindLv_MicroteachCaseSiteSenateType(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduHigh.clsStudentInfoEx.StuIDbyIDStud(System.String)">
+            <summary>
+            通过流水号获取学号
+            </summary>
+            <param name="ID">流水号</param>
+            <returns>学号</returns>
+        </member>
+        <member name="M:EduHigh.clsStudentInfoEx.GetStudentIDByID(System.String)">
+            <summary>
+            通过学号获取相应的流水号
+            </summary>
+            <param name="ID">学号</param>
+            <returns>流水号</returns>
+        </member>
+        <member name="T:EduHigh.clsCollegeEx">
+            <summary>
+            学院表(College)
+            </summary>
+        </member>
+        <member name="M:EduHigh.clsCollegeEx.BindDdl_id_College(System.Web.UI.WebControls.DropDownList)">
+            绑定下拉框的函数代码
+        </member>
+        <member name="M:EduHigh.clsCollegeEx.BindLv_College(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduHigh.clsCollegeEx.GetCollegeObjByid_College(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            </summary>
+            <param name="strid_College">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCaseFreeSenateEx.GetDelCommandSql4PublicCaseFreeSenateID(System.String)">
+            <summary>
+            根据课例ID获取删除该课例的自由评议的SQL语句
+            </summary>
+            <param name="publiccaseID">课例ID</param>
+            <returns>删除该课例的自由评议的SQL语句</returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCaseFreeSenateEx.GetvFreeSenate(System.String)">
+            <summary>
+            根据课例ID获取该课例的vFreeSenate，前六条
+            </summary>
+            <param name="PubClassCaseID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsTSysParaEx.BindLv_TSysPara(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduHigh.clsTSysParaEx.getIsUseSilverLightPlay">
+            <summary>
+            是否使用SilverLight播放视频
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsTSysParaEx.getIsUseWidePage">
+            <summary>
+            是否使用宽屏（WidePage)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.ImageUpload.MakeThumbnail(System.String,System.String,System.Int32,System.Int32,System.String)">
+            
+            <summary>
+            生成缩略图
+            </summary>
+            <param name="originalImagePath">源图路径（物理路径）</param>
+            <param name="thumbnailPath">缩略图路径（物理路径）</param>
+            <param name="width">缩略图宽度</param>
+            <param name="height">缩略图高度</param>
+            <param name="mode">生成缩略图的方式</param>    
+        </member>
+        <member name="M:EduHigh.ImageUpload.AddWater(System.String,System.String)">
+            
+            <summary>
+            在图片上增加文字水印
+            </summary>
+            <param name="Path">原服务器图片路径</param>
+            <param name="Path_sy">生成的带文字水印的图片路径</param>
+        </member>
+        <member name="M:EduHigh.ImageUpload.AddWaterPic(System.String,System.String,System.String)">
+            
+            <summary>
+            在图片上生成图片水印
+            </summary>
+            <param name="Path">原服务器图片路径</param>
+            <param name="Path_syp">生成的带图片水印的图片路径</param>
+            <param name="Path_sypf">水印图片路径</param>
+        </member>
+        <member name="M:EduHigh.clsResourceTypeEx.CheckResourceType(System.String,System.String)">
+            <summary>
+            检测该资源是否与后缀一致
+            </summary>
+            <param name="fileextent">后缀</param>
+            <param name="resourcetypeid">资源ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsResourceTypeEx.IsAccordofResourceType(System.String,System.Int32)">
+            <summary>
+            类型与文件后缀是否一致
+            </summary>
+            <param name="fileextent">后缀</param>
+            <param name="Type">类型</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsResourceTypeEx.GetResourceTypeNameByID(System.String)">
+            <summary>
+            根据资源类型ID获取相应的类型名称
+            </summary>
+            <param name="TypeID">类型ID</param>
+            <returns></returns>
+        </member>
+        <member name="T:EduHigh.clsPracticeSumScoreEx">
+            <summary>
+            实习总成绩表(PracticeSumScore)
+            </summary>
+        </member>
+        <member name="M:EduHigh.clsPracticeSumScoreEx.BindLv_PracticeSumScore(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduHigh.clsPracticeSumScoreEx.GetPracticeSumScoreObjByid_PracticeSumScore(System.Int64)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            </summary>
+            <param name="lngid_PracticeSumScore">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:EduHigh.clsPracticeSumScoreEx.PracticeScoreSumUpDate(System.String,System.String,System.String)">
+            <summary>
+            重新计算一个学生某学段的实习成绩
+            </summary>
+            <param name="strId_StudentInfo">学生流水号</param>
+            <param name="strId_PracticeLevel">学段流水号</param>
+        </member>
+        <member name="M:EduHigh.clsPracticeSumScoreEx.UpdateAllPracticeSumScoreByStudent(System.String,System.String)">
+            <summary>
+            重新计算一个学生某学段的实习成绩
+            </summary>
+            <param name="strId_StudentInfo">学生流水号</param>
+        </member>
+        <member name="M:EduHigh.clsPracticeSumScoreEx.GetSumPracticeScore(System.String,System.String)">
+            <summary>
+            获取某学生的实习总分
+            </summary>
+            <param name="strStuId">学号</param>
+            <returns>实习总分，用浮点型表示</returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCaseSenateGaugeVersionEx.GetScoreFromVersion(System.String)">
+            <summary>
+            获取给定版本的总分
+            </summary>
+            <param name="VersionID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCaseSenateGaugeVersionEx.ValidateIsUserVersion(System.String)">
+            <summary>
+            检查此版本是否被使用，如使用则返回TRUE，否则为FALSE
+            </summary>
+            <param name="VersionID">版本ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCaseSenateGaugeVersionEx.ValidateHasItemVersion(System.String)">
+            <summary>
+            检查此版本是否有指标，如使用则返回TRUE，否则为FALSE
+            </summary>
+            <param name="VersionID">版本ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCaseSenateGaugeVersionEx.BindLv_PubClassCaseSenateGaugeVersion(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduHigh.clsPubClassCaseSenateGaugeVersionEx.GetPubClassCaseSenateGaugeVersionObjByid_PubClassCaseSenateGaugeVersion(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            </summary>
+            <param name="strid_PubClassCaseSenateGaugeVersion">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:EduHigh.clsTeachingPlanEx.GetTeachingPlanDisplay(System.String)">
+            <summary>
+            根据ID获取教案的格式串
+            </summary>
+            <param name="id">ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsTeachingPlanEx.GetMicroTeachingPlanDisplay(System.String)">
+            <summary>
+            根据ID获取教案的格式串
+            </summary>
+            <param name="id">ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsTeachingPlanEx.GetMicroTeachingPlanDisplay(System.String,System.Boolean)">
+            <summary>
+            根据ID获取教案的格式串
+            </summary>
+            <param name="id">ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsFtpResourceEx.GetFtpServerofNew(EduHigh.UploadFile,System.String)">
+            <summary>
+            新建FtpServer
+            </summary>
+            <param name="objOriginftp">数据源</param>
+            <param name="owner">上传者</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsFtpResourceEx.GetFileServerofUpdate(EduHigh.UploadFile,System.String)">
+            <summary>
+            更新FtpServer
+            </summary>
+            <param name="objOriginftp">数据源</param>
+            <param name="ftpID">ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsFtpResourceEx.GetDataFile(EduHigh.clsFtpResource@,EduHigh.UploadFile,System.Int32,System.String)">
+            <summary>
+            更新FtpServer具体项
+            </summary>
+            <param name="objFtpServer">目标</param>
+            <param name="objOriginFile">数据源</param>
+            <param name="type"></param>
+            <param name="owner">上传者</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsFtpResourceEx.GetFtpSQL(EduHigh.clsFtpResource)">
+            <summary>
+            获得新建FtpServer的SQL语句
+            </summary>
+            <param name="objFtpServer">数据源</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsFtpResourceEx.GetFtpSQLofUpdate(EduHigh.clsFtpResource)">
+            <summary>
+            获得更新FtpServer的SQL语句
+            </summary>
+            <param name="objFtpServer">数据源</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsFtpResourceEx.GetFtpSQLofDel(System.String)">
+            <summary>
+            获得删除FtpServer的SQL语句
+            </summary>
+            <param name="ID">ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsFtpResourceEx.GetFtpOriginNameByID(System.String)">
+            <summary>
+            根据ID获取FtpServer原名
+            </summary>
+            <param name="ftpid"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsFtpResourceEx.GetFtpResourceByID(System.String)">
+            <summary>
+            根据ID获取FtpServer原名
+            </summary>
+            <param name="ftpid"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsFtpResourceEx.CheckFileIsExist(EduHigh.clsFtpResource)">
+            <summary>
+            检查文件是否存在
+            </summary>
+            <param name="objFtpResource"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsFtpResourceEx.CheckFileIsExistFirstWmv(EduHigh.clsFtpResource,System.Collections.Generic.List{System.String},System.String)">
+            <summary>
+            检查文件是否存在,优先考虑用.wmv文件来取代
+            </summary>
+            <param name="objFtpResource"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsFileServerEx.GetFileServerofNew(EduHigh.UploadFile,System.String)">
+            <summary>
+            创建一个新的clsFileServer
+            </summary>
+            <param name="objOriginFile">数据源</param>
+            <param name="owner">上传者</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsFileServerEx.GetFileServerofUpdate(EduHigh.UploadFile,System.String)">
+            <summary>
+            更新clsFileServer
+            </summary>
+            <param name="objOriginFile">数据源</param>
+            <param name="FileID">目标ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsFileServerEx.GetDataFile(EduHigh.clsFileServer@,EduHigh.UploadFile,System.Int32,System.String)">
+            <summary>
+            获取数据库的数据
+            </summary>
+            <param name="objFileServer">新创建的clsFileServer</param>
+            <param name="objOriginFile">数据源</param>
+            <param name="type"></param>
+            <param name="owner">上传者</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsFileServerEx.GetFileSQLofDel(System.String)">
+            <summary>
+            获取删除FileServer的SQL语句
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsFileServerEx.GetFileOriginNameByID(System.String)">
+            <summary>
+            根据ID获取文件的原名
+            </summary>
+            <param name="fileid"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseQuantitySenateItemsEx.BindLv_MicroteachCaseQuantitySenateItems(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseQuantitySenateEx.IsExistID(System.String)">
+            <summary>
+            检查该用户是否存在，存在为TRUE,不存在为FALSE
+            </summary>
+            <param name="UserID">用户ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseQuantitySenateEx.IsScored(System.String)">
+            <summary>
+            检查微格课例是否已经打分，如果打分，就不能再修改或者删除
+            </summary>
+            <param name="strId_MicroteachCase">微格课例ID</param>
+            <returns>是否已经打分</returns>
+        </member>
+        <member name="T:EduHigh.clsFunctionMenuEx">
+            <summary>
+            功能菜单(FunctionMenu)
+            </summary>
+        </member>
+        <member name="M:EduHigh.clsFunctionMenuEx.BindLv_FunctionMenu(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduHigh.clsFunctionMenuEx.GetFunctionMenuObjByFunctionMenuId(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            </summary>
+            <param name="strFunctionMenuId">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:EduHigh.clsFunctionMenuEx.GetFunctionMenuObjByFunctionName(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            </summary>
+            <param name="strFunctionMenuId">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCase_Problem_RelEx.GetvPublicCaseProblem(System.String)">
+            <summary>
+            根据课例ID获取相应的思考题
+            </summary>
+            <param name="PublicCaseID">课例ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCase_Problem_RelEx.GetProblemFormat(System.String)">
+            <summary>
+            根据课例ID获取思考题的格式串
+            </summary>
+            <param name="PublicCaseID">课例ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachAppraiseEx.GetMicroTeachAppraiseID(System.String)">
+            <summary>
+            根据课例ID获取评议列表
+            </summary>
+            <param name="microteachcaseID">课例ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachAppraiseEx.GetvFreeSenate(System.String,System.String)">
+            <summary>
+            根据课例ID获取该课例的vFreeSenate，前六条
+            </summary>
+            <param name="MicroteachCaseID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.UploadFile.GetFileInfo(System.String)">
+            <summary>
+            获取文件信息,作者：潘以锋
+            </summary>
+            <param name="strSourceFile">源文件名</param>
+        </member>
+        <member name="M:EduHigh.UploadFile.ProductFileWithoutavc(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="UniqueID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubTeachCaseRelaInfoEx.GetDelCommandSql4PublicCaseRelaInfoID(System.String)">
+            <summary>
+            根据课例ID获取删除相关信息的SQL语句
+            </summary>
+            <param name="publiccaseID">课例ID</param>
+            <returns>删除相关信息的SQL语句</returns>
+        </member>
+        <member name="M:EduHigh.clsPubTeachCaseRelaInfoEx.DelData(System.Collections.ArrayList)">
+            <summary>
+            删除给定列表的数据
+            </summary>
+            <param name="arrid_PubTeachCaseRelaInfo">id_PubTeachCaseRelaInfo列表</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubTeachCaseRelaInfoEx.GetDelSqlList(System.Collections.ArrayList)">
+            <summary>
+            获取给定列表的DELSQL的列表
+            </summary>
+            <param name="arrid_PubTeachCaseRelaInfo">id_PubTeachCaseRelaInfo列表</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubTeachCaseRelaInfoEx.GetDelSql(System.String)">
+            <summary>
+            根据ID获取相应的DELSQL语句
+            </summary>
+            <param name="ID">id_PubTeachCaseRelaInfo</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubTeachCaseRelaInfoEx.GetResourceIDlist(System.Collections.ArrayList)">
+            <summary>
+            获取给定列表的DELSQL列表
+            </summary>
+            <param name="arrid_PubTeachCaseRelaInfo">id_PubTeachCaseRelaInfo列表</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubTeachCaseRelaInfoEx.GetResourceIDFromID(System.String)">
+            <summary>
+            根据id_PubTeachCaseRelaInfo获取相应的资源ID
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.Admin.ValidateUserState(System.Int32)">
+            <summary>
+            0 审查登陆用户是否为管理员,其它则只验证是否为合法用户
+            </summary>
+        </member>
+        <member name="M:EduHigh.Admin.ValidateRoleState(System.String)">
+            <summary>
+            删0 审查登陆用户是否为管理员,其它则只验证是否为合法用户
+            </summary>
+        </member>
+        <member name="M:EduHigh.Admin.ValidateCurrentUserRight(System.String,System.Int32)">
+            <summary>
+            验证当前用户是否具有某项权限
+            </summary>
+            <param name="RightID">要验证的权限</param>
+            <param name="IsOutput">是否要进行输出 0 否 1 是</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.Admin.ValidateIsCurrentUser(System.String)">
+            <summary>
+            判别是否与当前用户
+            </summary>
+            <param name="UserID">用户ID（学生号或是教职工号）</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.Admin.ValidatePowerCurrent(System.String,System.String,System.Int32,System.Boolean)">
+            <summary>
+             验证当前用户是否查看学生ID的权限,其中包括是该学生的指导老师或是本人
+            </summary>
+            <param name="Right">权限号</param>
+            <param name="StudentID">学生ID（学号）</param>
+            <param name="flag">0 微格教学 1 成长档案</param>
+             <param name="isShow">返回值为否时：1 提示相关信息 0 不提示相关信息</param>
+        </member>
+        <member name="M:EduHigh.Admin.IsTeacherGroup(System.String,System.String,System.Int32,System.Boolean)">
+            <summary>
+            验证当前的用户是否具有查看学生的权限
+            </summary>
+            <param name="Right">权限ID</param>
+            <param name="StudentID">学生ID</param>
+            <param name="flag">0 微格教学 1 成长档案</param>
+            <param name="isShow">1 显示提示 0 不显示</param>
+        </member>
+        <member name="M:EduHigh.Admin.hasUserGroupByCurrentID(System.Int32,System.Int32)">
+            <summary>
+            判断当前的用户是否在用户组中，此人的下面是否有学生
+            </summary>
+            <param name="flag">0 微格教学 1成长档案</param>
+            <param name="isShow">1 显示错误 0 不显示错误</param>
+            <returns></returns>
+        </member>
+        <member name="P:EduHigh.Admin.RightList">
+            <summary>
+            当前用户权限列表
+            </summary>
+        </member>
+        <member name="P:EduHigh.Admin.RoleID">
+            <summary>
+            当前用户角色ID
+            </summary>
+        </member>
+        <member name="P:EduHigh.Admin.UserID">
+            <summary>
+            当前用户ID，学生则是学号，教师则是职工号
+            </summary>
+        </member>
+        <member name="T:EduHigh.clsav_memberofconferenceEx">
+            <summary>
+            会议人员(av_memberofconference)
+            </summary>
+        </member>
+        <member name="M:EduHigh.clsav_memberofconferenceEx.BindLv_av_memberofconference(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduHigh.clsav_memberofconferenceEx.Getav_memberofconferenceObjByconferenceid(System.Int32)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            </summary>
+            <param name="intconferenceid">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:EduHigh.clsav_memberofconferenceEx.DelRecordByUserId(System.String)">
+            <summary>
+            删除该用户的所有会议
+            </summary>
+            <param name="struserid">用户ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsav_memberofconferenceEx.Getav_memberofconference_TeaV(System.String)">
+            <summary>
+            功能：获取某一条件的相关表视图(View)
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="M:EduHigh.clsUserEx.GetRoleNameByRoleID(System.String)">
+            <summary>
+            根据用户角色ID，获取角色名称
+            </summary>
+            <param name="RoleID">角色ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsUserEx.GetUserNameByID(System.String)">
+            <summary>
+            根据用户ID，获取用户名称
+            </summary>
+            <param name="UserID">学号或是教职工号</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsUserEx.GetUserInformationByID(System.String,System.Int32)">
+            <summary>
+             根据给定的用户号（学生流水号或是教师流水号），取出相应的信息
+            </summary>
+            <param name="UserID">学号或是教职工号</param>
+            <param name="ColumnID">0 （学号）职工号 1 学生名称（教师姓名）</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsUserEx.GetUserInfoByID(System.String,System.Int32)">
+            <summary>
+             根据给定的学生流水号或是教师流水号，取出相应的信息
+            </summary>
+            <param name="UserID">学号或是教职工流水号</param>
+            <param name="ColumnID">0 （学号）职工号 1 学生名称（教师姓名）</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsUserEx.HasTeacherIDByID(System.String)">
+            <summary>
+            返回一个BOOL值，检查现教师表中是否存在该ID
+            </summary>
+            <param name="TeacherID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsUserEx.ConvertDataTableToString(System.Data.DataTable)">
+            <summary>
+            把表中的数据转换成字符串，数据间用逗号隔开,但此只应用于取角色
+            </summary>
+            <param name="dtOriginal"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsUserEx.IsContain(System.String[],System.String)">
+            <summary>
+            检查 OriginalData 数据中是否包含CompareData，如包含为TRUE，否为FALSE
+            </summary>
+            <param name="OriginalData"></param>
+            <param name="CompareData"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsUserEx.GetRoleList(System.String)">
+            <summary>
+            根据用户ID，获取该用户的角色列表
+            </summary>
+            <param name="UserID">学号（教职工号）</param>
+            <returns>数据间用,号隔开</returns>
+        </member>
+        <member name="M:EduHigh.clsUserEx.GetStudentInformationByID(System.String,System.Int32)">
+            <summary>
+            通过学生流水号获取学生信息
+            </summary>
+            <param name="UserID">用户流水号</param>
+            <param name="ColumnID">列名 0 学号 1 姓名</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsUserEx.GetTeacherInformationByID(System.String,System.Int32)">
+            <summary>
+            通过教师流水号获取学生信息
+            </summary>
+            <param name="UserID">教师流水号</param>
+            <param name="ColumnID">列名 0 职工号 1 姓名</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsUserEx.IsTeacher(System.String)">
+            <summary>
+            判断给定的教职工号是否为教师的
+            </summary>
+            <param name="UserID">教职工号</param>
+            <returns>1 是 0 否</returns>
+        </member>
+        <member name="M:EduHigh.clsUserEx.IsTeacher4MidSchool(System.String)">
+            <summary>
+            判断给定的教职工号是否为中小学指导教师
+            </summary>
+            <param name="UserID">教职工号</param>
+            <returns>1 是 0 否</returns>
+        </member>
+        <member name="M:EduHigh.clsUserEx.IsTeacher4MicroGuidance(System.String)">
+            <summary>
+            判断给定的教职工号是否为微格指导老师
+            </summary>
+            <param name="UserID">教职工号</param>
+            <returns>1 是 0 否</returns>
+        </member>
+        <member name="M:EduHigh.clsUserEx.IsTeacher4PracticeGuidance(System.String)">
+            <summary>
+            判断给定的教职工号是否为实习指导老师
+            </summary>
+            <param name="UserID">教职工号</param>
+            <returns>1 是 0 否</returns>
+        </member>
+        <member name="M:EduHigh.clsUserEx.IsTeacher4Counselors(System.String)">
+            <summary>
+            判断给定的教职工号是否为学工办辅导员
+            </summary>
+            <param name="UserID">教职工号</param>
+            <returns>1 是 0 否</returns>
+        </member>
+        <member name="M:EduHigh.clsUserEx.GetUserIDByID(System.String)">
+            <summary>
+            根据学号（教职工号）获取相应的流水号
+            </summary>
+            <param name="UserID">学号</param>
+            <returns>流水号</returns>
+        </member>
+        <member name="M:EduHigh.clsUserEx.ChangePassword(System.String,System.String)">
+            <summary>
+             修改密码
+            </summary>
+            <param name="CurrentPassword">修改后密码</param>
+            <param name="OriginalPassword">原密码</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsUserEx.GetRowsData(System.String,System.String,System.String,System.Int32)">
+            <summary>
+            查找学生表（内存）和学生表中的数据
+            </summary>
+            <param name="SearchColumnName">查找的字段名</param>
+            <param name="ConditionValue">条件值</param>
+            <param name="ConditionColumnName">条件的字段名</param>
+            <param name="flag">0 学生 1教师</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsUserEx.HasContainStudentByID(System.String)">
+            <summary>
+            返回一个BOOL值，检查是否包含该学生
+            </summary>
+            <param name="StudentID">学号</param>
+            <returns></returns>
+        </member>
+        <member name="P:EduHigh.clsUserEx.CurrentProjectID">
+            <summary>
+            当前工程号
+            </summary>
+        </member>
+        <member name="T:EduHigh.clsUserTypeEx">
+            <summary>
+            用户类型表(UserType)
+            </summary>
+        </member>
+        <member name="M:EduHigh.clsUserTypeEx.BindDdl_UserTypeId(System.Web.UI.WebControls.DropDownList)">
+            绑定下拉框的函数代码
+        </member>
+        <member name="M:EduHigh.clsUserTypeEx.BindLv_UserType(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduHigh.clsUserTypeEx.GetUserTypeObjByUserTypeId(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            </summary>
+            <param name="strUserTypeId">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:EduHigh.clsVote_ProblemItemEx.UpdateIndexNo(System.String,System.Web.UI.WebControls.ListItemCollection,System.Int32)">
+            <summary>
+            更新项的顺序
+            </summary>
+            <param name="VoteGroupID">（投票）分组ID</param>
+            <param name="flag">0 problem 1 Item</param>
+        </member>
+        <member name="M:EduHigh.clsVote_ProblemItemEx.DeleteProblem(System.Collections.ArrayList,System.String)">
+            <summary>
+            返回一个bool值，删除和问题相关的所有的投票的表的数据
+            </summary>
+            <param name="aryProblemList">问题的ID的列表</param>
+            <param name="GroupID">分组ID</param>
+            <returns>true 是 false 否</returns>
+        </member>
+        <member name="M:EduHigh.clsVote_ProblemItemEx.HasSubItemFromProblemID(System.String)">
+            <summary>
+            返回一个bool值，判断Problem下面是否有子项
+            </summary>
+            <param name="ProblemID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsVote_ProblemItemEx.HasSubItemStatisticFromProblemID(System.String)">
+            <summary>
+            返回一个bool值，判断Problem下面的子项是否有投票
+            </summary>
+            <param name="ProblemID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsVote_ProblemItemEx.HasProblemItemFromProblemID(System.String)">
+            <summary>
+            返回一个bool值，判断ProblemItem中是否有ProblemID
+            </summary>
+            <param name="ProblemID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsVote_ProblemItemEx.GetIndexNo(System.Int32,System.String,System.String)">
+            <summary>
+            获取一个新的顺序值
+            </summary>
+            <param name="flag">0 问题 1 选项</param>
+            <param name="referenceValue">flag为0时，referenceValue是GroupID，flag为1时，referenceValue是ProblemID</param>
+            <param name="currentValue">flag为0时，currentValue是ProblemID，flag为1时，currentValue是空</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsVote_ProblemItemEx.AddVote(System.Collections.ArrayList)">
+            <summary>
+            单项数加一
+            </summary>
+            <param name="StatisticsID">统计ID</param>
+        </member>
+        <member name="M:EduHigh.clsVote_ProblemItemEx.AddUserCount(System.String)">
+            <summary>
+            用户人数加一
+            </summary>
+            <param name="GroupID"></param>
+        </member>
+        <member name="M:EduHigh.clsVote_ProblemItemEx.UpdateProblemVisible(System.String,System.Int32)">
+            <summary>
+            移入或是移出
+            </summary>
+            <param name="ProblemItemID">关键字ID</param>
+            <param name="flag">0 移出 1 移入</param>
+        </member>
+        <member name="M:EduHigh.clsDiscipline_Level_RelEx.GetvDiscipline_Level_Rel(System.String)">
+            <summary>
+            获取vDiscipline_level_Rel的数据，去除了重复的学段
+            </summary>
+            <param name="strWhere">条件</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsDiscipline_Level_RelEx.UpdateLevelData(System.Web.UI.WebControls.ListItemCollection)">
+            <summary>
+            把ListItemCollection 中的数据转换成ArrayList
+            </summary>
+            <param name="ListID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsDiscipline_Level_RelEx.UpdateLevel(System.String,System.Web.UI.WebControls.ListItemCollection)">
+            <summary>
+            把学科为DisciplineID的学科更新成ListID中的数据
+            </summary>
+            <param name="DisciplineID">学科ID</param>
+            <param name="ListID">学段ID集合</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsDiscipline_Level_RelEx.GetDataID(System.Int32)">
+            <summary>
+            获取最大ID
+            </summary>
+            <param name="origin">初始值</param>
+            <returns></returns>
+        </member>
+        <member name="T:EduHigh.clsDiscipline4TeaEx">
+            <summary>
+            学科4Tea(Discipline4Tea)
+            </summary>
+        </member>
+        <member name="M:EduHigh.clsDiscipline4TeaEx.BindDdl_id_Discipline(System.Web.UI.WebControls.DropDownList)">
+            绑定下拉框的函数代码
+        </member>
+        <member name="M:EduHigh.clsDiscipline4TeaEx.BindLv_Discipline4Tea(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduHigh.clsDiscipline4TeaEx.GetDiscipline4TeaObjByid_Discipline(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            </summary>
+            <param name="strid_Discipline">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCase_Resource_RelEx.GetMicroTeachCaseResourceRelByCaseID(System.String)">
+            <summary>
+            根据课例ID获取相应资源的列表
+            </summary>
+            <param name="microteachcaseID">课例ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCase_Resource_RelEx.DelData(System.Collections.ArrayList)">
+            <summary>
+            删除给定列表中的数据
+            </summary>
+            <param name="arrid_MicroteachCase_Resource_Rel">要删除数据ID列表</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCase_Resource_RelEx.GetResourceIDFromID(System.String)">
+            <summary>
+            根据id_MicroteachCase_Resource_Rel获取资源ID
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCase_Resource_RelEx.GetvMicroteachCaseResourceRel(System.String)">
+            <summary>
+            获取vMicroteachCaseResourceRel，根据相应的条件
+            </summary>
+            <param name="strWhere"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCase_Resource_RelEx.GetvMicroteachCaseResourceRel4Tea(System.String)">
+            <summary>
+            获取vMicroteachCaseResourceRel，根据相应的条件
+            </summary>
+            <param name="strWhere"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCase_Resource_RelEx.ConvertResult(System.Data.DataTable)">
+            <summary>
+            转换DataTable的形式
+            </summary>
+            <param name="dtResult">目标</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCase_Resource_RelEx.GetFileTotalLength(System.Data.DataRow[])">
+            <summary>
+            获取给定行的文件大小的总和
+            </summary>
+            <param name="drlist"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCase_Resource_RelEx.GetResourceIdFromId_MicroteachCase(System.String)">
+            <summary>
+            根据课例IDstrId_PubClassCase获取资源Id
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCaseSenateEx.GetDelCommandSql4PublicCaseSenateID(System.String)">
+            <summary>
+            根据课例ID获取删除课例评议的SQL语句
+            </summary>
+            <param name="publiccaseID">课例ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCaseSenateEx.DelData(System.Collections.ArrayList)">
+            <summary>
+            删除给定列表中的数据
+            </summary>
+            <param name="arrid_PubClassCaseSenate">目标列</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCaseSenateEx.GetDelSqlList(System.Collections.ArrayList)">
+            <summary>
+            获取给定列表中数据的DELSQL的列表
+            </summary>
+            <param name="arrid_PubClassCase_Resource_Rel">目标</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCaseSenateEx.GetDelSql(System.String)">
+            <summary>
+            根据ID，获取DELSQL语句
+            </summary>
+            <param name="ID">id_PubClassCaseSenate</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCaseSenateEx.GetResourceIDlist(System.Collections.ArrayList)">
+            <summary>
+            根据给定的列表中的数据，获取相应的DELSQL列表
+            </summary>
+            <param name="arrid_PubClassCaseSenate"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCaseSenateEx.GetResourceIDFromID(System.String)">
+            <summary>
+            根据课例评议ID获取相应的资源ID
+            </summary>
+            <param name="ID">课例评议ID</param>
+            <returns></returns>
+        </member>
+        <member name="T:clsDBA">
+            <summary>
+            clsDBA 的摘要说明
+            </summary>
+        </member>
+        <member name="M:clsDBA.ExeSqlCommand(System.String)">
+            <summary>
+            执行SQL，返回受影响的行数，错误则返回 -1
+            </summary>
+            <param name="sqlCommand">数据库查询串</param>
+        </member>
+        <member name="M:clsDBA.GetDBToDataTable(System.String)">
+            <summary>
+            返回多行多列查询值，无效则返回 null
+            </summary>
+            <param name="sqlCommand">数据库查询串</param>
+        </member>
+        <member name="M:clsDBA.ExeSqlCommands(System.Collections.ArrayList,System.Boolean)">
+            <summary>
+            带事务执行SQL，任一事务失败则回滚全部事务。返回总共受影响的行数，数据库打开错误则返回 -1，事务失败返回-2
+            </summary>
+            <param name="sqlCommands">数据库查询串</param>
+            <param name="mustExist">若为真：所有操作命令受影响的行数为0时就宣布失败。若为假：不判断受影响行数</param>
+            <returns>总共受影响的行数</returns>
+        </member>
+        <member name="M:clsDBA.ExeSqlCommandsofEduHigh(System.Collections.ArrayList,System.String,System.Boolean)">
+            <summary>
+            带事务执行SQL，任一事务失败则回滚全部事务。返回总共受影响的行数，数据库打开错误则返回 -1，事务失败返回-2
+            </summary>
+            <param name="sqlCommands">数据库查询串</param>
+            <param name="mustExist">若为真：所有操作命令受影响的行数为0时就宣布失败。若为假：不判断受影响行数</param>
+            <returns>总共受影响的行数</returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseEx.DelRecordEx(System.String)">
+            <summary>
+            功能：删除当前对象所指的记录,同时相关的表
+            </summary>
+            <returns>如果删除成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseEx.DelMicroTeachCaseExBak(System.String)">
+            <summary>
+            删除相应的课例,包括它的相关信息
+            </summary>
+            <param name="MicroTeachCaseID">课例ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseEx.GetTeachingPlanID(System.String)">
+            <summary>
+            根据学生的学号获取该学生的微格教案流水号
+            </summary>
+            <param name="UserID">学号ID</param>
+            <returns>教案ID</returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseEx.GetStudentIDByTeachPlanID(System.String)">
+            <summary>
+            根据用户ID获取教案的ID号
+            </summary>
+            <param name="TeachPlanID">教案ID</param>
+            <returns>学号ID</returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseEx.GetStudentIDByCaseID(System.String)">
+            <summary>
+            根据课例ID来获取学生ID
+            </summary>
+            <param name="CaseID">课例ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseEx.GetMicroteachCaseNameFromID(System.String)">
+            <summary>
+            根据课例ID，获取课例名称
+            </summary>
+            <param name="ID">课例ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseEx.SetIsNeedGeneWordByID(System.String)">
+            <summary>
+            根据课例ID，获取课例名称
+            </summary>
+            <param name="ID">课例ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseEx.GetvMicroTeachCase4Tea(System.String)">
+            <summary>
+            获取满足条件的所有记录,用DataTable的形式表示
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>满足条件的所有记录</returns>
+        </member>
+        <member name="T:EduHigh.clsMajorEx">
+            <summary>
+            专业表(Major)
+            </summary>
+        </member>
+        <member name="M:EduHigh.clsMajorEx.BindDdl_id_Major(System.Web.UI.WebControls.DropDownList)">
+            绑定下拉框的函数代码
+        </member>
+        <member name="M:EduHigh.clsMajorEx.BindLv_Major(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduHigh.clsMajorEx.GetMajorObjByid_Major(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            </summary>
+            <param name="strid_Major">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:EduHigh.clsTeachCaseRelaInfoEx.GetRelaInfoIDFromTeachCaseRelaInfo(System.String)">
+            <summary>
+            根据课例ID获取相关信息的列表
+            </summary>
+            <param name="teachCaseID">课例ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCase_Resource_RelEx.GetDelCommandSql4PublicCaseResourceRelByCaseID(System.String)">
+            <summary>
+            根据课例ID获取删除相应资源的列表的删除的SQL语句
+            </summary>
+            <param name="publiccaseID">课例ID</param>
+            <returns>删除的SQL语句</returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCase_Resource_RelEx.GetResourceIDFromID(System.String)">
+            <summary>
+            根据id_PubClassCase_Resource_Rel获取资源ID
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCase_Resource_RelEx.DelData(System.Collections.ArrayList)">
+            <summary>
+            删除给定列表中的数据
+            </summary>
+            <param name="arrid_PubClassCase_Resource_Rel">要删除数据ID列表</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCase_Resource_RelEx.GetDelSqlList(System.Collections.ArrayList)">
+            <summary>
+            获取给定列表中的数据的DELSQL语句的列表
+            </summary>
+            <param name="arrid_PubClassCase_Resource_Rel">数据ID列表</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCase_Resource_RelEx.GetDelSql(System.String)">
+            <summary>
+            根据ID获取DELSQL语句
+            </summary>
+            <param name="ID">ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCase_Resource_RelEx.GetUpdateSql(System.String,System.String)">
+            <summary>
+            获取给定列表中的数据的UPDATESQL语句的列表
+            </summary>
+            <param name="idList">数据源</param>
+            <param name="PubCaseID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCase_Resource_RelEx.GetResourceIDlist(System.Collections.ArrayList)">
+            <summary>
+            获取给定列表数据的DELSQL列表
+            </summary>
+            <param name="arrid_PubClassCase_Resource_Rel">数据源</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCase_Resource_RelEx.SetMain(System.Collections.ArrayList,System.String)">
+            <summary>
+            设置为主资源
+            </summary>
+            <param name="aryID">资源列表</param>
+            <param name="PubCaseID">课例ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCase_Resource_RelEx.GetMainIDList(System.Collections.ArrayList)">
+            <summary>
+            获取给定列表中符合条件的资源ID的列表
+            </summary>
+            <param name="arrid_PubClassCase_Resource_Rel"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCase_Resource_RelEx.GetPublicCaseIDFromID(System.String)">
+            <summary>
+            根据id_PubClassCase_Resource_Rel获取课例ID
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCase_Resource_RelEx.GetResourceIdFromId_PubClassCase(System.String)">
+            <summary>
+            根据课例IDstrId_PubClassCase获取资源Id
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCase_Resource_RelEx.GetMainResourceInfoByPublicCaseID(System.String)">
+            <summary>
+            获取该课例主资源信息
+            </summary>
+            <param name="ID">课例ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCase_Resource_RelEx.GetvPublicCaseResourceRel(System.String)">
+            <summary>
+            获取vPublicCaseResourceRel，根据相应的条件
+            </summary>
+            <param name="strWhere"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCase_Resource_RelEx.ConvertResult(System.Data.DataTable)">
+            <summary>
+            转换DataTable的形式
+            </summary>
+            <param name="dtResult">目标</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCase_Resource_RelEx.GetFileTotalLength(System.Data.DataRow[])">
+            <summary>
+            获取给定行的文件大小的总和
+            </summary>
+            <param name="drlist"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCaseEx.GetPubClassCaseNameFromID(System.String)">
+            <summary>
+            根据课例ID，获取课例名称
+            </summary>
+            <param name="ID">课例ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsPubClassCaseEx.DelPubClassCaseEx(System.String)">
+            <summary>
+            删除相应的课例,包括它的相关信息
+            </summary>
+            <param name="PublicClassCaseID">课例ID</param>
+            <returns></returns>
+        </member>
+        <member name="T:EduHigh.clsMicroteachCaseUploadEx">
+            <summary>
+            微格案例上传(MicroteachCaseUpload)
+            </summary>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseUploadEx.BindLv_MicroteachCaseUpload(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseUploadEx.GetMicroteachCaseUploadObjByid_MicroteachCase(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            </summary>
+            <param name="strid_MicroteachCase">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:EduHigh.clsMicroTeachCaseRelaInfoEx.GetMicroTeachCaseRelaInfoID(System.String)">
+            <summary>
+            根据课例ID获取相关信息的列表
+            </summary>
+            <param name="microteachcaseID">课例ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroTeachCaseRelaInfoEx.GetResourceIdFromId_MicroteachCase(System.String)">
+            <summary>
+            根据课例IDstrId_PubClassCase获取资源Id
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="T:EduHigh.clsStudyLevelEx">
+            <summary>
+            学段表(StudyLevel)
+            </summary>
+        </member>
+        <member name="M:EduHigh.clsStudyLevelEx.BindDdl_id_StudyLevel(System.Web.UI.WebControls.DropDownList)">
+            绑定下拉框的函数代码
+        </member>
+        <member name="M:EduHigh.clsStudyLevelEx.BindLv_StudyLevel(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduHigh.clsStudyLevelEx.GetStudyLevelObjByid_StudyLevel(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            </summary>
+            <param name="strid_StudyLevel">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:EduHigh.clsStudyLevelEx.AdjustSequenceNumber(System.String,System.String)">
+            <summary>
+            调整表记录的序号
+            </summary>
+            <param name="strDirect">方向：上（UP）、下（DOWN）</param>
+            <param name="strid_StudyLevel"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsStudyLevelEx.ReOrder">
+            <summary>
+            重新排序
+            </summary>
+            <param name="strTabId"></param>
+        </member>
+        <member name="M:EduHigh.clsResourceEx.GetResourceFromPubCaseID(System.String)">
+            <summary>
+            根据课例ID获取相应的资源信息
+            </summary>
+            <param name="PubClassCaseID">课例ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsResourceEx.GetvResourceObjLstFromPubCaseID(System.String)">
+            <summary>
+            根据课例ID获取相应的资源信息
+            </summary>
+            <param name="PubClassCaseID">课例ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsResourceEx.GetResourceFromMircoTeach(System.String)">
+            <summary>
+            根据微格课例ID获取相应的资源信息
+            </summary>
+            <param name="PubClassCaseID">课例ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsResourceEx.GetResourceFromTeachSkillID(System.String)">
+            <summary>
+            根据技能示范课例ID获取相应的资源信息
+            </summary>
+            <param name="PubClassCaseID">课例ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsResourceEx.GetResourceTypeIDFromID(System.String)">
+            <summary>
+            根据资源ID获取资源类型
+            </summary>
+            <param name="ResourceID">资源ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsResourceEx.GetResourceDataofNew(EduHigh.UploadFile,System.String,System.String,System.String@)">
+            <summary>
+            新建资源，把资源相关信息表存放到数据库中
+            </summary>
+            <param name="objFile">数据源</param>
+            <param name="ResourceType">资源类型</param>
+            <param name="Owner">上传者</param>
+            <returns>是否成功？</returns>
+        </member>
+        <member name="M:EduHigh.clsResourceEx.SaveNewResource4File(System.String,System.String,System.String,System.String@)">
+            <summary>
+            根据文件新建资源，把资源相关信息表存放到数据库中
+            </summary>
+            <param name="strSourceFile">源文件</param>
+            <param name="strResourceType">资源类型</param>
+            <param name="strOwner">上传者</param>
+            <param name="strResourceMaxID">返回的资源最大号</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:EduHigh.clsResourceEx.DelData(System.Collections.ArrayList)">
+            <summary>
+            删除给定列表中的数据
+            </summary>
+            <param name="arrid_Resource">id_Resource列表</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsResourceEx.GetResourceDelSql(System.Collections.ArrayList)">
+            <summary>
+            获取给定列表的DELSQL列表
+            </summary>
+            <param name="arrid_Resource">id_Resource列表</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsResourceEx.GetRelationIDFromResource(System.Collections.ArrayList,System.Int32)">
+            <summary>
+            获取给定列表中的DELSQL列表，如果FLAG为0，则取FileServer,否则取ftpServer
+            </summary>
+            <param name="arrid_Resource"></param>
+            <param name="flag"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsResourceEx.DelFileofResource(System.Collections.ArrayList)">
+            <summary>
+            给定列表中的文件是否存在，如果存在则删除
+            </summary>
+            <param name="aryFileName"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsResourceEx.GetResourceDataofUpdate(EduHigh.UploadFile,System.String,System.String)">
+            <summary>
+            更新资源ID为ID的数据
+            </summary>
+            <param name="objFile">数据源</param>
+            <param name="ResourceType">资源类型 视频、音频、图片等</param>
+            <param name="ID">资源ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsResourceEx.ExecuteResourceofNew(System.Int32,EduHigh.clsResource,EduHigh.clsFileServer,EduHigh.clsFtpResource)">
+            <summary>
+            根据给定参数新建资源
+            </summary>
+            <param name="Type">资源类型 0 FileServer 1 ftpServer</param>
+            <param name="objResource">objResource </param>
+            <param name="objFileServer">objFileServer</param>
+            <param name="objFtpServer">objFtpServer</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsResourceEx.GetSqlofResourceofUpdate(System.Int32,EduHigh.clsResource,EduHigh.clsFileServer,EduHigh.clsFtpResource)">
+            <summary>
+            根据给定参数更新资源
+            </summary>
+            <param name="Type">0 FileServer 1 ftpServer</param>
+            <param name="objResource">objResource </param>
+            <param name="objFileServer">objFileServer</param>
+            <param name="objFtpServer">objFtpServer</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsResourceEx.GetResourceID">
+            <summary>
+            获取最新的资源ID
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsResourceEx.GetResourceofDel(System.String)">
+            <summary>
+            获取指定ID的DELSQL语句
+            </summary>
+            <param name="ID">id_Resource</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsResourceEx.GetResourcTypeNameByID(System.String)">
+            <summary>
+            根据资源ID获取相应的资源类型名称
+            </summary>
+            <param name="ResourceID">资源ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsResourceEx.UpdateFileNameByID(System.String,System.String)">
+            <summary>
+            根据资源ID，更新相应的文件名
+            </summary>
+            <param name="ResourceID">资源ID</param>
+            <param name="FileName">文件名</param>
+        </member>
+        <member name="M:EduHigh.clsResourceEx.GetFileNameByResouceID(System.String)">
+            <summary>
+            根据资源ID，获取相应的文件源名称
+            </summary>
+            <param name="ResouceID">资源ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsResourceEx.GetResourceByID(System.String)">
+            <summary>
+            根据资源ID获取相应的格式串
+            </summary>
+            <param name="ResourceID">资源ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsResourceEx.GetResourceFileFullNameByID(System.String)">
+            <summary>
+            根据资源ID获取相应的格式串
+            </summary>
+            <param name="ResourceID">资源ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsResourceEx.GetResourceFileFullNameByID2(System.String)">
+            <summary>
+            根据资源ID获取相应的格式串
+            </summary>
+            <param name="ResourceID">资源ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsResourceEx.GetResourceTypeNameByID(System.String)">
+            <summary>
+            根据资源ID获取相应的扩展名
+            </summary>
+            <param name="ResourceID">资源ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsResourceEx.RenderControl(System.Web.UI.Control)">
+            <summary>
+            输出页面的数据流
+            </summary>
+            <param name="control"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseSenateGaugeVersionEx.GetScoreFromVersion(System.String)">
+            <summary>
+            获取给定版本的总分
+            </summary>
+            <param name="VersionID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseSenateGaugeVersionEx.ValidateIsUserVersion(System.String)">
+            <summary>
+            检查此版本是否被使用，如使用则返回TRUE，否则为FALSE
+            </summary>
+            <param name="VersionID">版本ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduHigh.clsMicroteachCaseSenateGaugeVersionEx.ValidateHasItemVersion(System.String)">
+            <summary>
+            检查此版本是否有指标，如使用则返回TRUE，否则为FALSE
+            </summary>
+            <param name="VersionID">版本ID</param>
+            <returns></returns>
+        </member>
+    </members>
+</doc>

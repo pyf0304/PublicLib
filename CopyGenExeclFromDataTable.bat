@@ -1,0 +1,6 @@
+copy E:\BaseClass2005\clsGetExcelFromDataTable\bin\Debug\clsGetExcelFromDataTable.dll
+copy E:\BaseClass2005\clsGetExcelFromDataTable\bin\Debug\clsGetExcelFromDataTable.xml
+
+
+copy E:\BaseClass2005\clsGetExcelFromDataTableV2012\clsGetExcelFromDataTableO2007\bin\Debug\clsGetExcelFromDataTableO2007.dll
+copy E:\BaseClass2005\clsGetExcelFromDataTableV2012\clsGetExcelFromDataTableO2007\bin\Debug\clsGetExcelFromDataTableO2007.xml

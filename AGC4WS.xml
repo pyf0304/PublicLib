@@ -1,0 +1,3208 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>AGC4WS</name>
+    </assembly>
+    <members>
+        <member name="T:AGC_CSV74WS.enumSQLDSTypeWS">
+            <summary>
+            根据表内容设置enum列表
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4WS_GeneEnumConstList)
+            </summary>
+        </member>
+        <member name="F:AGC_CSV74WS.enumSQLDSTypeWS.AllTab_00">
+            <summary>
+            全部
+            </summary>
+        </member>
+        <member name="F:AGC_CSV74WS.enumSQLDSTypeWS.SqlTab_01">
+            <summary>
+            SQL表
+            </summary>
+        </member>
+        <member name="F:AGC_CSV74WS.enumSQLDSTypeWS.SqlView_02">
+            <summary>
+            SQL视图
+            </summary>
+        </member>
+        <member name="T:AGC_CSV74WS.clsSQLDSTypeWS">
+            <summary>
+            Sql数据源类型(SQLDSType)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:AGC_CSV74WS.clsSQLDSTypeWS.arrSQLDSTypeObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:AGC_CSV74WS.clsSQLDSTypeWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:AGC_CSV74WS.clsSQLDSTypeWS.GetSQLDSTypeServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:AGC_CSV74WS.clsSQLDSTypeWS.BindCbo_SQLDSTypeId(System.Windows.Forms.ComboBox)">
+            <summary>
+            绑定基于Win的下拉框
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_ComboBoxBindFunction)
+            </summary>
+            <param name="objComboBox">需要绑定当前表的下拉框</param>
+        </member>
+        <member name="M:AGC_CSV74WS.clsSQLDSTypeWS.BindDdl_SQLDSTypeId(System.Web.UI.WebControls.DropDownList)">
+            <summary>
+            绑定基于Web的下拉框
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_DdlBindFunction)
+            </summary>
+            <param name="objDDL">需要绑定当前表的下拉框</param>
+        </member>
+        <member name="M:AGC_CSV74WS.clsSQLDSTypeWS.BindLv_SQLDSType(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:AGC_CSV74WS.clsSQLDSTypeWS.CheckPropertyNew(AGC4WS.ServiceReferenceSQLDSType.clsSQLDSTypeEN)">
+            <summary>
+            检查对象字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4WS_CheckPropertyNew)
+            </summary>
+        </member>
+        <member name="M:AGC_CSV74WS.clsSQLDSTypeWS.GetDataTableWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC_CSV74WS.clsSQLDSTypeWS.GetDataTable_TopWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC_CSV74WS.clsSQLDSTypeWS.GetDataTableByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC_CSV74WS.clsSQLDSTypeWS.GetSQLDSTypeWs(AGC4WS.ServiceReferenceSQLDSType.clsSQLDSTypeEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objSQLDSTypeEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:AGC_CSV74WS.clsSQLDSTypeWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC_CSV74WS.clsSQLDSTypeWS.GetFirstSQLDSType_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC_CSV74WS.clsSQLDSTypeWS.GetSqlDsTypeNameBySQLDSTypeId_Cache(System.String)">
+            <summary>
+            根据关键字获取相关名称, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecNameByKey_Cache)
+            </summary>
+            <param name = "strSQLDSTypeId">所给的关键字</param>
+            <returns>根据关键字获取的名称</returns>
+        </member>
+        <member name="M:AGC_CSV74WS.clsSQLDSTypeWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:AGC_CSV74WS.clsSQLDSTypeWS.GetObjBySQLDSTypeId_Cache(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "strSQLDSTypeId">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:AGC_CSV74WS.clsSQLDSTypeWS.DelRecordWs(System.String)">
+            <summary>
+            根据关键字删除记录
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_DelRecord)
+            </summary>
+            <returns>实际删除记录的个数</returns>
+        </member>
+        <member name="M:AGC_CSV74WS.clsSQLDSTypeWS.DelSQLDSTypesWs(System.Collections.Generic.List{System.String})">
+            <summary>
+            根据关键字列表删除记录
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_DelMultiRecord)
+            </summary>
+            <returns>实际删除记录的个数</returns>
+        </member>
+        <member name="M:AGC_CSV74WS.clsSQLDSTypeWS.DelSQLDSTypesByCondWs(System.String)">
+            <summary>
+            根据条件删除记录
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_DelMultiRecordByCond)
+            </summary>
+            <returns>实际删除记录的个数</returns>
+        </member>
+        <member name="M:AGC_CSV74WS.clsSQLDSTypeWS.AddNewRecordBySql2Ws(AGC4WS.ServiceReferenceSQLDSType.clsSQLDSTypeEN)">
+            <summary>
+            添加记录
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_AddNewRecordBySql2)
+            </summary>
+            <returns>是否成功?</returns>
+        </member>
+        <member name="M:AGC_CSV74WS.clsSQLDSTypeWS.UpdateBySql2Ws(AGC4WS.ServiceReferenceSQLDSType.clsSQLDSTypeEN)">
+            <summary>
+            修改记录
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_UpdateBySql2)
+            </summary>
+            <returns>是否成功?</returns>
+        </member>
+        <member name="M:AGC_CSV74WS.clsSQLDSTypeWS.UpdateBySqlWithCondition(AGC4WS.ServiceReferenceSQLDSType.clsSQLDSTypeEN,System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_UpdateBySqlWithCondition)
+            </summary>
+            <param name = "objSQLDSTypeEN">需要修改的对象</param>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC_CSV74WS.clsSQLDSTypeWS.IsExistRecordWs(System.String)">
+            <summary>
+            根据条件判断是否存在记录
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_IsExistRecord)
+            </summary>
+            <returns>是否存在?存在返回True</returns>
+        </member>
+        <member name="M:AGC_CSV74WS.clsSQLDSTypeWS.IsExistWs(System.String)">
+            <summary>
+            根据关键字判断是否存在记录
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_IsExist)
+            </summary>
+            <returns>是否存在?存在返回True</returns>
+        </member>
+        <member name="M:AGC_CSV74WS.clsSQLDSTypeWS.funGetRecCountByCondWs(System.String)">
+            <summary>
+            根据条件获取相关记录数
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_funGetRecCountByCond)
+            </summary>
+            <returns>记录数</returns>
+        </member>
+        <member name="M:AGC_CSV74WS.clsSQLDSTypeWS.GetMaxStrIdWs">
+            <summary>
+            获取当前表关键字值的最大值,再加1,避免重复
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetMaxStrId)
+            </summary>
+            <returns>当前表关键字值的最大值,再加1</returns>
+        </member>
+        <member name="M:AGC_CSV74WS.clsSQLDSTypeWS.GetMaxStrIdByPrefixWs(System.String)">
+            <summary>
+            根据前缀获取当前表关键字值的最大值,再加1,避免重复
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetMaxStrIdByPrefix)
+            </summary>
+            <returns>当前表关键字值的最大值,再加1</returns>
+        </member>
+        <member name="M:AGC_CSV74WS.clsSQLDSTypeWS.getStrLen(System.String)">
+            <summary>
+            获取字符串长度,其中汉字为2个字节,英文为1个字节
+            (AutoGCLib.AutoGCPubFuncV6:GengetStrLen)
+            </summary>
+            <param name = "strTemp">给定的原字符串</param>
+            <returns>返回字符串长度</returns>
+        </member>
+        <member name="M:AGC_CSV74WS.clsSQLDSTypeWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:AGC4WS.clsViewInfoWS">
+            <summary>
+            界面信息(ViewInfo)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsViewInfoWS.arrViewInfoObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsViewInfoWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsViewInfoWS.GetViewInfoServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:AGC4WS.clsViewInfoWS.BindCbo_ViewId(System.Windows.Forms.ComboBox)">
+            <summary>
+            绑定基于Win的下拉框
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_ComboBoxBindFunction)
+            </summary>
+            <param name="objComboBox">需要绑定当前表的下拉框</param>
+        </member>
+        <member name="M:AGC4WS.clsViewInfoWS.BindDdl_ViewId(System.Web.UI.WebControls.DropDownList)">
+            <summary>
+            绑定基于Web的下拉框
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_DdlBindFunction)
+            </summary>
+            <param name="objDDL">需要绑定当前表的下拉框</param>
+        </member>
+        <member name="M:AGC4WS.clsViewInfoWS.BindLv_ViewInfo(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:AGC4WS.clsViewInfoWS.CheckPropertyNew(AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN)">
+            <summary>
+            检查对象字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4WS_CheckPropertyNew)
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsViewInfoWS.GetDataTableWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsViewInfoWS.GetDataTable_TopWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsViewInfoWS.GetDataTableByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsViewInfoWS.GetViewInfoWs(AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objViewInfoEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:AGC4WS.clsViewInfoWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC4WS.clsViewInfoWS.GetFirstViewInfo_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC4WS.clsViewInfoWS.GetViewNameByViewId_Cache(System.String)">
+            <summary>
+            根据关键字获取相关名称, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecNameByKey_Cache)
+            </summary>
+            <param name = "strViewId">所给的关键字</param>
+            <returns>根据关键字获取的名称</returns>
+        </member>
+        <member name="M:AGC4WS.clsViewInfoWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsViewInfoWS.GetObjByViewId_Cache(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "strViewId">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:AGC4WS.clsViewInfoWS.UpdateBySqlWithCondition(AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN,System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_UpdateBySqlWithCondition)
+            </summary>
+            <param name = "objViewInfoEN">需要修改的对象</param>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC4WS.clsViewInfoWS.GetMaxStrIdWs">
+            <summary>
+            获取当前表关键字值的最大值,再加1,避免重复
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetMaxStrId)
+            </summary>
+            <returns>当前表关键字值的最大值,再加1</returns>
+        </member>
+        <member name="M:AGC4WS.clsViewInfoWS.GetMaxStrIdByPrefixWs(System.String)">
+            <summary>
+            根据前缀获取当前表关键字值的最大值,再加1,避免重复
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetMaxStrIdByPrefix)
+            </summary>
+            <returns>当前表关键字值的最大值,再加1</returns>
+        </member>
+        <member name="M:AGC4WS.clsViewInfoWS.getStrLen(System.String)">
+            <summary>
+            获取字符串长度,其中汉字为2个字节,英文为1个字节
+            (AutoGCLib.AutoGCPubFuncV6:GengetStrLen)
+            </summary>
+            <param name = "strTemp">给定的原字符串</param>
+            <returns>返回字符串长度</returns>
+        </member>
+        <member name="M:AGC4WS.clsViewInfoWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:AGC4WS.clsvViewInfoWS">
+            <summary>
+            v界面信息(vViewInfo)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsvViewInfoWS.arrvViewInfoObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsvViewInfoWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsvViewInfoWS.GetvViewInfoServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:AGC4WS.clsvViewInfoWS.BindLv_vViewInfo(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:AGC4WS.clsvViewInfoWS.GetDataTableWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsvViewInfoWS.GetDataTable_TopWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsvViewInfoWS.GetDataTableByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsvViewInfoWS.GetvViewInfoWs(AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objvViewInfoEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:AGC4WS.clsvViewInfoWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC4WS.clsvViewInfoWS.GetFirstvViewInfo_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC4WS.clsvViewInfoWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsvViewInfoWS.GetObjByViewId_Cache(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "strViewId">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:AGC4WS.clsvViewInfoWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:AGC4WS.clsProjectsWS">
+            <summary>
+            工程(Projects)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsProjectsWS.arrProjectsObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsProjectsWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsProjectsWS.GetProjectsServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:AGC4WS.clsProjectsWS.BindCbo_PrjId(System.Windows.Forms.ComboBox)">
+            <summary>
+            绑定基于Win的下拉框
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_ComboBoxBindFunction)
+            </summary>
+            <param name="objComboBox">需要绑定当前表的下拉框</param>
+        </member>
+        <member name="M:AGC4WS.clsProjectsWS.BindDdl_PrjId(System.Web.UI.WebControls.DropDownList)">
+            <summary>
+            绑定基于Web的下拉框
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_DdlBindFunction)
+            </summary>
+            <param name="objDDL">需要绑定当前表的下拉框</param>
+        </member>
+        <member name="M:AGC4WS.clsProjectsWS.BindLv_Projects(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:AGC4WS.clsProjectsWS.CheckPropertyNew(AGC4WS.ServiceReferenceProjects.clsProjectsEN)">
+            <summary>
+            检查对象字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4WS_CheckPropertyNew)
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsProjectsWS.GetDataTableWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsProjectsWS.GetDataTable_TopWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsProjectsWS.GetDataTableByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsProjectsWS.GetProjectsWs(AGC4WS.ServiceReferenceProjects.clsProjectsEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objProjectsEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:AGC4WS.clsProjectsWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC4WS.clsProjectsWS.GetFirstProjects_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC4WS.clsProjectsWS.GetPrjNameByPrjId_Cache(System.String)">
+            <summary>
+            根据关键字获取相关名称, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecNameByKey_Cache)
+            </summary>
+            <param name = "strPrjId">所给的关键字</param>
+            <returns>根据关键字获取的名称</returns>
+        </member>
+        <member name="M:AGC4WS.clsProjectsWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsProjectsWS.GetObjByPrjId_Cache(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "strPrjId">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:AGC4WS.clsProjectsWS.UpdateBySqlWithCondition(AGC4WS.ServiceReferenceProjects.clsProjectsEN,System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_UpdateBySqlWithCondition)
+            </summary>
+            <param name = "objProjectsEN">需要修改的对象</param>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC4WS.clsProjectsWS.GetMaxStrIdWs">
+            <summary>
+            获取当前表关键字值的最大值,再加1,避免重复
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetMaxStrId)
+            </summary>
+            <returns>当前表关键字值的最大值,再加1</returns>
+        </member>
+        <member name="M:AGC4WS.clsProjectsWS.GetMaxStrIdByPrefixWs(System.String)">
+            <summary>
+            根据前缀获取当前表关键字值的最大值,再加1,避免重复
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetMaxStrIdByPrefix)
+            </summary>
+            <returns>当前表关键字值的最大值,再加1</returns>
+        </member>
+        <member name="M:AGC4WS.clsProjectsWS.getStrLen(System.String)">
+            <summary>
+            获取字符串长度,其中汉字为2个字节,英文为1个字节
+            (AutoGCLib.AutoGCPubFuncV6:GengetStrLen)
+            </summary>
+            <param name = "strTemp">给定的原字符串</param>
+            <returns>返回字符串长度</returns>
+        </member>
+        <member name="M:AGC4WS.clsProjectsWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:AGC4WS.clsDataTypeAbbrWS">
+            <summary>
+            数据类型(DataTypeAbbr)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsDataTypeAbbrWS.arrDataTypeAbbrObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsDataTypeAbbrWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsDataTypeAbbrWS.GetDataTypeAbbrServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:AGC4WS.clsDataTypeAbbrWS.BindCbo_DataTypeId(System.Windows.Forms.ComboBox)">
+            <summary>
+            绑定基于Win的下拉框
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_ComboBoxBindFunction)
+            </summary>
+            <param name="objComboBox">需要绑定当前表的下拉框</param>
+        </member>
+        <member name="M:AGC4WS.clsDataTypeAbbrWS.BindDdl_DataTypeId(System.Web.UI.WebControls.DropDownList)">
+            <summary>
+            绑定基于Web的下拉框
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_DdlBindFunction)
+            </summary>
+            <param name="objDDL">需要绑定当前表的下拉框</param>
+        </member>
+        <member name="M:AGC4WS.clsDataTypeAbbrWS.BindLv_DataTypeAbbr(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:AGC4WS.clsDataTypeAbbrWS.CheckPropertyNew(AGC4WS.ServiceReferenceDataTypeAbbr.clsDataTypeAbbrEN)">
+            <summary>
+            检查对象字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4WS_CheckPropertyNew)
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsDataTypeAbbrWS.GetDataTableWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsDataTypeAbbrWS.GetDataTable_TopWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsDataTypeAbbrWS.GetDataTableByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsDataTypeAbbrWS.GetDataTypeAbbrWs(AGC4WS.ServiceReferenceDataTypeAbbr.clsDataTypeAbbrEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objDataTypeAbbrEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:AGC4WS.clsDataTypeAbbrWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC4WS.clsDataTypeAbbrWS.GetFirstDataTypeAbbr_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC4WS.clsDataTypeAbbrWS.GetDataTypeNameByDataTypeId_Cache(System.String)">
+            <summary>
+            根据关键字获取相关名称, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecNameByKey_Cache)
+            </summary>
+            <param name = "strDataTypeId">所给的关键字</param>
+            <returns>根据关键字获取的名称</returns>
+        </member>
+        <member name="M:AGC4WS.clsDataTypeAbbrWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsDataTypeAbbrWS.GetObjByDataTypeId_Cache(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "strDataTypeId">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:AGC4WS.clsDataTypeAbbrWS.UpdateBySqlWithCondition(AGC4WS.ServiceReferenceDataTypeAbbr.clsDataTypeAbbrEN,System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_UpdateBySqlWithCondition)
+            </summary>
+            <param name = "objDataTypeAbbrEN">需要修改的对象</param>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC4WS.clsDataTypeAbbrWS.GetMaxStrIdWs">
+            <summary>
+            获取当前表关键字值的最大值,再加1,避免重复
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetMaxStrId)
+            </summary>
+            <returns>当前表关键字值的最大值,再加1</returns>
+        </member>
+        <member name="M:AGC4WS.clsDataTypeAbbrWS.GetMaxStrIdByPrefixWs(System.String)">
+            <summary>
+            根据前缀获取当前表关键字值的最大值,再加1,避免重复
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetMaxStrIdByPrefix)
+            </summary>
+            <returns>当前表关键字值的最大值,再加1</returns>
+        </member>
+        <member name="M:AGC4WS.clsDataTypeAbbrWS.getStrLen(System.String)">
+            <summary>
+            获取字符串长度,其中汉字为2个字节,英文为1个字节
+            (AutoGCLib.AutoGCPubFuncV6:GengetStrLen)
+            </summary>
+            <param name = "strTemp">给定的原字符串</param>
+            <returns>返回字符串长度</returns>
+        </member>
+        <member name="M:AGC4WS.clsDataTypeAbbrWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:AGC4WS.clsUserCodePathWS">
+            <summary>
+            用户生成路径(UserCodePath)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsUserCodePathWS.arrUserCodePathObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsUserCodePathWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsUserCodePathWS.GetUserCodePathServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:AGC4WS.clsUserCodePathWS.BindLv_UserCodePath(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:AGC4WS.clsUserCodePathWS.CheckPropertyNew(AGC4WS.ServiceReferenceUserCodePath.clsUserCodePathEN)">
+            <summary>
+            检查对象字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4WS_CheckPropertyNew)
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsUserCodePathWS.GetDataTableWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsUserCodePathWS.GetDataTable_TopWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsUserCodePathWS.GetDataTableByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsUserCodePathWS.GetUserCodePathWs(AGC4WS.ServiceReferenceUserCodePath.clsUserCodePathEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objUserCodePathEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:AGC4WS.clsUserCodePathWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC4WS.clsUserCodePathWS.GetFirstUserCodePath_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC4WS.clsUserCodePathWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsUserCodePathWS.GetObjBymId_Cache(System.Int64)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "lngmId">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:AGC4WS.clsUserCodePathWS.DelRecordWs(System.Int64)">
+            <summary>
+            根据关键字删除记录
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_DelRecord)
+            </summary>
+            <returns>实际删除记录的个数</returns>
+        </member>
+        <member name="M:AGC4WS.clsUserCodePathWS.DelUserCodePathsWs(System.Collections.Generic.List{System.String})">
+            <summary>
+            根据关键字列表删除记录
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_DelMultiRecord)
+            </summary>
+            <returns>实际删除记录的个数</returns>
+        </member>
+        <member name="M:AGC4WS.clsUserCodePathWS.DelUserCodePathsByCondWs(System.String)">
+            <summary>
+            根据条件删除记录
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_DelMultiRecordByCond)
+            </summary>
+            <returns>实际删除记录的个数</returns>
+        </member>
+        <member name="M:AGC4WS.clsUserCodePathWS.AddNewRecordBySql2Ws(AGC4WS.ServiceReferenceUserCodePath.clsUserCodePathEN)">
+            <summary>
+            添加记录
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_AddNewRecordBySql2)
+            </summary>
+            <returns>是否成功?</returns>
+        </member>
+        <member name="M:AGC4WS.clsUserCodePathWS.AddNewRecordBySql2WithReturnKey(AGC4WS.ServiceReferenceUserCodePath.clsUserCodePathEN)">
+            <summary>
+            把表对象添加到数据库中,并且返回该记录的关键字(针对Identity关键字)
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_AddNewRecordBySql2WithReturnKey)
+            </summary>
+            <param name = "objUserCodePathEN">需要添加的表对象</param>
+            <returns>返回新添加记录的关键字</returns>
+        </member>
+        <member name="M:AGC4WS.clsUserCodePathWS.UpdateBySql2Ws(AGC4WS.ServiceReferenceUserCodePath.clsUserCodePathEN)">
+            <summary>
+            修改记录
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_UpdateBySql2)
+            </summary>
+            <returns>是否成功?</returns>
+        </member>
+        <member name="M:AGC4WS.clsUserCodePathWS.UpdateBySqlWithCondition(AGC4WS.ServiceReferenceUserCodePath.clsUserCodePathEN,System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_UpdateBySqlWithCondition)
+            </summary>
+            <param name = "objUserCodePathEN">需要修改的对象</param>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC4WS.clsUserCodePathWS.IsExistRecordWs(System.String)">
+            <summary>
+            根据条件判断是否存在记录
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_IsExistRecord)
+            </summary>
+            <returns>是否存在?存在返回True</returns>
+        </member>
+        <member name="M:AGC4WS.clsUserCodePathWS.IsExistWs(System.Int64)">
+            <summary>
+            根据关键字判断是否存在记录
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_IsExist)
+            </summary>
+            <returns>是否存在?存在返回True</returns>
+        </member>
+        <member name="M:AGC4WS.clsUserCodePathWS.funGetRecCountByCondWs(System.String)">
+            <summary>
+            根据条件获取相关记录数
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_funGetRecCountByCond)
+            </summary>
+            <returns>记录数</returns>
+        </member>
+        <member name="M:AGC4WS.clsUserCodePathWS.getStrLen(System.String)">
+            <summary>
+            获取字符串长度,其中汉字为2个字节,英文为1个字节
+            (AutoGCLib.AutoGCPubFuncV6:GengetStrLen)
+            </summary>
+            <param name = "strTemp">给定的原字符串</param>
+            <returns>返回字符串长度</returns>
+        </member>
+        <member name="M:AGC4WS.clsUserCodePathWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:AGC4WS.clsvUserCodePathWS">
+            <summary>
+            v用户生成路径(vUserCodePath)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsvUserCodePathWS.arrvUserCodePathObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsvUserCodePathWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsvUserCodePathWS.GetvUserCodePathServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:AGC4WS.clsvUserCodePathWS.BindLv_vUserCodePath(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:AGC4WS.clsvUserCodePathWS.GetDataTableWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsvUserCodePathWS.GetDataTable_TopWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsvUserCodePathWS.GetDataTableByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsvUserCodePathWS.GetvUserCodePathWs(AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objvUserCodePathEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:AGC4WS.clsvUserCodePathWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC4WS.clsvUserCodePathWS.GetFirstvUserCodePath_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC4WS.clsvUserCodePathWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsvUserCodePathWS.GetObjBymId_Cache(System.Int64)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "lngmId">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:AGC4WS.clsvUserCodePathWS.IsExistRecordWs(System.String)">
+            <summary>
+            根据条件判断是否存在记录
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_IsExistRecord)
+            </summary>
+            <returns>是否存在?存在返回True</returns>
+        </member>
+        <member name="M:AGC4WS.clsvUserCodePathWS.IsExistWs(System.Int64)">
+            <summary>
+            根据关键字判断是否存在记录
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_IsExist)
+            </summary>
+            <returns>是否存在?存在返回True</returns>
+        </member>
+        <member name="M:AGC4WS.clsvUserCodePathWS.funGetRecCountByCondWs(System.String)">
+            <summary>
+            根据条件获取相关记录数
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_funGetRecCountByCond)
+            </summary>
+            <returns>记录数</returns>
+        </member>
+        <member name="M:AGC4WS.clsvUserCodePathWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:AGC4WS.clsFieldTabWS">
+            <summary>
+            工程字段(FieldTab)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsFieldTabWS.arrFieldTabObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsFieldTabWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsFieldTabWS.GetFieldTabServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:AGC4WS.clsFieldTabWS.BindCbo_FldID(System.Windows.Forms.ComboBox)">
+            <summary>
+            绑定基于Win的下拉框
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_ComboBoxBindFunction)
+            </summary>
+            <param name="objComboBox">需要绑定当前表的下拉框</param>
+        </member>
+        <member name="M:AGC4WS.clsFieldTabWS.BindDdl_FldID(System.Web.UI.WebControls.DropDownList)">
+            <summary>
+            绑定基于Web的下拉框
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_DdlBindFunction)
+            </summary>
+            <param name="objDDL">需要绑定当前表的下拉框</param>
+        </member>
+        <member name="M:AGC4WS.clsFieldTabWS.BindLv_FieldTab(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:AGC4WS.clsFieldTabWS.CheckPropertyNew(AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN)">
+            <summary>
+            检查对象字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4WS_CheckPropertyNew)
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsFieldTabWS.GetDataTableWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsFieldTabWS.GetDataTable_TopWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsFieldTabWS.GetDataTableByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsFieldTabWS.GetFieldTabWs(AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objFieldTabEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:AGC4WS.clsFieldTabWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC4WS.clsFieldTabWS.GetFirstFieldTab_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC4WS.clsFieldTabWS.GetFldNameByFldID_Cache(System.String)">
+            <summary>
+            根据关键字获取相关名称, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecNameByKey_Cache)
+            </summary>
+            <param name = "strFldID">所给的关键字</param>
+            <returns>根据关键字获取的名称</returns>
+        </member>
+        <member name="M:AGC4WS.clsFieldTabWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsFieldTabWS.GetObjByFldID_Cache(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "strFldID">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:AGC4WS.clsFieldTabWS.UpdateBySqlWithCondition(AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN,System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_UpdateBySqlWithCondition)
+            </summary>
+            <param name = "objFieldTabEN">需要修改的对象</param>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC4WS.clsFieldTabWS.GetMaxStrIdWs">
+            <summary>
+            获取当前表关键字值的最大值,再加1,避免重复
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetMaxStrId)
+            </summary>
+            <returns>当前表关键字值的最大值,再加1</returns>
+        </member>
+        <member name="M:AGC4WS.clsFieldTabWS.GetMaxStrIdByPrefixWs(System.String)">
+            <summary>
+            根据前缀获取当前表关键字值的最大值,再加1,避免重复
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetMaxStrIdByPrefix)
+            </summary>
+            <returns>当前表关键字值的最大值,再加1</returns>
+        </member>
+        <member name="M:AGC4WS.clsFieldTabWS.getStrLen(System.String)">
+            <summary>
+            获取字符串长度,其中汉字为2个字节,英文为1个字节
+            (AutoGCLib.AutoGCPubFuncV6:GengetStrLen)
+            </summary>
+            <param name = "strTemp">给定的原字符串</param>
+            <returns>返回字符串长度</returns>
+        </member>
+        <member name="M:AGC4WS.clsFieldTabWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:AGC4WS.enumPrimaryTypeWS">
+            <summary>
+            根据表内容设置enum列表
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4WS_GeneEnumConstList)
+            </summary>
+        </member>
+        <member name="F:AGC4WS.enumPrimaryTypeWS.NonPrimaryKey_00">
+            <summary>
+            非关键字
+            </summary>
+        </member>
+        <member name="F:AGC4WS.enumPrimaryTypeWS.PrimaryKey_01">
+            <summary>
+            关键字
+            </summary>
+        </member>
+        <member name="F:AGC4WS.enumPrimaryTypeWS.Identity_02">
+            <summary>
+            identity
+            </summary>
+        </member>
+        <member name="F:AGC4WS.enumPrimaryTypeWS.StringAutoAddPrimaryKey_03">
+            <summary>
+            字符型自增主键
+            </summary>
+        </member>
+        <member name="F:AGC4WS.enumPrimaryTypeWS.IntegerPrimaryKey_04">
+            <summary>
+            一般整型主键
+            </summary>
+        </member>
+        <member name="F:AGC4WS.enumPrimaryTypeWS.ForeignPrimaryKey_05">
+            <summary>
+            外键型主键
+            </summary>
+        </member>
+        <member name="T:AGC4WS.clsPrimaryTypeWS">
+            <summary>
+            主键类型(PrimaryType)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsPrimaryTypeWS.arrPrimaryTypeObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsPrimaryTypeWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsPrimaryTypeWS.GetPrimaryTypeServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:AGC4WS.clsPrimaryTypeWS.BindCbo_PrimaryTypeId(System.Windows.Forms.ComboBox)">
+            <summary>
+            绑定基于Win的下拉框
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_ComboBoxBindFunction)
+            </summary>
+            <param name="objComboBox">需要绑定当前表的下拉框</param>
+        </member>
+        <member name="M:AGC4WS.clsPrimaryTypeWS.BindDdl_PrimaryTypeId(System.Web.UI.WebControls.DropDownList)">
+            <summary>
+            绑定基于Web的下拉框
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_DdlBindFunction)
+            </summary>
+            <param name="objDDL">需要绑定当前表的下拉框</param>
+        </member>
+        <member name="M:AGC4WS.clsPrimaryTypeWS.BindLv_PrimaryType(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:AGC4WS.clsPrimaryTypeWS.CheckPropertyNew(AGC4WS.ServiceReferencePrimaryType.clsPrimaryTypeEN)">
+            <summary>
+            检查对象字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4WS_CheckPropertyNew)
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsPrimaryTypeWS.GetDataTableWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrimaryTypeWS.GetDataTable_TopWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrimaryTypeWS.GetDataTableByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrimaryTypeWS.GetPrimaryTypeWs(AGC4WS.ServiceReferencePrimaryType.clsPrimaryTypeEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objPrimaryTypeEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrimaryTypeWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrimaryTypeWS.GetFirstPrimaryType_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrimaryTypeWS.GetPrimaryTypeNameByPrimaryTypeId_Cache(System.String)">
+            <summary>
+            根据关键字获取相关名称, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecNameByKey_Cache)
+            </summary>
+            <param name = "strPrimaryTypeId">所给的关键字</param>
+            <returns>根据关键字获取的名称</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrimaryTypeWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsPrimaryTypeWS.GetObjByPrimaryTypeId_Cache(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "strPrimaryTypeId">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrimaryTypeWS.DelRecordWs(System.String)">
+            <summary>
+            根据关键字删除记录
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_DelRecord)
+            </summary>
+            <returns>实际删除记录的个数</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrimaryTypeWS.DelPrimaryTypesWs(System.Collections.Generic.List{System.String})">
+            <summary>
+            根据关键字列表删除记录
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_DelMultiRecord)
+            </summary>
+            <returns>实际删除记录的个数</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrimaryTypeWS.DelPrimaryTypesByCondWs(System.String)">
+            <summary>
+            根据条件删除记录
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_DelMultiRecordByCond)
+            </summary>
+            <returns>实际删除记录的个数</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrimaryTypeWS.AddNewRecordBySql2Ws(AGC4WS.ServiceReferencePrimaryType.clsPrimaryTypeEN)">
+            <summary>
+            添加记录
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_AddNewRecordBySql2)
+            </summary>
+            <returns>是否成功?</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrimaryTypeWS.UpdateBySql2Ws(AGC4WS.ServiceReferencePrimaryType.clsPrimaryTypeEN)">
+            <summary>
+            修改记录
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_UpdateBySql2)
+            </summary>
+            <returns>是否成功?</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrimaryTypeWS.UpdateBySqlWithCondition(AGC4WS.ServiceReferencePrimaryType.clsPrimaryTypeEN,System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_UpdateBySqlWithCondition)
+            </summary>
+            <param name = "objPrimaryTypeEN">需要修改的对象</param>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrimaryTypeWS.IsExistRecordWs(System.String)">
+            <summary>
+            根据条件判断是否存在记录
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_IsExistRecord)
+            </summary>
+            <returns>是否存在?存在返回True</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrimaryTypeWS.IsExistWs(System.String)">
+            <summary>
+            根据关键字判断是否存在记录
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_IsExist)
+            </summary>
+            <returns>是否存在?存在返回True</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrimaryTypeWS.funGetRecCountByCondWs(System.String)">
+            <summary>
+            根据条件获取相关记录数
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_funGetRecCountByCond)
+            </summary>
+            <returns>记录数</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrimaryTypeWS.GetMaxStrIdWs">
+            <summary>
+            获取当前表关键字值的最大值,再加1,避免重复
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetMaxStrId)
+            </summary>
+            <returns>当前表关键字值的最大值,再加1</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrimaryTypeWS.GetMaxStrIdByPrefixWs(System.String)">
+            <summary>
+            根据前缀获取当前表关键字值的最大值,再加1,避免重复
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetMaxStrIdByPrefix)
+            </summary>
+            <returns>当前表关键字值的最大值,再加1</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrimaryTypeWS.getStrLen(System.String)">
+            <summary>
+            获取字符串长度,其中汉字为2个字节,英文为1个字节
+            (AutoGCLib.AutoGCPubFuncV6:GengetStrLen)
+            </summary>
+            <param name = "strTemp">给定的原字符串</param>
+            <returns>返回字符串长度</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrimaryTypeWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:AGC4WS.clsPrjTabFldWS">
+            <summary>
+            工程表字段(PrjTabFld)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsPrjTabFldWS.arrPrjTabFldObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsPrjTabFldWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabFldWS.GetPrjTabFldServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabFldWS.BindLv_PrjTabFld(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabFldWS.CheckPropertyNew(AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN)">
+            <summary>
+            检查对象字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4WS_CheckPropertyNew)
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabFldWS.GetDataTableWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabFldWS.GetDataTable_TopWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabFldWS.GetDataTableByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabFldWS.GetPrjTabFldWs(AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objPrjTabFldEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabFldWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabFldWS.GetFirstPrjTabFld_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabFldWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabFldWS.GetObjBymId_Cache(System.Int64)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "lngmId">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabFldWS.AddNewRecordBySql2WithReturnKey(AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN)">
+            <summary>
+            把表对象添加到数据库中,并且返回该记录的关键字(针对Identity关键字)
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_AddNewRecordBySql2WithReturnKey)
+            </summary>
+            <param name = "objPrjTabFldEN">需要添加的表对象</param>
+            <returns>返回新添加记录的关键字</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabFldWS.UpdateBySqlWithCondition(AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN,System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_UpdateBySqlWithCondition)
+            </summary>
+            <param name = "objPrjTabFldEN">需要修改的对象</param>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabFldWS.getStrLen(System.String)">
+            <summary>
+            获取字符串长度,其中汉字为2个字节,英文为1个字节
+            (AutoGCLib.AutoGCPubFuncV6:GengetStrLen)
+            </summary>
+            <param name = "strTemp">给定的原字符串</param>
+            <returns>返回字符串长度</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabFldWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:AGC4WS.clsPrjTabWS">
+            <summary>
+            工程表(PrjTab)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsPrjTabWS.arrPrjTabObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsPrjTabWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabWS.GetPrjTabServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabWS.BindCbo_TabId(System.Windows.Forms.ComboBox)">
+            <summary>
+            绑定基于Win的下拉框
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_ComboBoxBindFunction)
+            </summary>
+            <param name="objComboBox">需要绑定当前表的下拉框</param>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabWS.BindDdl_TabId(System.Web.UI.WebControls.DropDownList)">
+            <summary>
+            绑定基于Web的下拉框
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_DdlBindFunction)
+            </summary>
+            <param name="objDDL">需要绑定当前表的下拉框</param>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabWS.BindLv_PrjTab(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabWS.CheckPropertyNew(AGC4WS.ServiceReferencePrjTab.clsPrjTabEN)">
+            <summary>
+            检查对象字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4WS_CheckPropertyNew)
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabWS.GetDataTableWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabWS.GetDataTable_TopWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabWS.GetDataTableByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabWS.GetPrjTabWs(AGC4WS.ServiceReferencePrjTab.clsPrjTabEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objPrjTabEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabWS.GetFirstPrjTab_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabWS.GetTabNameByTabId_Cache(System.String)">
+            <summary>
+            根据关键字获取相关名称, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecNameByKey_Cache)
+            </summary>
+            <param name = "strTabId">所给的关键字</param>
+            <returns>根据关键字获取的名称</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabWS.GetObjByTabId_Cache(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "strTabId">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabWS.UpdateBySqlWithCondition(AGC4WS.ServiceReferencePrjTab.clsPrjTabEN,System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_UpdateBySqlWithCondition)
+            </summary>
+            <param name = "objPrjTabEN">需要修改的对象</param>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabWS.GetMaxStrIdWs">
+            <summary>
+            获取当前表关键字值的最大值,再加1,避免重复
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetMaxStrId)
+            </summary>
+            <returns>当前表关键字值的最大值,再加1</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabWS.GetMaxStrIdByPrefixWs(System.String)">
+            <summary>
+            根据前缀获取当前表关键字值的最大值,再加1,避免重复
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetMaxStrIdByPrefix)
+            </summary>
+            <returns>当前表关键字值的最大值,再加1</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabWS.getStrLen(System.String)">
+            <summary>
+            获取字符串长度,其中汉字为2个字节,英文为1个字节
+            (AutoGCLib.AutoGCPubFuncV6:GengetStrLen)
+            </summary>
+            <param name = "strTemp">给定的原字符串</param>
+            <returns>返回字符串长度</returns>
+        </member>
+        <member name="M:AGC4WS.clsPrjTabWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:AGC4WS.clsAutoGeneCodeWS">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsAutoGeneCodeWS.GetAutoGeneCodeSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:AGC4WS.clsAutoGeneCodeWS.GeneCode(System.String,System.String,AgcCommBase.clsPubConst.LangType,AgcCommBase.clsPubConst.DataBaseType,System.String,System.String,System.String,System.String,System.Int32,System.String,System.String@,System.String@)">
+            <summary>
+            根据用户登录名获取Hello
+            </summary>
+            <param name="strCodeTypeENName">代码类型英文名</param>            
+            <param name="strTypeParas">类型参数</param>            
+            <param name="ltLangType">用户登录名</param>            
+            <param name="dbtDataBaseType">用户登录名</param>            
+            <param name="strTabId">用户登录名</param>            
+            <param name="strViewId">用户登录名</param>            
+            <param name="strPrjId">用户登录名</param>            
+            <param name="strPrjDataBaseId">用户登录名</param>            
+            <param name="intApplicationTypeId">应用类型Id</param>     
+            <param name="strUserId">用户登录名</param>     
+            <param name="strRe_ClsName">用户登录名</param>     
+            <param name="strRe_FileNameWithModuleName">用户登录名</param>     
+            <returns>返回生成的代码</returns>
+        </member>
+        <member name="M:AGC4WS.clsAutoGeneCodeWS.GeneCode4SelfCreateWs(AgcCommBase.clsPubConst.ClassName,System.String,AgcCommBase.clsPubConst.LangType,AgcCommBase.clsPubConst.DataBaseType,System.String,System.String,System.String,System.String,System.String@,System.String@)">
+            <summary>
+            根据用户登录名获取Hello
+            </summary>
+            <param name="cnClassName">用户登录名</param>     
+            <param name="strTypeParas">类型参数</param>            
+            <param name="ltLangType">用户登录名</param>            
+            <param name="dbtDataBaseType">用户登录名</param>            
+            <param name="strWebSrvClassId">用户登录名</param>                         
+            <param name="strPrjId">用户登录名</param>            
+            <param name="strPrjDataBaseId">用户登录名</param>            
+            <param name="strUserId">用户登录名</param>     
+            <param name="strRe_ClsName">用户登录名</param>     
+            <param name="strRe_FileNameWithModuleName">用户登录名</param>     
+            <returns>返回生成的代码</returns>
+        </member>
+        <member name="T:AGC4WS.clsTestWS">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsTestWS.GetTestSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:AGC4WS.clsTestWS.HelloWorld(System.String)">
+            <summary>
+            根据用户登录名获取Hello
+            </summary>
+            <param name="strLoginName">用户登录名</param>            
+            <returns>返回Hello</returns>
+        </member>
+        <member name="M:AGC4WS.clsTestWS.HelloWorld2(System.String,System.String@)">
+            <summary>
+            根据用户登录名获取Hello
+            </summary>
+            <param name="strLoginName">用户登录名</param>        
+            <param name="strReturnValue">引用返回</param>        
+            <returns>返回Hello</returns>
+        </member>
+        <member name="T:AGC4WS.clsTranslateWS">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsTranslateWS.GetSrv_PrjTabSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:AGC4WS.clsTranslateWS.GetFieldCnNameByFieldName(System.String,System.String,System.String)">
+            <summary>
+            用户登录函数
+            </summary>
+            <param name="strUserId">用户ID</param>
+            <param name="strPassword">口令</param>
+            <returns>是否成功？</returns>
+        </member>
+        <member name="M:AGC4WS.clsTranslateWS.HelloWorld(System.String)">
+            <summary>
+            根据用户登录名获取用户Id
+            </summary>
+            <param name="strLoginName">用户登录名</param>        
+            <returns>返回strUserId</returns>
+        </member>
+        <member name="T:AGC4WS.clsSysPara">
+            <summary>
+            clsSysPara。
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsSysPara.CurrPrjId">
+            <summary>
+            当前工程ID
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsSysPara.CurrSelPrjId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsSysPara.strUserId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsSysPara.strXMLFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsSysPara.strXMLFileName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsSysPara.strXMLDirectory">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsSysPara.strXmlSpParaFileName">
+            <summary>
+            用于定义SQL存储过程的XML文件名称
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsSysPara.ConfigFileName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsSysPara.strXmlDataSourceFileName">
+            <summary>
+            Xml数据源
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsSysPara.bolIsUseXmlDataSource">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsSysPara.strConnectStrName">
+            连接串名称
+        </member>
+        <member name="F:AGC4WS.clsSysPara.bolIsUseConnectStrName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsSysPara.TempWebFolder">
+            <summary>
+            临时文件目录FOR WEB
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsSysPara.TempFileFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsSysPara.UpLoadFilesWebFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsSysPara.UpLoadFilesFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsSysPara.DownLoadFilesWebFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsSysPara.DownLoadFilesFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsSysPara.FileSvrFileName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsSysPara.ErrorPage">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsSysPara.SuccessPage">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsSysPara.strCurrIPAddressAndPort">
+            <summary>
+            当前机器的IPAddress
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsSysPara.strCurrIPAddressAndPort_Local">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsSysPara.strCurrPrx">
+            <summary>
+            当前机器的端口号
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsSysPara.bolIsLocalHost">
+            <summary>
+            是否本机调试状态
+            </summary>
+        </member>
+        <member name="T:AGC4WS.clsSysPara4WS">
+            <summary>
+            clsSysPara。
+            </summary>
+        </member>
+        <member name="P:AGC4WS.clsSysPara4WS.strCurrIPAddressAndPort">
+            <summary>
+            当前机器的IPAddress
+            </summary>
+        </member>
+        <member name="P:AGC4WS.clsSysPara4WS.strCurrIPAddressAndPort_Local">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:AGC4WS.clsSysPara4WS.strCurrPrx">
+            <summary>
+            当前机器的端口号
+            </summary>
+        </member>
+        <member name="P:AGC4WS.clsSysPara4WS.bolIsLocalHost">
+            <summary>
+            是否本机调试状态
+            </summary>
+        </member>
+        <member name="T:AGC4WS.clsDict_PageName_Dic">
+            <summary>
+            页面、目录字典
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsDict_PageName_Dic.arrPageName">
+            <summary>
+            页面名称
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsDict_PageName_Dic.arrDir">
+            <summary>
+            目录名称
+            </summary>
+        </member>
+        <member name="F:AGC4WS.clsDict_PageName_Dic.mbolIsInitDict">
+            <summary>
+            是否初始化字典
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsDict_PageName_Dic.InitDict">
+            <summary>
+            初始化页面、目录字典
+            </summary>
+        </member>
+        <member name="M:AGC4WS.clsDict_PageName_Dic.GetDir4PageName(System.String)">
+            <summary>
+            根据页面名称获取相应的目录
+            </summary>
+            <param name="strPageName"></param>
+            <returns></returns>
+        </member>
+        <member name="T:AGC4WS.ServiceReferenceDataTypeAbbr.clsDataTypeAbbrEN">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceDataTypeAbbr.clsDataTypeAbbrEN.DataTypeId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceDataTypeAbbr.clsDataTypeAbbrEN.DataTypeName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceDataTypeAbbr.clsDataTypeAbbrEN.DataCnName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceDataTypeAbbr.clsDataTypeAbbrEN.DataTypeAbbr">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceDataTypeAbbr.clsDataTypeAbbrEN.NetSysType">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceDataTypeAbbr.clsDataTypeAbbrEN.VBNETType">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceDataTypeAbbr.clsDataTypeAbbrEN.CSType">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceDataTypeAbbr.clsDataTypeAbbrEN.JavaType">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceDataTypeAbbr.clsDataTypeAbbrEN.JavaObjType">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceDataTypeAbbr.clsDataTypeAbbrEN.SwiftType">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceDataTypeAbbr.clsDataTypeAbbrEN.IsNeedQuote">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceDataTypeAbbr.clsDataTypeAbbrEN.OraDbType">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceDataTypeAbbr.clsDataTypeAbbrEN.IsReturnType">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceDataTypeAbbr.clsDataTypeAbbrEN.SqlParaType">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceDataTypeAbbr.clsDataTypeAbbrEN.MySqlType">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceDataTypeAbbr.clsDataTypeAbbrEN.DefaFldLength">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceDataTypeAbbr.clsDataTypeAbbrEN.DefaFldPrecision">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceDataTypeAbbr.clsDataTypeAbbrEN.Memo">
+            <remarks/>
+        </member>
+        <member name="T:AGC4WS.ServiceReferenceDataTypeAbbr.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceDataTypeAbbr.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceDataTypeAbbr.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceDataTypeAbbr.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceDataTypeAbbr.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceDataTypeAbbr.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceDataTypeAbbr.clsEntityBase2.TabKeyFldName">
+            <remarks/>
+        </member>
+        <member name="T:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.FldID">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.PrjId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.FldName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.FldCnName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.FldEnName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.FldName_B">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.FldName_G">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.Caption">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.DataTypeId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.FldLength">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.FldPrecision">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.FldInfo">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.IsNull">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.IsPrimaryKey">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.IsIdentity">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.IsNationStandard">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.IsChecked">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.IsArchive">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.IsOnlyOne">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.MaxValue">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.MinValue">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.DefaultValue">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.IsNeedTransCode">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.UserId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.AppliedScope">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.FldStateId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.CodeTabId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.CodeTab_CodeId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.CodeTab_NameId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.IsSynchToMain">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.SynchToMainDate">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.SynchToMainUser">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.IsSynchToWeb">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.SynchToWebDate">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsFieldTabEN.SynchToWebUser">
+            <remarks/>
+        </member>
+        <member name="T:AGC4WS.ServiceReferenceFieldTab.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceFieldTab.clsEntityBase2.TabKeyFldName">
+            <remarks/>
+        </member>
+        <member name="T:AGC4WS.ServiceReferencePrimaryType.clsPrimaryTypeEN">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrimaryType.clsPrimaryTypeEN.PrimaryTypeId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrimaryType.clsPrimaryTypeEN.PrimaryTypeName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrimaryType.clsPrimaryTypeEN.PrimaryTypeENName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrimaryType.clsPrimaryTypeEN.Memo">
+            <remarks/>
+        </member>
+        <member name="T:AGC4WS.ServiceReferencePrimaryType.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrimaryType.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrimaryType.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrimaryType.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrimaryType.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrimaryType.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrimaryType.clsEntityBase2.TabKeyFldName">
+            <remarks/>
+        </member>
+        <member name="T:AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN.mId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN.TabId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN.FldID">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN.PrjId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN.FieldTypeId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN.IsTabPrimary">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN.IsTabNullable">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN.IsTabUnique">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN.IsTabForeignKey">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN.IsSortFld">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN.IsParentObj">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN.PrimaryTypeId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN.ForeignKeyTabId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN.FldOpTypeId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN.SequenceNumber">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN.MemoInTab">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN.UpdUser">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN.IsSynchToWeb">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN.IsSynchToMain">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN.SynchToWebDate">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN.SynchToWebUser">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN.SynchToMainDate">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsPrjTabFldEN.SynchToMainUser">
+            <remarks/>
+        </member>
+        <member name="T:AGC4WS.ServiceReferencePrjTabFld.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTabFld.clsEntityBase2.TabKeyFldName">
+            <remarks/>
+        </member>
+        <member name="T:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.TabId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.TabName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.TabEnName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.TabCnName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.PrjId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.IsNeedTransCode">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.SQLDSTypeId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.TabStateId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.TabName_B">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.IsParaTab">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.IsNationStandard">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.IsArchive">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.IsChecked">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.ErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.FuncModuleAgcId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.DataBaseName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.Owner">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.IsReleToSqlTab">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.Keyword">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.TabTypeId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.RelaTabId4View">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.IsNeedCheckTab">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.OrderNum4Refer">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.IsNeedGeneIndexer">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.RelaViewId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.KeyFldId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.KeyFldName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.PrimaryTypeId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.PrimaryTypeName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.ParentClass">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.UpdUserId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.IsSynchToMain">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.SynchToMainDate">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.SynchToMainUser">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.IsSynchToWeb">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.SynchToWebDate">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsPrjTabEN.SynchToWebUser">
+            <remarks/>
+        </member>
+        <member name="T:AGC4WS.ServiceReferencePrjTab.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencePrjTab.clsEntityBase2.TabKeyFldName">
+            <remarks/>
+        </member>
+        <member name="T:AGC4WS.ServiceReferenceProjects.clsProjectsEN">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceProjects.clsProjectsEN.PrjId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceProjects.clsProjectsEN.PrjName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceProjects.clsProjectsEN.PrjDomain">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceProjects.clsProjectsEN.ISOPrjName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceProjects.clsProjectsEN.JavaPackageName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceProjects.clsProjectsEN.TableSpace">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceProjects.clsProjectsEN.VirtualDirectory">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceProjects.clsProjectsEN.PrjRootDirectory">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceProjects.clsProjectsEN.IsRelaDataBase">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceProjects.clsProjectsEN.SoftStructureId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceProjects.clsProjectsEN.ApplicationTypeId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceProjects.clsProjectsEN.UseStateId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceProjects.clsProjectsEN.UserId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceProjects.clsProjectsEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceProjects.clsProjectsEN.Memo">
+            <remarks/>
+        </member>
+        <member name="T:AGC4WS.ServiceReferenceProjects.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceProjects.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceProjects.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceProjects.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceProjects.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceProjects.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceProjects.clsEntityBase2.TabKeyFldName">
+            <remarks/>
+        </member>
+        <member name="T:AGC4WS.ServiceReferenceSQLDSType.clsSQLDSTypeEN">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceSQLDSType.clsSQLDSTypeEN.SQLDSTypeId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceSQLDSType.clsSQLDSTypeEN.SqlDsTypeName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceSQLDSType.clsSQLDSTypeEN.SqlDsTypeENName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceSQLDSType.clsSQLDSTypeEN.Memo">
+            <remarks/>
+        </member>
+        <member name="T:AGC4WS.ServiceReferenceSQLDSType.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceSQLDSType.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceSQLDSType.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceSQLDSType.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceSQLDSType.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceSQLDSType.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceSQLDSType.clsEntityBase2.TabKeyFldName">
+            <remarks/>
+        </member>
+        <member name="T:AGC4WS.ServiceReferenceUserCodePath.clsUserCodePathEN">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.mId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.CodeTypeId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.UserCodePrjMainPathId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.ApplicationTypeId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.IsUsePrjMainPath">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.CodePath">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.CodePathBackup">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.SuffixPath">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.IsTemplate">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.UpdUserId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.Memo">
+            <remarks/>
+        </member>
+        <member name="T:AGC4WS.ServiceReferenceUserCodePath.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceUserCodePath.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceUserCodePath.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceUserCodePath.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceUserCodePath.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceUserCodePath.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceUserCodePath.clsEntityBase2.TabKeyFldName">
+            <remarks/>
+        </member>
+        <member name="T:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.ViewId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.ViewName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.ViewTypeCode">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.ApplicationTypeId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.FuncModuleAgcId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.DataBaseName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.KeyForMainTab">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.KeyForDetailTab">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.IsNeedSort">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.IsNeedTransCode">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.IsNeedSetExportFld">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.UserId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.PrjId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.ViewFunction">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.ViewDetail">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.DefaMenuName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.DetailTabId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.FileName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.FilePath">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.MainTabId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.ViewCnName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.ViewGroupId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.INRelaTabId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.INSQLDSTypeId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.OUTRelaTabId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.OUTSQLDSTypeId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.DetailTabType">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.DetailViewId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.MainTabType">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.MainViewId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.GeneCodeDate">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.TaskId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.UpdUserId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsViewInfoEN.Memo">
+            <remarks/>
+        </member>
+        <member name="T:AGC4WS.ServiceReferenceViewInfo.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferenceViewInfo.clsEntityBase2.TabKeyFldName">
+            <remarks/>
+        </member>
+        <member name="T:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.mId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.CodeTypeId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.CodeTypeName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.CodeTypeENName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.OrderNum">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.UserCodePrjMainPathId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.PrjId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.PrjName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.ProgLangTypeId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.ProgLangTypeName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.ApplicationTypeName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.ApplicationTypeENName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.UserId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.UserName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.DepartmentId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.DepartmentName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.UserStateId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.UserStateName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.ApplicationTypeId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.IsUsePrjMainPath">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.CodePath">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.CodePathBackup">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.SuffixPath">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.IsTemplate">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.UpdUserId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.AppOrderNum">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.NewCodePath">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsvUserCodePathEN.NewCodePathBackup">
+            <remarks/>
+        </member>
+        <member name="T:AGC4WS.ServiceReferencevUserCodePath.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevUserCodePath.clsEntityBase2.TabKeyFldName">
+            <remarks/>
+        </member>
+        <member name="T:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.ViewId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.TitleStyleId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.TitleStyleName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.DGStyleId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.DGStyleName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.ViewName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.ViewTypeCode">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.ViewTypeName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.ApplicationTypeId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.ApplicationTypeName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.FuncModuleAgcId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.FuncModuleName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.FuncModuleEnName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.DataBaseName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.KeyForMainTab">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.KeyForDetailTab">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.IsNeedSort">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.IsNeedTransCode">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.IsNeedSetExportFld">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.UserId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.PrjId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.PrjName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.ViewFunction">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.ViewDetail">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.DefaMenuName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.DetailTabId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.FileName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.FilePath">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.MainTabId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.ViewCnName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.ViewGroupId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.ViewGroupName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.INSQLDSTypeId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.OUTSQLDSTypeId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.GeneCodeDate">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.TaskId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.UpdUserId">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.RegionNum">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.MainTabName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.DetailTabName">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.MainTabKeyFld">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsvViewInfoEN.DetailTabKeyFld">
+            <remarks/>
+        </member>
+        <member name="T:AGC4WS.ServiceReferencevViewInfo.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:AGC4WS.ServiceReferencevViewInfo.clsEntityBase2.TabKeyFldName">
+            <remarks/>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,1206 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>EduAdmin_LogicEx</name>
+    </assembly>
+    <members>
+        <member name="T:EduAdmin.clsDataSynchStatusEx">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:EduAdmin.clsDataSynchStatusEx.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:EduAdmin.clsDataSynchStatusEx.BindLv_DataSynchStatus(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsXzMajorSecMajorEx.BindLv_XzMajorSecMajor(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsCfPunGistEx.BindLv_CfPunGist(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsCfPunLevelEx.BindLv_CfPunLevel(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsCfPunTypeEx.BindLv_CfPunType(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsCjScoreDealTypeEx.BindLv_CjScoreDealType(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsCjScoreTypeEx.BindLv_CjScoreType(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsEduClsStuStateEx.BindLv_EduClsStuState(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsKsExamTypeEx.BindLv_KsExamType(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsRsAdminGradeEx.BindLv_RsAdminGrade(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsRsDegreeEx.BindLv_RsDegree(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsRsEthnicEx.BindLv_RsEthnic(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsRsMotherPrvEx.BindLv_RsMotherPrv(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsRsPoliticsEx.BindLv_RsPolitics(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsRsProfGradeEx.BindLv_RsProfGrade(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsRsProvinceEx.BindLv_RsProvince(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsRsQualifEx.BindLv_RsQualif(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsRsReligionEx.BindLv_RsReligion(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsRsStaffTypeEx.BindLv_RsStaffType(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsRsStuTypeEx.BindLv_RsStuType(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsSexEx.BindLv_Sex(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsXzAdminClsTypeEx.BindLv_XzAdminClsType(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsXzhiCultivateDirectionEx.BindLv_XzhiCultivateDirection(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsXzhiCultivateGradeEx.BindLv_XzhiCultivateGrade(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsXzhiLearnSystemCondEx.BindLv_XzhiLearnSystemCond(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsXzhiLearnSystemTypeEx.BindLv_XzhiLearnSystemType(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsXzhiLearnTimeSystemEx.BindLv_XzhiLearnTimeSystem(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsXzMajorTypeEx.BindLv_XzMajorType(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="T:EduAdmin.clsClsRmTypeEx">
+            <summary>
+            教室类型(ClsRmType)
+            </summary>
+        </member>
+        <member name="M:EduAdmin.clsClsRmTypeEx.BindDdl_id_ClassRoomType(System.Web.UI.WebControls.DropDownList)">
+            绑定下拉框的函数代码
+        </member>
+        <member name="M:EduAdmin.clsClsRmTypeEx.BindLv_ClsRmType(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsClsRmTypeEx.GetClsRmTypeObjByid_ClassRoomType(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            </summary>
+            <param name="strid_ClassRoomType">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:EduAdmin.clsClsRmTypeEx.GetClsRmTypeNameByid_ClassRoomType(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            </summary>
+            <param name="strid_ClassRoomType">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="T:EduAdmin.clsSchoolCalendarEx">
+            <summary>
+            校历(SchoolCalendar)
+            </summary>
+        </member>
+        <member name="M:EduAdmin.clsSchoolCalendarEx.BindLv_SchoolCalendar(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsSchoolCalendarEx.GetSchoolCalendarObjById_SchoolCelendar(System.Int64)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            </summary>
+            <param name="lngId_SchoolCelendar">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:EduAdmin.clsSchoolCalendarEx.GetMessageByDate(System.String)">
+            <summary>
+            根据当前日期获取第几周等信息
+            </summary>
+            <param name="strCurrDate">当前日期</param>
+            <returns></returns>
+        </member>
+        <member name="M:EduAdmin.clsXjAltTypeEx.BindLv_XjAltType(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsvByGradCondStdPassEx.BindLv_vByGradCondStdPass(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsvByGradStdCrsTypeAllMarkEx.BindLv_vByGradStdCrsTypeAllMark(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="T:EduAdmin.PrintData.clsAdminClsPrintData">
+            <summary>
+            一个学生的所有打印数据
+            </summary>
+        </member>
+        <member name="F:EduAdmin.PrintData.clsPrintData.arrStuScoreData">
+            <summary>
+            学生成绩对象列表
+            </summary>
+        </member>
+        <member name="F:EduAdmin.PrintData.clsPrintData.arrAdminClsData">
+            <summary>
+            行政班对象
+            </summary>
+        </member>
+        <member name="P:EduAdmin.PrintData.clsPrintData.SchoolYear">
+            <summary>
+            学年
+            </summary>
+        </member>
+        <member name="P:EduAdmin.PrintData.clsPrintData.SchoolTerm">
+            <summary>
+            学期
+            </summary>
+        </member>
+        <member name="P:EduAdmin.PrintData.clsPrintData.PageTitle">
+            <summary>
+            页标题
+            </summary>
+        </member>
+        <member name="P:EduAdmin.PrintData.clsPrintData.PageFoot">
+            <summary>
+            页标题
+            </summary>
+        </member>
+        <member name="P:EduAdmin.PrintData.clsPrintData.PrintDataTime">
+            <summary>
+            打印时间
+            </summary>
+        </member>
+        <member name="P:EduAdmin.PrintData.clsPrintData.PrintPerson">
+            <summary>
+            打印人
+            </summary>
+        </member>
+        <member name="M:EduAdmin.PrintData.clsPrintData.GetPrintData4TermSchoolReport(System.String,System.String,System.String,System.String)">
+            5。1、初始化学生的成绩对象列表
+                    objStuPrintData.arrStuScoreData = new ArrayList()
+                    objStuPrintData.arrCrsTypeMark = new ArrayList()
+            5.2、获取该学生的成绩数据
+                5。2。1 每一门成绩初始化一个clsStuScorePrnData，并添加到objStuPrintData.arrStuScoreData
+                5。2。2 每一门课程类型学分初始化一个clsStuMarkPrnData，并添加到objStuPrintData.arrCrsTypeMark
+            6、把该学生添加objPrintData.arrStuScoreData 
+                
+        </member>
+        <member name="M:EduAdmin.PrintData.clsPrintData.GetPrintData4AdminClsStudentReport(System.String,System.String,System.String)">
+            5。1、初始化学生的成绩对象列表
+                    objStuPrintData.arrStuScoreData = new ArrayList()
+                    objStuPrintData.arrCrsTypeMark = new ArrayList()
+            5.2、获取该学生的成绩数据
+                5。2。1 每一门成绩初始化一个clsStuScorePrnData，并添加到objStuPrintData.arrStuScoreData
+                5。2。2 每一门课程类型学分初始化一个clsStuMarkPrnData，并添加到objStuPrintData.arrCrsTypeMark
+            6、把该学生添加objPrintData.arrStuScoreData 
+                
+        </member>
+        <member name="M:EduAdmin.PrintData.clsPrintData.GetPkEduClsWithAdminCls4Report(System.String,System.String,System.String)">
+            <summary>
+            获取教学班数据对象列表，带相关的行政班对象列表
+            </summary>
+            <param name="strCondition">教学班的相关条件</param>
+            <param name="strTitle"></param>
+            <param name="strFootMemo"></param>
+            <returns></returns>
+        </member>
+        <member name="T:EduAdmin.PrintData.clsStuMarkPrnData">
+            <summary>
+            学生的课程类型学分情况
+            </summary>
+        </member>
+        <member name="T:EduAdmin.PrintData.clsStuPrintData">
+            <summary>
+            一个学生的所有打印数据
+            </summary>
+        </member>
+        <member name="T:EduAdmin.PrintData.clsStuScorePrnData">
+            <summary>
+            学生的某一门课程的具体成绩
+            </summary>
+        </member>
+        <member name="P:EduAdmin.PrintData.clsStuScorePrnData.CourseId">
+            <summary>
+            课程代号
+            </summary>
+        </member>
+        <member name="P:EduAdmin.PrintData.clsStuScorePrnData.CourseName">
+            <summary>
+            课程名称
+            </summary>
+        </member>
+        <member name="P:EduAdmin.PrintData.clsStuScorePrnData.CourseTypeName">
+            <summary>
+            课程类型
+            </summary>
+        </member>
+        <member name="P:EduAdmin.PrintData.clsStuScorePrnData.IsDegree">
+            <summary>
+            学位课
+            </summary>
+        </member>
+        <member name="P:EduAdmin.PrintData.clsStuScorePrnData.ExamTypeName">
+            <summary>
+            考试方式
+            </summary>
+        </member>
+        <member name="P:EduAdmin.PrintData.clsStuScorePrnData.Score">
+            <summary>
+            成绩
+            </summary>
+        </member>
+        <member name="P:EduAdmin.PrintData.clsStuScorePrnData.ScoreLevelDesc">
+            <summary>
+            成绩等级
+            </summary>
+        </member>
+        <member name="P:EduAdmin.PrintData.clsStuScorePrnData.Mark">
+            <summary>
+            学分
+            </summary>
+        </member>
+        <member name="P:EduAdmin.PrintData.clsStuScorePrnData.Memo">
+            <summary>
+            备注
+            </summary>
+        </member>
+        <member name="M:EduAdmin.clsCjSchoolCrsAdminEx.BindLv_CjSchoolCrsAdmin(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsCjSchoolCrsAdminEx.GetCjSchoolCrsAdminObjByid_SchoolCrsAdmin(System.Int64)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            </summary>
+            <param name="lngid_SchoolCrsAdmin">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:EduAdmin.clsXkCollectEduClsRelaEx.BindLv_XkCollectEduClsRela(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsXkCollectEduClsRelaEx.GetCollectMidById_EduClass_Hash(System.String)">
+            <summary>
+            通过静态HASH表的方式，实现教学班ID转换到集合ID
+            </summary>
+            <param name="strId_EduClass"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduAdmin.clsLog_DelEduClassTaskEx.BindLv_Log_DelEduClassTask(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsvLog_DelEduClassTaskEx.BindLv_vLog_DelEduClassTask(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="T:EduAdmin.clsxkCollegeXkTimesEx">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduAdmin.clsxkCollegeXkTimesEx.arrXkCollegeXkTimesObjLst">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:EduAdmin.clsxkCollegeXkTimesEx.BindLv_xkCollegeXkTimes(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsxkCollegeXkTimesEx.GetxkCollegeXkTimesObjByGradeBaseID(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strid_GradeBase"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduAdmin.clsxkStatusOfStuSelClassEx.BindDdl_StatusId(System.Web.UI.WebControls.DropDownList)">
+            绑定下拉框的函数代码
+        </member>
+        <member name="M:EduAdmin.clsxkStatusOfStuSelClassEx.BindLv_xkStatusOfStuSelClass(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsxkStatusOfStuSelClassEx.GetxkStatusObjByxkStatusID(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strxkStatusID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduAdmin.clsxkStatusOfStuSelClassEx.GetxkStatusNameByxkStatusID(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strxkStatusID"></param>
+            <returns></returns>
+        </member>
+        <member name="T:EduAdmin.clsKcEduWayEx">
+            <summary>
+            教学方式(KcEduWay)
+            </summary>
+        </member>
+        <member name="M:EduAdmin.clsKcEduWayEx.BindDdl_id_EduWay(System.Web.UI.WebControls.DropDownList)">
+            绑定下拉框的函数代码
+        </member>
+        <member name="M:EduAdmin.clsKcEduWayEx.BindLv_KcEduWay(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsKcEduWayEx.GetKcEduWayObjByid_EduWay(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            </summary>
+            <param name="strid_EduWay">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:EduAdmin.clsKcEduWayEx.GetKcEduWayNameByid_EduWay(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            </summary>
+            <param name="strid_EduWay">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:EduAdmin.clsQxRoleMenusEx.DelRecord(System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+             
+        </member>
+        <member name="F:EduAdmin.IPSeeker.unknown_country">
+                 * <pre>
+            	 * 用来封装ip相关信息，目前只有两个字段，ip所在的国家和地区
+            	 * </pre>
+            	 * 
+            	 * @author 马若劼
+        </member>
+        <member name="M:EduAdmin.IPSeeker.#ctor(System.String)">
+            私有构造函数
+        </member>
+        <member name="M:EduAdmin.IPSeeker.getIPEntries(System.String)">
+            给定一个地点的不完全名字，得到一系列包含s子串的IP范围记录
+            @param s 地点子串
+            @return 包含IPEntry类型的List
+        </member>
+        <member name="M:EduAdmin.IPSeeker.getCountry(System.String)">
+                 * 根据IP得到国家名
+                 * @param ip ip的字节数组形式
+            	 * @return 国家名字符串
+        </member>
+        <member name="M:EduAdmin.IPSeeker.getArea(System.String)">
+            根据IP得到地区名
+            @param ip ip的字节数组形式
+            @return 地区名字符串
+        </member>
+        <member name="M:EduAdmin.IPSeeker.getIPLocation(System.String)">
+            根据ip搜索ip信息文件，得到IPLocation结构，所搜索的ip参数从类成员ip中得到
+            @param ip 要查询的IP
+            @return IPLocation结构
+        </member>
+        <member name="M:EduAdmin.IPSeeker.readLong3(System.Int32)">
+            从offset位置读取3个字节为一个int，因为java为big-endian格式，所以没办法
+            用了这么一个函数来做转换
+            @param offset 整数的起始偏移
+            @return 读取的int值，返回-1表示读取文件失败
+        </member>
+        <member name="M:EduAdmin.IPSeeker.readLong3">
+            从当前位置读取3个字节转换成int
+            @return 读取的int值，返回-1表示读取文件失败
+        </member>
+        <member name="M:EduAdmin.IPSeeker.compareIP(System.Byte[],System.Byte[])">
+            	 * 把类成员ip和beginIp比较，注意这个beginIp是big-endian的
+            	 * @param ip 要查询的IP
+                 * @param beginIp 和被查询IP相比较的IP
+                 * @return 相等返回0，ip大于beginIp则返回1，小于返回-1。
+        </member>
+        <member name="M:EduAdmin.IPSeeker.compareByte(System.Byte,System.Byte)">
+                 * 把两个byte当作无符号数进行比较
+                 * @param b1
+            	 * @param b2
+            	 * @return 若b1大于b2则返回1，相等返回0，小于返回-1
+        </member>
+        <member name="M:EduAdmin.IPSeeker.locateIP(System.String)">
+                 * 这个方法将根据ip的内容，定位到包含这个ip国家地区的记录处，返回一个绝对偏移
+                 * 方法使用二分法查找。
+                 * @param ip 要查询的IP
+            	 * @return 如果找到了，返回结束IP的偏移，如果没有找到，返回-1
+        </member>
+        <member name="M:EduAdmin.IPSeeker.getMiddleOffset(System.Int32,System.Int32)">
+            得到begin偏移和end偏移中间位置记录的偏移
+            @param begin
+            @param end
+            @return
+        </member>
+        <member name="M:EduAdmin.IPSeeker.getIPLocation(System.Int32)">
+            给定一个ip国家地区记录的偏移，返回一个IPLocation结构
+            @param offset 国家记录的起始偏移
+            @return IPLocation对象
+        </member>
+        <member name="M:EduAdmin.IPSeeker.readArea(System.Int32)">
+            从offset偏移开始解析后面的字节，读出一个地区名
+            @param offset 地区记录的起始偏移
+            @return 地区名字符串
+            @throws IOException
+        </member>
+        <member name="M:EduAdmin.IPSeeker.readString(System.Int32)">
+            从offset偏移处读取一个以0结束的字符串
+            @param offset 字符串起始偏移
+            @return 读取的字符串，出错返回空字符串
+        </member>
+        <member name="M:EduAdmin.clsCalcStuTermPoint.CalcStuTermPoint4XzAdminCls(System.String,System.Int32)">
+            <summary>
+            计算出某个行政班的所有学生的要求学期内的积点
+            </summary>
+            <param name="strId_AdminCls">行政班流水号</param>
+            <param name="TermNum">要求计算积点的学期数</param>
+        </member>
+        <member name="M:EduAdmin.clsCjStuScoreEx.BindLv_CjStuScore(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsCjStuScoreEx.AddnewCjStuScores(System.Collections.ArrayList)">
+            <summary>
+            把多条记录同时插入到表中!
+            </summary>
+            <param name="arrCjStuScoreObjList"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduAdmin.clsCjStuScoreEx.AddCjStuScore(System.String,System.String,System.Int32,System.String,System.String)">
+            <summary>
+            插入综合素质讲座成绩
+            </summary>
+            <param name="strStuId">学号</param>
+            <param name="strCourseId">课程ID</param>
+            <param name="intMark">学分</param>
+            <param name="strCourseTypeId">课程类型</param>
+            <param name="strUserId">用户ID</param>
+            <returns>是否成功？</returns>
+        </member>
+        <member name="T:EduAdmin.clsCjStuScoreTmpEx">
+            <summary>
+            clsCjStuScoreTmpEx 的摘要说明。
+            </summary>
+            
+        </member>
+        <member name="T:EduAdmin.clsvCjStuScoreTmpEx">
+            <summary>
+            clsvCjStuScoreTmpEx 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:EduAdmin.clsvCjStuScoreTmpEx.Update_Submit(System.String)">
+            <summary>
+            更新单条记录
+            </summary>
+            <param name="strCondition"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduAdmin.clsvCjStuScoreTmpEx.UpdateMultiRec_Submit(System.String)">
+            <summary>
+            更新多条记录，通过ListView中选择多条
+            </summary>
+            <param name="strCondition"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduAdmin.clsvCjStuScoreTmpEx.AddNewRecord_Submit(System.String)">
+            <summary>
+            把数据加入到数据库中，两张表一起加入
+            </summary>
+            <param name="str1"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduAdmin.clsKcWkStatusEx.BindLv_KcWkStatus(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsKcWkStatusEx.GetRelaWeekStatusA(System.String)">
+            <summary>
+            获取某周状态互补的周状态
+            </summary>
+            <param name="strWeekStatusA"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduAdmin.clsKcWkStatusEx.GetWeekQtyByWeekStatusID(System.String)">
+            <summary>
+            获取某周状态相关的周数
+            </summary>
+            <param name="strWeekStatusID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduAdmin.clsKcWkStatusEx.IsConflict(System.String,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strWeekStatusID1"></param>
+            <param name="strWeekStatusID2"></param>
+            <returns></returns>
+        </member>
+        <member name="T:EduAdmin.clsXxMsgEx">
+            <summary>
+            clsXxMsgEx 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:EduAdmin.clsxlsKeyTransRelaEx.BindLv_xlsKeyTransRela(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsxlsKeyValueTransRelaEx.BindLv_xlsKeyValueTransRela(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsByUniCountActCaseEx.BindLv_ByUniCountActCase(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsByUniCountActCaseEx.AccessCounteractCourseCheck">
+            <summary>
+            处理课程抵冲
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:EduAdmin.clsKcCrsEx.BindLv_KcCrs(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsXzAdminClsEx.BindLv_XzAdminCls(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsXzAdminClsEx.InsertNewXzAdminClsAndRetnObj(System.String)">
+            <summary>
+            在行政班列表中添加新的行政班，如果该行政班已经存在就返回该行政班对象
+            </summary>
+            <param name="strid_CurrAdminClass">行政班流水号</param>
+            <returns>行政班对象</returns>
+        </member>
+        <member name="M:EduAdmin.clsXzAdminClsEx.IsExistAdminClsInArray(System.String)">
+            <summary>
+            在行政班对象列表中检查是否存在某行政班流水号的行政班
+            </summary>
+            <param name="strid_CurrAdminClass">行政班流水号</param>
+            <returns>返回是否存在的结果，若存在就返回TRUE、否则就返回FALSE</returns>
+        </member>
+        <member name="M:EduAdmin.clsXzAdminClsEx.GetMajorGradeIdByAdminClassId(System.String)">
+            <summary>
+            获取行政班的专业年级ID
+            </summary>
+            <param name="strid_CurrAdminClass"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduAdmin.clsXzAdminClsEx.GetXzAdminClsObjByAdminClassId(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strAdminClassId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduAdmin.clsXzAdminClsEx.GetXzAdminClsObjById_AdminClass(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strId_AdminClass"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduAdmin.clsXzAdminClsEx.StandardizingAdminClsName(System.Collections.ArrayList)">
+            <summary>
+            规范化行政班名称
+            </summary>
+            <param name="arrId_AdminClass">当前行政班流水号列表</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:EduAdmin.clsXzMajorGradeEx.BindLv_XzMajorGrade(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="T:EduAdmin.clsPutExcelplanMarkToByMarkReq">
+            <summary>
+            PutExcelplanMarkToByMarkReq 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:EduAdmin.clsPutExcelplanMarkToByMarkReq.PutExcelplanMarkToByReq(System.String)">
+            <summary>
+            把执行计划学分要求表搬到毕业审定学分要求中来
+            李新 06.12.22
+            </summary>
+            <param name="strid_ExecPlanMark"></param>
+            
+        </member>
+        <member name="M:EduAdmin.clsPutExcelplanMarkToByMarkReq.GetJxExecPlanMark(System.String)">
+            <summary>
+            得到专业年级的执行计划学分要求，并从执行计划搬到毕业审定学分要求表
+            李新 06.12.26
+            </summary>
+            <param name="strid_ExecPlan"></param>
+        </member>
+        <member name="M:EduAdmin.clsSxxFunctionTimeEx.BindLv_SxxFunctionTime(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsSxxFunctionTimeEx.JudgeSxx(System.String)">
+            <summary>
+             判别实效性的公用函数  参数：id_FunctionTime 功能时效性表的流水号，可以直接实例化来获得 开始和结束 时间
+            </summary>
+            <param name="id_FunctionTime"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduAdmin.clsColumnsEx.BindLv_Columns(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsSQL_DataBaseEx.BindLv_SQL_DataBase(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsSQL_DataBaseEx.getDataBases">
+            <summary>
+            获取指定服务器的所有数据库
+            </summary>
+            <returns>返回所有数据库的DataTable</returns>
+        </member>
+        <member name="M:EduAdmin.clsSQL_DataBaseEx.getTables">
+            <summary>
+            获取所定的服务器和数据库中所有表名。
+            </summary>
+            <returns>所有表名的DataTable</returns>
+        </member>
+        <member name="M:EduAdmin.clsSQL_DataBaseEx.getTables(System.String)">
+            <summary>
+            获取所定的服务器和数据库中所有表名。
+            </summary>
+            <returns>所有表名的DataTable</returns>
+        </member>
+        <member name="M:EduAdmin.clsSQL_DataBaseEx.getTablesList">
+            <summary>
+            获取当前数据库中所有表名。
+            </summary>
+            <returns>所有表名的ArrayList</returns>
+        </member>
+        <member name="M:EduAdmin.clsSQL_DataBaseEx.getTablesObjList">
+            <summary>
+            获取当前数据库中所有表对象的列表。
+            </summary>
+            <returns>所有表名的对象ArrayList</returns>
+        </member>
+        <member name="M:EduAdmin.clsSQL_DataBaseEx.IsExistTable(System.String)">
+            <summary>
+            获取所定的服务器和数据库中所有表名。
+            </summary>
+            <returns>所有表名的DataTable</returns>
+        </member>
+        <member name="M:EduAdmin.clsSQL_DataBaseEx.getViews(System.String)">
+            <summary>
+            获取所定的服务器和数据库中所有VIEW名。
+            </summary>
+            <returns>所有View名的DataTable</returns>
+        </member>
+        <member name="T:EduAdmin.clsTablesEx">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:EduAdmin.clsTablesEx.BindLv_Tables(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsTablesEx.GetColumns(System.String,System.String,System.String)">
+            <summary>
+            功能：获取给定表某拥有者的所有列信息
+            </summary>
+            <param name="strTabName">给定的表名</param>
+            <param name="strDataBaseOwner">给定的拥有者</param>
+            <returns>给定表的所有列信息，以DataTable形式</returns>
+        </member>
+        <member name="M:EduAdmin.clsTablesEx.GetColumnObjList(System.String,System.String,System.String)">
+            <summary>
+            功能：获取给定表的所有列信息
+            </summary>
+            <param name="strTabName">给定的表名</param>
+            <returns>给定表的所有列信息，以DataTable形式</returns>
+        </member>
+        <member name="T:EduAdmin.clsCfStuPunEx">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:EduAdmin.clsCfStuPunEx.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:EduAdmin.clsStuEx">
+            <summary>
+            XzStuEx 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:EduAdmin.clsXjStuAltEx">
+            <summary>
+            clsXjStuAltEx 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:EduAdmin.clsXjStuAltEx.SynchToStudentInfo(System.String)">
+            <summary>
+            同步导动信息到学生基本信息表中
+            </summary>
+            <param name="strId_Stu">学生ID</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="T:EduAdmin.clsXzClgEx">
+            <summary>
+            clsXzClgEx 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:EduAdmin.clsTeacherInfoEx.BindLv_TeacherInfo(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsTeacherInfoEx.InsertNewTeacherInfoAndRetnObj(System.String)">
+            <summary>
+            在教师对象列表中添加新教师对象，并返回该对象，如果已经存在该教师对象，不能重复添加同流水号的教师对象
+              如果已经存在同流水号对象就返回该对象
+            </summary>
+            <param name="strid_Teacher">教师流水号</param>
+            <returns>与教师流水号相关的教师对象</returns>
+        </member>
+        <member name="M:EduAdmin.clsTeacherInfoEx.GeneUsersFromTeachers">
+            <summary>
+            通过学生表生成用户表
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:EduAdmin.clsXzMajorEx">
+            <summary>
+            XzMajorEx 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:EduAdmin.clsBind_TrueOrFalse">
+            <summary>
+            Bind_TrueOrFalse 的摘要说明。//
+            </summary>
+        </member>
+        <member name="M:EduAdmin.clsZsRecruitStuPlanEx.BindLv_ZsRecruitStuPlan(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="T:EduAdmin.ISetValue">
+            <summary>
+            ISetValue 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:EduAdmin.clsJxEduProjectExplainEx">
+            <summary>
+            clsJxEduProjectExplainEx 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:EduAdmin.clsJxTeachingPlanEx">
+            <summary>
+            clsJxTeachingPlanEx 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:EduAdmin.clsJxTeachingPlanEx.GetSubmitState(System.String)">
+            <summary>
+            通过教学计划流水号得到审批信息
+            李新 070227
+            </summary>
+            <param name="strid_teachingPlan"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduAdmin.clsJxTeachingPlanEx.Bindlv_JxTeachPlanCourse(System.Windows.Forms.ListView,System.String)">
+            <summary>
+            获得一个教学计划的所有课程，绑定ListView
+            </summary>
+            <param name="objListView"></param>
+            <param name="strid_TeachingPlan"></param>
+        </member>
+        <member name="M:EduAdmin.clsJxTeachingPlanEx.DelJxTeachingPlanEx(System.Collections.ArrayList)">
+            <summary>
+            同时删除多条记录
+            </summary>
+            <param name="lstKey"></param>
+            <returns></returns>
+        </member>
+        <member name="T:EduAdmin.clsJxTeachPlanCourseEx">
+            <summary>
+            clsJxTeachPlanCourseEx 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:EduAdmin.clsKcCrsTypeEx.BindDdl_id_CourseType(System.Web.UI.WebControls.DropDownList)">
+            绑定下拉框的函数代码
+        </member>
+        <member name="M:EduAdmin.clsMarkSum.AddnewMarkSums(System.Data.DataTable,System.String@)">
+            <summary>
+            把多条记录同时插入到表中!
+            </summary>
+            <param name="oDT"></param>
+            <param name="strResult"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduAdmin.clsMarkSum.UpdateMultiRec(System.String)">
+            <summary>
+            功能：修改多条记录
+            </summary>
+            <param name="strCondition"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduAdmin.clsMarkSum.DelMarkSum(System.String)">
+            <summary>
+            功能：删除多条记录，带条件的删除
+            </summary>
+            <param name="strCondition">需要删除的记录条件</param>
+            <returns>返回删除的记录0。</returns>
+        </member>
+        <member name="M:EduAdmin.clsMarkSum.GetMarkSumV(System.String)">
+            <summary>
+            功能：获取某一条件的相关表视图(View)
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="M:EduAdmin.clsMarkSumEx.BindLv_MarkSum(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="T:EduAdmin.clsvXsStuEx">
+            <summary>
+            clsvXsStuEx 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:EduAdmin.clsWebStdClickRecEx">
+            <summary>
+            Web学生点击记录(WebStdClickRec)
+            </summary>
+        </member>
+        <member name="M:EduAdmin.clsWebStdClickRecEx.BindLv_WebStdClickRec(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsWebStdClickRecEx.GetWebStdClickRecObjByid_WebStdClickRec(System.Int64)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            </summary>
+            <param name="lngid_WebStdClickRec">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:EduAdmin.clsWebStdClickRecEx.IsUpdateWebInfoById_Stu(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            </summary>
+            <param name="strId_Stu">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="T:EduAdmin.clsWebStdQueryEx">
+            <summary>
+            Web学生答疑(WebStdQuery)
+            </summary>
+        </member>
+        <member name="M:EduAdmin.clsWebStdQueryEx.BindLv_WebStdQuery(System.Windows.Forms.ListView,System.String)">
+            绑定下拉框的函数代码
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="M:EduAdmin.clsWebStdQueryEx.GetWebStdQueryObjByid_StdQuery(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            </summary>
+            <param name="strid_StdQuery">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:EduAdmin.clsWebStdQueryEx.PublishWebStdQuery(System.String,System.String)">
+            <summary>
+            发布学生答疑记录
+            </summary>
+            <param name="strid_StdQuery">学生答疑流水号</param>
+            <param name="strPublisher">发布者</param>
+            <returns>发布是否成功？</returns>
+        </member>
+        <member name="M:EduAdmin.clsWebStdQueryEx.UnPublishWebStdQuery(System.String,System.String)">
+            <summary>
+            取消发布学生答疑记录
+            </summary>
+            <param name="strid_StdQuery">学生答疑流水号</param>
+            <param name="strPublisher">发布者</param>
+            <returns>取消发布是否成功？</returns>
+        </member>
+    </members>
+</doc>

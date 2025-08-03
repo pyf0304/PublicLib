@@ -1,0 +1,1008 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>TzWinControlLib</name>
+    </assembly>
+    <members>
+        <member name="F:EduAdmin4Ctrl.clsFuncModule.mstrFuncModuleId">
+            该函数不存在:
+        </member>
+        <member name="M:EduAdmin4Ctrl.clsFuncModule.AddnewFuncModules(System.Data.DataTable,System.String@)">
+            <summary>
+            把多条记录同时插入到表中!
+            </summary>
+            <param name="oDT"></param>
+            <param name="strResult"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduAdmin4Ctrl.clsFuncModule.UpdateMultiRec(System.String)">
+            <summary>
+            功能：修改多条记录
+            </summary>
+            <param name="strCondition"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduAdmin4Ctrl.clsFuncModule.DelFuncModule(System.String)">
+            <summary>
+            功能：删除多条记录，带条件的删除
+            </summary>
+            <param name="strCondition">需要删除的记录条件</param>
+            <returns>返回删除的记录0。</returns>
+        </member>
+        <member name="M:EduAdmin4Ctrl.clsFuncModule.GetFuncModuleV(System.String)">
+            <summary>
+            功能：获取某一条件的相关表视图(View)
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="T:EduAdmin4Ctrl.clsIsFalseOrTrue">
+            <summary>
+            isFalseOrTrue 的摘要说明。
+            </summary>
+        </member>
+        <member name="F:EduAdmin4Ctrl.clsIsFalseOrTrue.mstrisFalseOrTrueId">
+            <summary>
+            真假代号
+            </summary>
+        </member>
+        <member name="F:EduAdmin4Ctrl.clsIsFalseOrTrue.mstrisFalseOrTrueName">
+            <summary>
+            真假名
+            </summary>
+        </member>
+        <member name="M:EduAdmin4Ctrl.clsIsFalseOrTrue.#ctor">
+            <summary>
+            构造函数
+            </summary>
+        </member>
+        <member name="P:EduAdmin4Ctrl.clsIsFalseOrTrue.IsFalseOrTrueId">
+            <summary>
+            真假代号
+            </summary>
+        </member>
+        <member name="P:EduAdmin4Ctrl.clsIsFalseOrTrue.IsFalseOrTrueName">
+            <summary>
+            真假名称
+            </summary>
+        </member>
+        <member name="T:TzWinControlLib.clsNodeObj">
+            <summary>
+            clsNodeObj 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:TzWinControlLib.clsNodeObj.#ctor">
+            <summary>
+            结点对象类
+            </summary>
+        </member>
+        <member name="M:TzWinControlLib.clsNodeObj.AddAttribute(System.String,System.String)">
+            <summary>
+            添加属性
+            </summary>
+            <param name="strKeyName">关键字名</param>
+            <param name="strValue">关键字值</param>
+        </member>
+        <member name="P:TzWinControlLib.clsNodeObj.Item(System.String)">
+            <summary>
+            获取、设置结点对象的值
+            </summary>
+            <param name="strAttributeName">属性名</param>
+            <returns>属性值</returns>
+        </member>
+        <member name="T:TzWinControlLib.IGetNodeObjLstValueFromDialog">
+            <summary>
+            获取树结点列表的值，结点可以放任何属性
+            </summary>
+        </member>
+        <member name="T:TzWinControlLib.clsTreeModelMenu">
+            <summary>
+            Class1 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:TzWinControlLib.clsTreeNodeTypeMenu">
+            <summary>
+            clsTreeNodeMenu 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:TzWinControlLib.TreeModel">
+            <summary>
+            树模式
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.COURSETYPE_JXTEACHPLANSERIES">
+            <summary>
+            课程类型--课程系列
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.COURSETYPE_JXSERIESGROUP_JXTEACHPLANSERIES">
+            <summary>
+            课程类型--系列组--课程系列
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.JXSERGROUPREQMODE_JXSERIESGROUP_JXTEACHPLANSERIES">
+            <summary>
+            选课模式--系列组--课程系列
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.COURSETYPEADMINTYPE_COLLEGE_COURSETYPE">
+            <summary>
+            课程管理类型_学院_课程类型
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.COLLEGE_GRADE">
+            <summary>
+            学院--年级
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.COLLEGE_GRADE_MAJOR_TEACHINGPLAN">
+            <summary>
+            学院--年级--专业--教学计划
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.COLLEGE_GRADE_MAJOR_STUDENTTYPE">
+            <summary>
+            学院--年级--专业--学生类型
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.COLLEGE_MAJOR_GRADE_TEACHINGPLAN">
+            <summary>
+            学院--专业--年级--教学计划
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.COLLEGE_PKAOEXAMGROUP">
+            <summary>
+            学院-排考考试组
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.COLLEGE_USER">
+            <summary>
+            学院--用户
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.GRADE_COLLEGE_MAJOR">
+            <summary>
+            年级--学院--专业
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.GRADE_COLLEGE_MAJOR_STUDENTTYPE">
+            <summary>
+            年级--学院--专业--学生类型
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.GRADE_COLLEGE_MAJOR_TEACHINGPLAN">
+            <summary>
+            年级--学院--专业--教学计划
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.GRADE_COLLEGE_MAJORSECMAJOR">
+            <summary>
+            年级--学院--专业二专
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.GRADE_STUDENTTYPE_COLLEGE_MAJOR">
+            <summary>
+            年级--学生类型--学院--专业
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.GRADE_XZHISTUDENTTYPE_COLLEGE_MAJOR">
+            <summary>
+            年级--学制学生类型--学院--专业
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.GRADE_COLLEGE_UNIZONE">
+            <summary>
+            年级--学院--校区
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.GRADE_UNIZONE_COLLEGE">
+            <summary>
+            年级--校区--学院
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.RIGHTTYPE">
+            <summary>
+            权限类型
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.RIGHTTYPE_RIGHT">
+            <summary>
+            权限类型--权限
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.ROLE">
+            <summary>
+            角色
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.ROLE_USER">
+            <summary>
+            角色-用户
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL">
+            <summary>
+            学校
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_COLLEGE">
+            <summary>
+            学校-学院
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_COLLEGE_COLLECT">
+            <summary>
+            学校-学院-教学班集合
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_COLLEGE_COLLECT_XKEDUCLASS">
+            <summary>
+            学校-学院-教学班集合-选课教学班
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_COLLEGE_GRADE">
+            <summary>
+            学校-学院-年级
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_COLLEGE_GRADE_MAJOR">
+            <summary>
+            学校-学院-年级-专业
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_COLLEGE_GRADE_MAJOR_ADMINCLS">
+            <summary>
+            学校-学院-年级-专业-行政班
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_COLLEGE_GRADE_MAJOR_PKADMINCLS">
+            <summary>
+            学校-学院-年级-专业-排课行政班
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_COLLEGE_GRADE_MAJOR_STUDENTTYPE">
+            <summary>
+            学校-学院-年级-专业-学生类型
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_COLLEGE_MAJOR">
+            <summary>
+            学校-学院-专业
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_COLLEGE_MAJOR_GRADE">
+            <summary>
+            学校-学院-专业-年级
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_COLLEGE_MAJOR_GRADE_ADMINCLS">
+            <summary>
+            学校-学院-专业-年级-行政班
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_COLLEGE_MAJOR_GRADE_PKADMINCLS">
+            <summary>
+            学校-学院-专业-年级-行政班
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_COLLEGE_MAJOR_GRADE_STUDENTTYPE">
+            <summary>
+            学校-学院-专业-年级-学生类型
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_COLLEGE_PKAOEXAMGROUP">
+            <summary>
+            学校-学院-考试组
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_COLLEGE_VPKAOEXAMGROUP">
+            <summary>
+            学校-学院-v考试组
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_COLLEGE_PKSCHEGROUP">
+            <summary>
+            学校-学院-排课组
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_COLLEGE_UNIZONE">
+            <summary>
+            学校-学院-校区
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_GRADE_COLLEGE_MAJOR_ADMINCLS">
+            <summary>
+            学校-年级-学院-专业-行政班
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_GRADE_COLLEGE_MAJOR_STUDENTTYPE">
+            <summary>
+            学校-学院-年级-专业-学生类型
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_GRADE_STUDENTTYPE_COLLEGE_MAJOR">
+            <summary>
+            学校-年级-学生类型-学院-专业
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_GRADE_TEACHPLANPlanTEMPLETE">
+            <summary>
+            学校-年级-教学计划模板
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_GRADE_XZHISTUDENTTYPE_COLLEGE_MAJOR">
+            <summary>
+            学校-年级-学制学生类型-学院-专业
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_JXTPXXTEMPLETE">
+            <summary>
+            学校-教学计划选修模板
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_TEACHPLANPlanTEMPLETE">
+            <summary>
+            学校-教学计划模板
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_UNIZONE">
+            <summary>
+            学校-校区
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_UNIZONE_BUILD">
+            <summary>
+            学校-校区-教学楼
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_UNIZONE_COLLEGE">
+            <summary>
+            学校-校区-学院
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_UNIZONE_COLLEGE_GRADE">
+            <summary>
+            学校-校区-学院-年级
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_UNIZONE_COLLEGE_GRADE_MAJOR">
+            <summary>
+            学校-校区-学院-年级-专业
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_UNIZONE_COLLEGE_GRADE_MAJOR_ADMINCLS">
+            <summary>
+            学校-校区-学院-年级-专业-行政班
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_UNIZONE_GRADE_COLLEGE_MAJOR">
+            <summary>
+            学校-校区-年级-学院-专业
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.SCHOOL_UNIZONE_GRADE_COLLEGE_MAJOR_ADMINCLS">
+            <summary>
+            学校-校区-年级-学院-专业-行政班
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.UNIZONE_COLLEGE_COURSETYPE_XKEDUCLASS">
+            <summary>
+            校区-学院-课程类型-选课教学班
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.UNIZONE_COLLEGE_COURSETYPE_CURREDUCLASS">
+            <summary>
+            校区-学院-课程类型-选课教学班
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.UNIZONE_COLLEGE_COLLECT">
+            <summary>
+            校区-学院-教学班集合-选课教学班
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.UNIZONE_COLLEGE_COLLECT_XKEDUCLASS">
+            <summary>
+            校区-学院-教学班集合-选课教学班
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.UNIZONE_COLLEGE_MAJOR_GRADE">
+            <summary>
+            校区-学院-专业-年级
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.UNIZONE_COLLEGE_PKAOEXAMGROUP">
+            <summary>
+            校区-学院-排考考试组
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.UNIZONE_BUILD">
+            <summary>
+            校区-教学楼
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.TreeModel.XLSDATAIMPORTTAB">
+            <summary>
+            XLS数据导入表
+            </summary>
+        </member>
+        <member name="T:TzWinControlLib.myTreeView">
+            <summary>
+            myTreeView 的摘要说明。
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.CollegeCondition">
+            <summary>
+            学院条件串
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.IsShowUniversityCourse">
+            <summary>
+            是否显示校级课程
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.IsNotShowGradeWithoutGraduate">
+            <summary>
+            是否不显示已经毕业的年级
+            </summary>
+        </member>
+        <member name="F:TzWinControlLib.myTreeView.components">
+            <summary> 
+            必需的设计器变量。
+            </summary>
+        </member>
+        <member name="M:TzWinControlLib.myTreeView.Dispose(System.Boolean)">
+            <summary> 
+            清理所有正在使用的资源。
+            </summary>
+        </member>
+        <member name="M:TzWinControlLib.myTreeView.InitializeComponent">
+            <summary> 
+            设计器支持所需的方法 - 不要使用代码编辑器 
+            修改此方法的内容。
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.IsHaveClgCondition">
+            <summary>
+            是否有学院条件
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.IsAddCollegeCode">
+            <summary>
+            是否在结点前面添加学院代码
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.IsShowEmptyNode">
+            <summary>
+            是否显示空结点，可以通过此属性来是否显示没有下级结点的结点
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.ErrMsg">
+            <summary>
+            错误信息
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.Id_School">
+            <summary>
+            学校流水号
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.Id_College">
+            <summary>
+            学院流水号
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.Id_Major">
+            <summary>
+            专业流水号
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.Id_GradeBase">
+            <summary>
+            年级流水号
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.Id_MajorGrade">
+            <summary>
+            专业年级流水号
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.Id_AdminCls">
+            <summary>
+            行政班流水号
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.Id_CourseType">
+            <summary>
+            课程类型流水号
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.Id_CrsTypeAdminType">
+            <summary>
+            课程类型管理类型流水号
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.Id_StudentType">
+            <summary>
+            学生类型流水号
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.Id_UniZone">
+            <summary>
+            校区流水号
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.Id_Build">
+            <summary>
+            教学楼流水号
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.Id_TpTemplet">
+            <summary>
+            教学计划模板流水号
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.Id_TpXxTemplet">
+            <summary>
+            教学计划。。。模板流水号
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.Id_EduClsCollect">
+            <summary>
+            教学班集合流水号
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.Id_xkEduCls">
+            <summary>
+            选课教学班流水号
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.Id_EduClass">
+            <summary>
+            教学班流水号
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.Id_PkScheGroup">
+            <summary>
+            排课组流水号
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.Id_XlsTab">
+            <summary>
+            Xls表ID
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.id_TeachPlanSeries">
+            <summary>
+            教学计划系列流水号
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.Id_SeriesGroup">
+            <summary>
+            系列分组流水号
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.Id_GroupReqMode">
+            <summary>
+            分组需求模式
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.Id_Role">
+            <summary>
+            角色流水号
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.Id_User">
+            <summary>
+            用户流水号
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.Id_RightType">
+            <summary>
+            权限类型流水号
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.Id_Right">
+            <summary>
+            权限流水号
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.Id_PKaoExamGroup">
+            <summary>
+            排考考试组流水号
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.id_TeachingPlan">
+            <summary>
+            教学计划流水号
+            </summary>
+        </member>
+        <member name="P:TzWinControlLib.myTreeView.NodeType">
+            <summary>
+            当前结点的类型
+            </summary>
+        </member>
+        <member name="M:TzWinControlLib.myTreeView.GetCurrKey(System.Windows.Forms.TreeView)">
+            <summary>
+            获取树中当前结点的关键字
+            </summary>
+            <param name="objTreeView">给定树</param>
+            <returns>当前结点的关键字</returns>
+        </member>
+        <member name="M:TzWinControlLib.myTreeView.GetCurrKey(System.Windows.Forms.TreeNode)">
+            <summary>
+            获取给定结点的关键字
+            </summary>
+            <param name="objTN">给定结点</param>
+            <returns>关键字</returns>
+        </member>
+        <member name="M:TzWinControlLib.myTreeView.GetCurrKey(System.Windows.Forms.TreeNode,System.Int32)">
+            <summary>
+            获取给定结点中第I个关键字
+            </summary>
+            <param name="objTN">给定结点</param>
+            <param name="intIndex">关键字的序号</param>
+            <returns>关键字</returns>
+        </member>
+        <member name="M:TzWinControlLib.myTreeView.GetCheckedId(TzWinControlLib.TreeNodeType)">
+            <summary>
+            获取已经复选结点的关键字列表
+            </summary>
+            <param name="tntTemp">结点类型</param>
+            <returns>复选的关键字列表</returns>
+        </member>
+        <member name="M:TzWinControlLib.myTreeView.GetCheckedTreeNode(TzWinControlLib.TreeNodeType)">
+            <summary>
+            获取已经复选结点的关键字列表
+            </summary>
+            <param name="tntTemp">结点类型</param>
+            <returns>复选的关键字列表</returns>
+        </member>
+        <member name="M:TzWinControlLib.myTreeView.GetCheckedIdForLeafNode(TzWinControlLib.TreeNodeType)">
+            <summary>
+            获取已经复选的叶子结点的关键字列表
+            </summary>
+            <param name="tntTemp">结点类型</param>
+            <returns>复选的关键字列表</returns>
+        </member>
+        <member name="M:TzWinControlLib.myTreeView.GetNodeByTypeAndKey(System.Windows.Forms.TreeNode,TzWinControlLib.TreeNodeType,System.String)">
+            <summary>
+            根据结点类型和关键字值得到相应的结点
+            </summary>
+            <param name="tnRoot">起始结点</param>
+            <param name="tntNeedNodeType">结点类型</param>
+            <param name="strKeyId"></param>结点关键字值
+            <returns></returns>
+        </member>
+        <member name="M:TzWinControlLib.myTreeView.GetCheckedNodeText(TzWinControlLib.TreeNodeType)">
+            <summary>
+            获取被选结点的文本
+            </summary>
+            <param name="tntTemp"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TzWinControlLib.myTreeView.GetCheckedLeafNodeObjList(TzWinControlLib.TreeNodeType)">
+            <summary>
+            获取被选的叶子结点
+            </summary>
+            <param name="tntTemp">结点类型</param>
+            <returns></returns>
+        </member>
+        <member name="M:TzWinControlLib.myTreeView.GetCheckedLeafNodeObj(System.Windows.Forms.TreeNode,System.Collections.Generic.List{TzWinControlLib.clsNodeObj},TzWinControlLib.TreeNodeType)">
+            <summary>
+            
+            </summary>
+            <param name="tnTemp"></param>
+            <param name="arrLst"></param>
+            <param name="tntNeedNodeType"></param>
+        </member>
+        <member name="T:CommFunc4Win4Ctrl.clsCommForWin">
+            <summary>
+            clsCommForWebForm 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsCommForWin.#ctor">
+            主要存贮当前系统的状态
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsCommForWin.GetMaxStrId(System.String,System.String,System.Int32,System.String)">
+            <summary>
+            获取表中的关键字最大值
+            </summary>
+            <param name="strTabName"></param>
+            <param name="strFldName"></param>
+            <param name="intFldLen"></param>
+            <param name="strPrefix"></param>
+            <returns></returns>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsCommForWin.GetMaxStrId(System.String,System.String,System.Int32,System.String,System.Int32)">
+            <summary>
+            获取表中的关键字最大值
+            </summary>
+            <param name="strTabName"></param>
+            <param name="strFldName"></param>
+            <param name="intFldLen"></param>
+            <param name="strPrefix"></param>
+            <param name="intAdditionValue"></param>
+            <returns></returns>
+        </member>
+        <member name="T:CommFunc4Win4Ctrl.clsDropDownList">
+            <summary>
+            clsDorpDownList 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable">
+            <summary>
+            clsTreeViewBindDoubleTable 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.GetCurrKey(System.Windows.Forms.TreeNode)">
+            <summary>
+            获取当前结点的关键字
+            </summary>
+            <param name="objTN"></param>
+            <returns></returns>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_UniZone_College_Major_Grade(System.Windows.Forms.TreeView)">
+            <summary>
+            绑定校区--学院--专业--年级
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_UniZone_College(System.Windows.Forms.TreeView)">
+            <summary>
+            绑定校区--学院
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_College_UniZone(System.Windows.Forms.TreeView)">
+            <summary>
+            绑定学院--校区
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_UniZone_College_Grade_Major_PkAdminCls(System.Windows.Forms.TreeView)">
+            <summary>
+            绑定校区--学院--年级--专业
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_UniZone_Grade_College_Major(System.Windows.Forms.TreeView)">
+            <summary>
+            绑定校区--年级--学院--专业
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_Grade_College_Major(System.Windows.Forms.TreeView)">
+            <summary>
+            绑定：年级--学院--专业
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_Grade_College_MajorSecMajor(System.Windows.Forms.TreeView)">
+            <summary>
+            绑定：年级--学院--专业二专
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_College_EduClsCollect_EduCls(System.Windows.Forms.TreeView)">
+            <summary>
+            学院-教学班集合--教学班
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_UniZone_College_CourseType_XkEduCls(System.Windows.Forms.TreeView)">
+            <summary>
+            校区-学院-课程类型--教学班
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_UniZone_College_CourseType_CurrEduCls(System.Windows.Forms.TreeView)">
+            <summary>
+            校区-学院-课程类型--教学班
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_UniZone_College_EduClsCollect_XkEduCls(System.Windows.Forms.TreeView)">
+            <summary>
+            校区-学院-教学班集合--教学班
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_College_Major_Grade(System.Windows.Forms.TreeView)">
+            <summary>
+            
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_College_Grade(System.Windows.Forms.TreeView)">
+            <summary>
+            学院-年级
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_College_Grade_Major(System.Windows.Forms.TreeView)">
+            <summary>
+            学院-年级-专业
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_College_Grade_Major_PkAdminCls(System.Windows.Forms.TreeView)">
+            <summary>
+            学院-年级-年级-排课行政班
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_College_Grade_Major_XzAdminCls(System.Windows.Forms.TreeView)">
+            <summary>
+            学院-年级-专业-行政班
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_College_CourseType(System.Windows.Forms.TreeView)">
+            <summary>
+            绑定学院_课程类型
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_CrsTypeAdminType_College_CourseType(System.Windows.Forms.TreeView)">
+            <summary>
+            绑定课程管理类型_学院_课程类型
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_CourseType_JxTeachPlanSeries(System.Windows.Forms.TreeView,System.String)">
+            <summary>
+            绑定学院_课有程类型
+            </summary>
+            <param name="objTV"></param>
+            <param name="strId_TeachingPlan"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_CourseType_JxSeriesGroup_JxTeachPlanSeries(System.Windows.Forms.TreeView,System.String)">
+            <summary>
+            绑定_课程类型_系列组_课程系列
+            </summary>
+            <param name="objTV"></param>
+            <param name="strId_TeachingPlan"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_JxSerGroupReqMode_JxSeriesGroup_JxTeachPlanSeries(System.Windows.Forms.TreeView,System.String)">
+            <summary>
+            绑定_选课模式类型_系列组_课程系列
+            </summary>
+            <param name="objTV"></param>
+            <param name="strId_TeachingPlan"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_College_Major_Grade_StudentType(System.Windows.Forms.TreeView)">
+            <summary>
+            学校-学院-专业-年级-学生类型
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_School_Grade_StudentType_College_Major(System.Windows.Forms.TreeView)">
+            <summary>
+            学校-年级-学生类型-学院-专业
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_School_Grade_XZhiStudentType_College_Major(System.Windows.Forms.TreeView)">
+            <summary>
+            学校-年级-学生类型-学院-专业
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_College_Major_Grade_TeachingPlan(System.Windows.Forms.TreeView)">
+            <summary>
+            学院--专业--年级--教学计划
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_College_Grade_Major_TeachingPlan(System.Windows.Forms.TreeView)">
+            <summary>
+            学院--年级--专业--教学计划
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_Grade_College_Major_TeachingPlan(System.Windows.Forms.TreeView)">
+            <summary>
+            年级--学院--专业--教学计划
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_Grade_StudentType_College_Major(System.Windows.Forms.TreeView)">
+            <summary>
+            年级--学生类型--学院--专业
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_Grade_XZhiStudentType_College_Major(System.Windows.Forms.TreeView)">
+            <summary>
+            年级--学制学生类型--学院--专业
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_UniZone_College_Grade(System.Windows.Forms.TreeView)">
+            <summary>
+            绑定校区--学院--年级
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_Grade_UniZone_College(System.Windows.Forms.TreeView)">
+            <summary>
+            绑定年级--校区--学院
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_Grade_College_UniZone(System.Windows.Forms.TreeView)">
+            <summary>
+            绑定年级--学院--校区
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_School_Grade_College_Major_AdminCls(System.Windows.Forms.TreeView)">
+            <summary>
+            绑定学校--年级--学院--专业--行政班
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_School_College_PkScheGroup(System.Windows.Forms.TreeView)">
+            <summary>
+            绑定学校--学院--排课组
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_XlsDataImportTab(System.Windows.Forms.TreeView)">
+            <summary>
+            绑定Xls数据导入表
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_College_Major_Grade_AdminCls(System.Windows.Forms.TreeView)">
+            <summary>
+            学院-专业-年级-日常行政班
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_College_Major_Grade_PkAdminCls(System.Windows.Forms.TreeView)">
+            <summary>
+            学院-专业-年级-排课行政班
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.IsExistMajor(System.String,System.String,System.Collections.ArrayList)">
+            <summary>
+            是否存在专业
+            </summary>
+            <param name="strid_College">学院流水号</param>
+            <param name="strid_GradeBase">年级流水号</param>
+            <param name="arrMajorGradeObjList">专业年级对象列表</param>
+            <returns>是否存在？</returns>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_UniZone_College_PKaoExamGroup(System.Windows.Forms.TreeView)">
+            <summary>
+            校区-学院-排考考试组
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_College_PKaoExamGroup(System.Windows.Forms.TreeView)">
+            <summary>
+            学院-排考考试组
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_School_College_PKaoExamGroup(System.Windows.Forms.TreeView)">
+            <summary>
+            学校-学院-考试组
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="M:CommFunc4Win4Ctrl.clsTreeViewBindDoubleTable.Bindtv_School_College_vPKaoExamGroup(System.Windows.Forms.TreeView)">
+            <summary>
+            学校-学院-v考试组
+            </summary>
+            <param name="objTV"></param>
+        </member>
+        <member name="T:com.taishsoft.EduAdmin4Ctrl.commfunc.clsSysPara4Ctrl">
+            <summary>
+            clsSysPara4Ctrl 的摘要说明。
+            </summary>
+        </member>
+    </members>
+</doc>

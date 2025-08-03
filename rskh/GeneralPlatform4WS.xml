@@ -1,0 +1,2995 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>GeneralPlatform4WS</name>
+    </assembly>
+    <members>
+        <member name="M:GeneralPlatform4WS.clsCommDBFunctionWS.GetCommDBFunctionSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsCommDBFunctionWS.funGetRecCountByCond(System.String,System.String)">
+            <summary>
+            获取表的记录数
+            </summary>
+            <param name="strTabName"></param>
+            <param name="strCondtion"></param>
+            <returns></returns>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsDepartmentInfoWS">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsDepartmentInfoWS.GetDepartmentInfoServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsDepartmentInfoWS.#ctor">
+            <summary>
+            构造函数
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsDepartmentInfoWS.GetDepartmentInfoObjByDepartmentId(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            </summary>
+            <param name="strDepartmentId">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsDepartmentInfoWS.AddNewRecordBySql2Ws(GeneralPlatform4WS.ServiceReferenceDepartmentInfo.clsDepartmentInfoEN)">
+            <summary>
+            添加记录
+            </summary>
+            <param name="objDepartmentInfo"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsDepartmentInfoWS.UpdateBySql2Ws(GeneralPlatform4WS.ServiceReferenceDepartmentInfo.clsDepartmentInfoEN)">
+            <summary>
+            修改记录
+            </summary>
+            <param name="objDepartmentInfo"></param>
+            <returns></returns>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsLoginWS">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsLoginWS.GetLoginServiceSoapClient">
+            <summary>
+            用主连接来获取Web服务客户端
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsLoginWS.GetLoginServiceSoapClientByBackup">
+            <summary>
+            用备用连接来获取Web服务客户端
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsLoginWS.UserLogin(System.String,System.String)">
+            <summary>
+            用户登录函数
+            </summary>
+            <param name="strUserId">用户ID</param>
+            <param name="strPassword">口令</param>
+            <returns>是否成功？</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsLoginWS.UserLogin(System.String,System.String,System.String)">
+            <summary>
+            用户登录函数
+            </summary>
+            <param name="strUserId">用户ID</param>
+            <param name="strPassword">口令</param>
+            <param name="strPrjId">默认工程Id</param>
+            <returns>是否成功？</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsLoginWS.GetUserIdByLoginName(System.String)">
+            <summary>
+            根据用户登录名获取用户Id
+            </summary>
+            <param name="strLoginName">用户登录名</param>        
+            <returns>返回strUserId</returns>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsPrjMenusWS">
+            <summary>
+            工程菜单(PrjMenus)
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsPrjMenusWS.GetPrjMenusServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsPrjPotenceWS">
+            <summary>
+            工程权限(PrjPotence)
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsPrjPotenceWS.GetPrjPotenceServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsPrjPotenceWS.BindLv_PrjPotence(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsPrjUserRelationWS">
+            <summary>
+            工程用户关系(PrjUserRelation)
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsPrjUserRelationWS.GetPrjUserRelationServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsPrjUserRelationWS.#ctor">
+            <summary>
+            构造函数
+            </summary>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsRoleMenusWS">
+            <summary>
+            角色菜单(RoleMenus)
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsRoleMenusWS.GetRoleMenusServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsSubjectRelationExWS.GetSubjectRelationServiceExSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsSubjectRelationExWS.GetUserIdLstByLeader(System.String)">
+            <summary>
+            获取用户的所有子对象列表
+            </summary>
+            <param name="strLeaderId">当前用户</param>
+            <returns>扩展用户对象，包括子对象列表</returns>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsSubjectRelationWS">
+            <summary>
+            隶属关系(SubjectRelation)
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsSubjectRelationWS.GetSubjectRelationServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsSubjectRelationWS.#ctor">
+            <summary>
+            构造函数
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsSubjectRelationWS.GetDataTable_SubjectRelationWs(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strWhereCond"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsSubjectRelationWS.GetDataTable_SubjectRelationVWs(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strWhereCond"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsSubjectRelationWS.GetSubjectRelationVWs(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strWhereCond"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsSubjectRelationWS.GetSubjectRelationWs(GeneralPlatform4WS.ServiceReferenceSubjectRelation.clsSubjectRelationEN@)">
+            <summary>
+            
+            </summary>
+            <param name="objSubjectRelation"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsSubjectRelationWS.GetSubjectRelationObjList(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strCondition"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsSubjectRelationWS.DelRecordWs(System.Int64)">
+            <summary>
+            
+            </summary>
+            <param name="lngmId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsSubjectRelationWS.DelSubjectRelationsWs(System.Collections.Generic.List{System.String})">
+            <summary>
+            
+            </summary>
+            <param name="arrStdId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsSubjectRelationWS.AddNewRecordBySql2Ws(GeneralPlatform4WS.ServiceReferenceSubjectRelation.clsSubjectRelationEN)">
+            <summary>
+            
+            </summary>
+            <param name="objSubjectRelation"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsSubjectRelationWS.UpdateBySql2Ws(GeneralPlatform4WS.ServiceReferenceSubjectRelation.clsSubjectRelationEN)">
+            <summary>
+            
+            </summary>
+            <param name="objSubjectRelation"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsSubjectRelationWS.IsExistRecordWs(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strCondition"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsSubjectRelationWS.IsExistWs(System.Int64)">
+            <summary>
+            
+            </summary>
+            <param name="lngmId"></param>
+            <returns></returns>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsSysPara">
+            <summary>
+            clsSysPara。
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform4WS.clsSysPara.CurrPrjId">
+            <summary>
+            当前工程ID
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform4WS.clsSysPara.CurrSelPrjId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform4WS.clsSysPara.strUserId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform4WS.clsSysPara.strXMLFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform4WS.clsSysPara.strXMLFileName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform4WS.clsSysPara.strXMLDirectory">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform4WS.clsSysPara.strXmlSpParaFileName">
+            <summary>
+            用于定义SQL存储过程的XML文件名称
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform4WS.clsSysPara.ConfigFileName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform4WS.clsSysPara.strXmlDataSourceFileName">
+            <summary>
+            Xml数据源
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform4WS.clsSysPara.bolIsUseXmlDataSource">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform4WS.clsSysPara.strConnectStrName">
+            连接串名称
+        </member>
+        <member name="F:GeneralPlatform4WS.clsSysPara.bolIsUseConnectStrName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform4WS.clsSysPara.TempWebFolder">
+            <summary>
+            临时文件目录FOR WEB
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform4WS.clsSysPara.TempFileFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform4WS.clsSysPara.UpLoadFilesWebFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform4WS.clsSysPara.UpLoadFilesFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform4WS.clsSysPara.DownLoadFilesWebFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform4WS.clsSysPara.DownLoadFilesFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform4WS.clsSysPara.FileSvrFileName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform4WS.clsSysPara.ErrorPage">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform4WS.clsSysPara.SuccessPage">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform4WS.clsSysPara.strCurrIPAddressAndPort">
+            <summary>
+            当前机器的IPAddress
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform4WS.clsSysPara.strCurrIPAddressAndPort2">
+            <summary>
+            当前机器的IPAddress(备用)
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform4WS.clsSysPara.bolIsUseBackupIpAddressAndCurrPrx">
+            <summary>
+            是否使用备用的统一平台服务地址
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform4WS.clsSysPara.strCurrIPAddressAndPort_Local">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform4WS.clsSysPara.strCurrPrx">
+            <summary>
+            当前机器的端口号
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform4WS.clsSysPara.strCurrPrx2">
+            <summary>
+            当前机器的端口号（备用）
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform4WS.clsSysPara.bolIsLocalHost">
+            <summary>
+            是否本机调试状态
+            </summary>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsSysPara4WS">
+            <summary>
+            clsSysPara。
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsSysPara4WS.TestConnect(System.String@)">
+            <summary>
+            测试主连接
+            </summary>
+            <param name="strReturn">返回相关错误信息</param>
+            <returns>返回是否成功？</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsSysPara4WS.TestConnect2(System.String@)">
+            <summary>
+            测试备用连接
+            </summary>
+            <param name="strReturn">返回相关错误信息</param>
+            <returns>返回是否成功？</returns>
+        </member>
+        <member name="P:GeneralPlatform4WS.clsSysPara4WS.strCurrIPAddressAndPort">
+            <summary>
+            当前机器的IPAddress
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform4WS.clsSysPara4WS.strCurrIPAddressAndPort2">
+            <summary>
+            当前机器的IPAddress（备用）
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform4WS.clsSysPara4WS.bolIsUseBackupIpAddressAndCurrPrx">
+            <summary>
+            是否使用备用的统一平台服务地址
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform4WS.clsSysPara4WS.strCurrIPAddressAndPort_Local">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform4WS.clsSysPara4WS.strCurrPrx">
+            <summary>
+            当前机器的端口号
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform4WS.clsSysPara4WS.strCurrPrx2">
+            <summary>
+            当前机器的端口号（备用）
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform4WS.clsSysPara4WS.bolIsLocalHost">
+            <summary>
+            是否本机调试状态
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsTSysParaWS.GetTSysParaServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsTSysParaWS.#ctor">
+            <summary>
+            构造函数
+            </summary>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsUserGroupPotenceWS">
+            <summary>
+            用户权限关系(UserGroupPotence)
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUserGroupPotenceWS.GetUserGroupPotenceServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsUserMenusWS">
+            <summary>
+            用户菜单(UserMenus)
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUserMenusWS.GetUserMenusServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUserMenusWS.BindLv_UserMenus(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsUserRoleRelationWS">
+            <summary>
+            用户角色关系(UserRoleRelation)
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUserRoleRelationWS.GetUserRoleRelationServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUserRoleRelationWS.Get_UserRoleIdList2(System.String,System.String)">
+            <summary>
+            获取该帐户在本系统中的角色号RoleId 列表，
+            </summary>
+            <param name="strUserId">用户号</param>
+            <returns>角色号RoleId 的列表 </returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUserRoleRelationWS.Get_UserRoleRelationByJoinUsersV(System.String,System.String)">
+            <summary>
+            获取用户角色关系表
+            </summary>
+            <param name="strUserId">帐号</param>
+            <param name="strUserPrjId">项目号</param>
+            <returns>数据表</returns>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsUserRolesWS">
+            <summary>
+            角色(UserRoles)
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUserRolesWS.GetUserRolesServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUserRolesWS.#ctor">
+            <summary>
+            构造函数
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUserRolesWS.GetDataTable_UserRolesWs(System.String)">
+            <summary>
+            获取用户角色的DataTable
+            </summary>
+            <param name="strWhereCond">条件</param>
+            <returns>DataTable</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUserRolesWS.GetDataTable_UserRolesVWs(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strWhereCond"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUserRolesWS.GetUserRolesVWs(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strWhereCond"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUserRolesWS.GetUserRolesWs(GeneralPlatform4WS.ServiceReferenceUserRoles.clsUserRolesEN@)">
+            <summary>
+            
+            </summary>
+            <param name="objUserRoles"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUserRolesWS.GetUserRolesObjList(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strCondition"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUserRolesWS.GetFirstUserRolesObj_S(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strCondition"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUserRolesWS.GetUserRolesObjByRoleId_S(System.String)">
+            <summary>
+            根据角色Id获取角色对象
+            </summary>
+            <param name="strRoleId">角色Id</param>
+            <returns>角色对象</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUserRolesWS.DelRecordWs(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strRoleId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUserRolesWS.DelUserRolessWs(System.Collections.Generic.List{System.String})">
+            <summary>
+            
+            </summary>
+            <param name="arrStdId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUserRolesWS.AddNewRecordBySql2Ws(GeneralPlatform4WS.ServiceReferenceUserRoles.clsUserRolesEN)">
+            <summary>
+            
+            </summary>
+            <param name="objUserRoles"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUserRolesWS.UpdateBySql2Ws(GeneralPlatform4WS.ServiceReferenceUserRoles.clsUserRolesEN)">
+            <summary>
+            
+            </summary>
+            <param name="objUserRoles"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUserRolesWS.IsExistRecordWs(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strCondition"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUserRolesWS.IsExistWs(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strRoleId"></param>
+            <returns></returns>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsUsersExWS">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersExWS.GetUsersServiceExSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersExWS.GetRoleIdLstByUserId(System.String,System.String)">
+            <summary>
+            获取用户的所有子对象列表
+            </summary>
+            <param name="strUserId">当前用户</param>
+            <param name="strPrjId">当前工程</param>
+            <returns>扩展用户对象，包括子对象列表</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersExWS.GetRoleNameLstByUserId(System.String,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strUserId"></param>
+            <param name="strPrjId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersExWS.GetPotenceIdLstByUserId(System.String,System.String)">
+            <summary>
+            获取用户的所有子对象列表
+            </summary>
+            <param name="strUserId">当前用户</param>
+            <param name="strPrjId">当前工程</param>
+            <returns>扩展用户对象，包括子对象列表</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersExWS.GetPotenceNameLstByUserId(System.String,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strUserId"></param>
+            <param name="strPrjId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersExWS.IsHavePotenceName(System.String,System.String,System.String)">
+            <summary>
+            是否包含某权限名称
+            </summary>
+            <param name="strPrjId">工程ID</param>
+            <param name="strUserId">用户ID</param>
+            <param name="strPotenceName">给定的权限名称</param>
+            <returns>是否包含？</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersExWS.IsHavePotenceId(System.String,System.String,System.String)">
+            <summary>
+            是否包含某权限Id
+            </summary>
+            <param name="strPrjId">工程ID</param>
+            <param name="strUserId">用户ID</param>
+            <param name="strPotenceId">给定的权限ID</param>
+            <returns>是否包含？</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersExWS.GetPrjPotenceObjByPotenceName(System.String,System.String,System.String)">
+            <summary>
+            是否包含某权限名称
+            </summary>
+            <param name="strPrjId">工程ID</param>
+            <param name="strUserId">用户ID</param>
+            <param name="strPotenceName">给定的权限名称</param>
+            <returns>是否包含？</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersExWS.GetPrjPotenceObjByPotenceName4CurrRole(System.String,System.String,System.String,System.String)">
+            <summary>
+            获取当前角色中包含某权限名称的权限对象
+            </summary>
+            <param name="strPrjId">工程ID</param>
+            <param name="strUserId">用户ID</param>
+            <param name="strRoleId">角色ID</param>
+            <param name="strPotenceName">给定的权限名称</param>
+            <returns>是否包含？</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersExWS.GetSymbolIdLstByPotenceId(System.String,System.String,System.String)">
+            <summary>
+            获取用户的有关某权限的标志ID列表
+            </summary>
+            <param name="strUserId">当前用户</param>
+            <param name="strPotenceId">权限ID</param>
+            <param name="strPrjId">当前工程</param>
+            <returns>扩展用户对象，包括子对象列表</returns>
+        </member>
+        <!-- 对于成员“M:GeneralPlatform4WS.clsUsersExWS.GetSymbolNameLstByPotenceId(System.String,System.String,System.String)”忽略有格式错误的 XML 注释 -->
+        <member name="M:GeneralPlatform4WS.clsUsersExWS.GetSymbolIdLstByPotenceName(System.String,System.String,System.String)">
+            <summary>
+            获取用户的有关某权限的标志ID列表
+            </summary>
+            <param name="strUserId">当前用户</param>
+            <param name="strPotenceName">权限名称</param>
+            <param name="strPrjId">当前工程</param>
+            <returns>扩展用户对象，包括子对象列表</returns>
+        </member>
+        <!-- 对于成员“M:GeneralPlatform4WS.clsUsersExWS.GetSymbolNameLstByPotenceName(System.String,System.String,System.String)”忽略有格式错误的 XML 注释 -->
+        <!-- 对于成员“M:GeneralPlatform4WS.clsUsersExWS.GetSymbolNameLstByPotenceName4CurrRoleId(System.String,System.String,System.String,System.String)”忽略有格式错误的 XML 注释 -->
+        <!-- 对于成员“M:GeneralPlatform4WS.clsUsersExWS.GetSymbolNameLstByPotenceName4CurrRoleId2(System.String,System.String,System.String)”忽略有格式错误的 XML 注释 -->
+        <member name="M:GeneralPlatform4WS.clsUsersExWS.IsHavePotenceNameAndSymbol(System.String,System.String,System.String,System.String)">
+            <summary>
+            是否包含某权限名称
+            </summary>
+            <param name="strPrjId">工程ID</param>
+            <param name="strUserId">用户ID</param>
+            <param name="strPotenceName">给定的权限名称</param>
+            <param name="strSymbolName">权限标志</param>
+            <returns>是否包含？</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersExWS.IsHavePotenceNameAndSymbol4CurrRole(System.String,System.String,System.String,System.String,System.String)">
+            <summary>
+            是否包含某权限名称
+            </summary>
+            <param name="strPrjId">工程ID</param>
+            <param name="strUserId">用户ID</param>
+            <param name="strRoleId">角色ID</param>
+            <param name="strPotenceName">给定的权限名称</param>
+            <param name="strSymbolName">权限标志</param>
+            <returns>是否包含？</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersExWS.Change_UserPassword(System.String,System.String,System.String)">
+            <summary>
+            修改给定用户的系统口令
+            </summary>
+            <param name="strUserId">用户Id</param>
+            <param name="strOldPassword">用户当前的密码，用以验证</param>
+            <param name="strNewPassword">用户需要修改的新密码</param>
+            <returns>修改成功，返回true，失败返回false</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersExWS.Change_UserPassword(System.String,System.String)">
+            <summary>
+            修改给定用户的系统口令
+            </summary>
+            <param name="strUserId">用户Id</param>
+            <param name="strNewPassword">用户需要修改的新密码</param>
+            <returns>修改成功，返回true，失败返回false</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersExWS.GetEnterSchoolDateByUserId(System.String)">
+            <summary>
+            根据用户Id（UserId）获取入校年月
+            </summary>
+            <param name="strUserId">用户ID</param>
+            <returns>入校年月</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersExWS.GetEnterSchoolYearByUserId(System.String)">
+            <summary>
+            根据用户Id（UserId）获取入校年
+            </summary>
+            <param name="strUserId">用户ID</param>
+            <returns>入校年</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersExWS.GetUserNameByUserId(System.String)">
+            <summary>
+            根据用户Id（UserId）获取用户名
+            </summary>
+            <param name="strUserId">用户ID</param>
+            <returns>用户名</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersExWS.GetUsersObjByUserIdWithObjList(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            </summary>
+            <param name="strUserId">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersExWS.AddNewUsers(GeneralPlatform4WS.ServiceReferenceUsers.clsUsersEN,System.String,System.String)">
+            <summary>
+            添加新的用户
+            </summary>
+            <param name="objUsers">用户对象</param>
+            <param name="strPrjId">工程ID</param>
+            <param name="strRoleId">角色ID</param>
+            <returns>是否成功？</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersExWS.AddPrjUserRelation(System.String,System.String)">
+            <summary>
+            建立工程用户关系
+            </summary>
+            <param name="strUserId">用户ID</param>
+            <param name="strPrjId">工程ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersExWS.AddUserRoleRelation(System.String,System.String)">
+            <summary>
+            建立用户角色关系
+            </summary>
+            <param name="strUserId">用户ID</param>
+            <param name="strRoleId">工程ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersExWS.CreateUserRoleRelation(System.String,System.String,System.String)">
+            <summary>
+            为用户设置角色
+            </summary>
+            <param name="strUserId">当前用户</param>
+            <param name="strRoleId">当前角色</param>
+            <param name="strPrjId">当前工程</param>
+            <returns>是否成功？</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersExWS.GetManager2IdByDepartmentId(System.String)">
+            <summary>
+            根据部门ID获取该部门的二级管理员ID
+            </summary>
+            <param name="strDepartmentId">部门ID</param>
+            <returns>二级管理员ID？</returns>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsUserStateWS">
+            <summary>
+            用户状态(UserState)
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUserStateWS.GetUserStateServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUserStateWS.#ctor">
+            <summary>
+            构造函数
+            </summary>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsUsersWS">
+            <summary>
+            用户(Users)
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersWS.GetUsersServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersWS.#ctor">
+            <summary>
+            构造函数
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersWS.GetDataTable_UsersWs(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strWhereCond"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersWS.GetDataTable_UsersVWs(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strWhereCond"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersWS.GetUsersVWs(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strWhereCond"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersWS.GetFirstUsers_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回的第一条记录的对象</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersWS.GetUsersObjByUserId_S(System.String)">
+            <summary>
+            根据用户Id获取用户对象
+            </summary>
+            <param name="strUserId">用户Id</param>
+            <returns>返回用户对象</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersWS.GetUsersWs(GeneralPlatform4WS.ServiceReferenceUsers.clsUsersEN@)">
+            <summary>
+            
+            </summary>
+            <param name="objUsers"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersWS.GetUsersObjList(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strCondition"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersWS.DelRecordWs(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strUserId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersWS.DelUserssWs(System.Collections.Generic.List{System.String})">
+            <summary>
+            
+            </summary>
+            <param name="arrStdId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersWS.AddNewRecordBySql2Ws(GeneralPlatform4WS.ServiceReferenceUsers.clsUsersEN)">
+            <summary>
+            
+            </summary>
+            <param name="objUsers"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersWS.UpdateBySql2Ws(GeneralPlatform4WS.ServiceReferenceUsers.clsUsersEN)">
+            <summary>
+            
+            </summary>
+            <param name="objUsers"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersWS.IsExistRecordWs(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strCondition"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersWS.IsExistWs(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strUserId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUsersWS.GetUsersWs(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strUserId"></param>
+            <returns></returns>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsViewPotenceWS">
+            <summary>
+            界面权限(ViewPotence)
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsViewPotenceWS.GetViewPotenceServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsvRelaOfPotenceAndSymbolWS">
+            <summary>
+            vRelaOfPotenceAndSymbol(vRelaOfPotenceAndSymbol)
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsvRelaOfPotenceAndSymbolWS.GetvRelaOfPotenceAndSymbolServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsvRelaOfPotenceAndSymbolWS.#ctor">
+            <summary>
+            构造函数
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsvRelaOfPotenceAndSymbolWS.GetDataTable_vRelaOfPotenceAndSymbolWs(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strWhereCond"></param>
+            <returns></returns>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsvRoleMenusWS">
+            <summary>
+            vRoleMenus(vRoleMenus)
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsvRoleMenusWS.GetvRoleMenusServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsvRoleMenusWS.#ctor">
+            <summary>
+            构造函数
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsvRoleMenusWS.GetvRoleMenusObjList(System.String)">
+            <summary>
+            根据条件获取角色菜单对象列表
+            </summary>
+            <param name="strCondition">提供的条件</param>
+            <returns>返回：角色菜单对象列表</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsvRoleMenusWS.IsExistRecordWs(System.String)">
+            <summary>
+            是否存在条件记录
+            </summary>
+            <param name="strCondition"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsvRoleMenusWS.IsExistWs(System.Int64)">
+            <summary>
+            
+            </summary>
+            <param name="lngmId"></param>
+            <returns></returns>
+        </member>
+        <!-- 对于成员“M:GeneralPlatform4WS.clsvRoleMenusWS.GetUpMenuObjList(System.String,System.String)”忽略有格式错误的 XML 注释 -->
+        <!-- 对于成员“M:GeneralPlatform4WS.clsvRoleMenusWS.GetSubMenuObjList(System.String,System.String)”忽略有格式错误的 XML 注释 -->
+        <!-- 对于成员“M:GeneralPlatform4WS.clsvRoleMenusWS.GetUpMenuObjList(System.String,System.String,System.String)”忽略有格式错误的 XML 注释 -->
+        <!-- 对于成员“M:GeneralPlatform4WS.clsvRoleMenusWS.GetSubMenuObjList(System.String,System.String,System.String)”忽略有格式错误的 XML 注释 -->
+        <!-- 对于成员“M:GeneralPlatform4WS.clsvRoleMenusWS.GetUpMenuObjListByMenuSetId(System.String,System.String)”忽略有格式错误的 XML 注释 -->
+        <!-- 对于成员“M:GeneralPlatform4WS.clsvRoleMenusWS.GetSubMenuObjListByMenuSetId(System.String,System.String)”忽略有格式错误的 XML 注释 -->
+        <member name="M:GeneralPlatform4WS.clsvRoleMenusWS.LogErrorS(System.Exception,System.String)">
+            <summary>
+            处理错误日志的函数
+            </summary>
+            <param name="objException">异常对象</param>
+            <param name="strModuleName">模块名称</param>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsvUsersWS">
+            <summary>
+            vUsers(vUsers)
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsvUsersWS.GetvUsersServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsvUsersWS.#ctor">
+            <summary>
+            构造函数
+            </summary>
+        </member>
+        <member name="T:GeneralPlatform4WS.MenuAndPotence">
+            <summary>
+            Class1 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.Get_UserStateId(System.String)">
+            <summary>
+            返回帐户当前状态号
+            </summary>
+            <param name="strUserId">帐户名</param>
+            <returns>状态号：01表示正常，02表示暂停，0表示没有该用户</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.Get_UserRoles(System.String,System.String)">
+            <summary>
+            获取该帐户在本系统中的角色列表，其中包含列：用户号 UserId ，姓名UserName， 角色号RoleId ，角色名称Role
+            </summary>
+            <param name="strUserId">用户号</param>
+            <returns>数据表，其中包含列：用户号 UserId ，姓名UserName， 角色号RoleId ，角色名称Role </returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.Get_UserRoleObjList(System.String,System.String)">
+            <summary>
+            获取该帐户在本系统中的角色列表，其中包含列：用户号 UserId ，姓名UserName， 角色号RoleId ，角色名称Role
+            </summary>
+            <param name="strUserId">用户号</param>
+            <returns>数据表，其中包含列：用户号 UserId ，姓名UserName， 角色号RoleId ，角色名称Role </returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.Get_UserRoleIdList(System.String,System.String)">
+            <summary>
+            获取该帐户在本系统中的角色号RoleId 列表，
+            </summary>
+            <param name="strUserId">用户号</param>
+            <returns>角色号RoleId 的列表 </returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.Get_UserRoleIdList2(System.String,System.String)">
+            <summary>
+            获取该帐户在本系统中的角色号RoleId 列表，
+            </summary>
+            <param name="strUserId">用户号</param>
+            <returns>角色号RoleId 的列表 </returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.Get_UserRolePotence(System.String,System.String)">
+            <summary>
+            获取角色权限列表
+            </summary>
+            <param name="strRoleId"></param>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.GetRoleIdByPotenceId(System.Collections.Generic.List{System.String})">
+            <summary>
+            根据权限类型获取权限列表
+            </summary>
+            <param name="strPotenceTypeId">权限类型ID</param>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.GetRoleIdByPotenceTypeId(System.String)">
+            <summary>
+            根据权限类型获取权限列表
+            </summary>
+            <param name="strPotenceTypeId">权限类型ID</param>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.GetRoleIdByPotenceTypeIdWithoutRoleIdList(System.String,System.Collections.Generic.List{System.String})">
+            <summary>
+            根据权限类型获取权限列表
+            </summary>
+            <param name="strPotenceTypeId">权限类型ID</param>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.GetPotenceByTypeId(System.String)">
+            <summary>
+            根据权限类型获取权限列表
+            </summary>
+            <param name="strPotenceTypeId">权限类型ID</param>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.Get_PotenceByRoleId(System.String)">
+            <summary>
+            获取角色权限列表
+            </summary>
+            <param name="strRoleId"></param>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.Get_PotenceLevel(System.String,System.String)">
+            <summary>
+            获取用户在当前页面的使用等级
+            </summary>
+            <param name="ViewId">界面编号</param>
+            <returns>返回等级号，0表示没有权使用</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.Get_PotenceSymbolForCurrentView(System.String,System.String)">
+            <summary>
+            获取用户在当前页面的使用标志
+            </summary>
+            <param name="ViewId">界面编号</param>
+            <returns>返回等级号，0表示没有权使用</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.Get_UserMenu4CurrentUser(System.String,System.String,System.String)">
+            <summary>
+            获取用户当前系统中的菜单
+            </summary>
+            <returns>以html形式返回的菜单</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.Get_UserMenu4CurrentUser_ThreeLayer(System.String,System.String,System.String)">
+            <summary>
+            获取用户当前系统中的菜单
+            </summary>
+            <returns>以html形式返回的菜单</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.Change_CurrentUserPassword(System.String,System.String,System.String)">
+            <summary>
+            修改当前用户的系统口令
+            </summary>
+            <param name="strOldPassword">用户当前的密码，用以验证</param>
+            <param name="strNewPassword">用户需要修改的新密码</param>
+            <returns>修改成功，返回true，失败返回false</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.Change_UserPassword(System.String,System.String,System.String,System.String)">
+            <summary>
+            修改给定用户的系统口令
+            </summary>
+            <param name="strCurrUserId">当前用户名，一般为管理员，操作员等</param>
+            <param name="strUserId">被改用户Id</param>
+            <param name="strUserNewPassword">被改用户的新密码，用以验证</param>
+            <param name="strCurrentUserPassword">当前用户的密码，即操作员的密码，以免非法用户改口令</param>
+            <returns>修改成功，返回true，失败返回false</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.Check_Login(System.String,System.String,System.String)">
+            <summary>
+            检查用户当前登陆信息是否正确
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.Get_CurrPrjRoles(System.String)">
+            <summary>
+            获取当前项目的角色列表
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.Add_UserAndRoleIntoUsersForCurrPrj(System.String,System.String,System.String,System.String,System.String)">
+            <summary>
+            添加一个用户帐号,并设置角色
+            </summary>
+            <param name="UserId"></param>
+            <param name="UserName"></param>
+            <param name="Password"></param>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.Delete_RoleForUser(System.String,System.String,System.String)">
+            <summary>
+            为帐号删除一个角色
+            </summary>
+            <param name="UserId"></param>
+            <param name="RoleId"></param>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.DeleteUser(System.String,System.String@)">
+            <summary>
+            删除当前工程的一个用户帐号，只有当前用户帐号所有工程中均没有角色时，才能删除
+            </summary>
+            <param name="UserId"></param>
+            <param name="RoleId"></param>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.Add_RoleForUser(System.String,System.String,System.String)">
+            <summary>
+            为帐号添加一个当前项目中的角色
+            </summary>
+            <param name="UserId"></param>
+            <param name="RoleId"></param>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.Get_UserRoleRelationByJoinUsers1(System.String,System.String)">
+            <summary>
+            获取用户角色关系表
+            </summary>
+            <param name="strUserId">帐号</param>
+            <param name="strUserPrjId">项目号</param>
+            <returns>数据表</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.Get_UserRoleRelationByJoinUsersV(System.String,System.String)">
+            <summary>
+            获取用户角色关系表
+            </summary>
+            <param name="strUserId">帐号</param>
+            <param name="strUserPrjId">项目号</param>
+            <returns>数据表</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.clsUsers_funGetFldValue(System.String,System.String)">
+            <summary>
+            功能：获取当前表中的符合条件的某字段的值，以列表返回
+            </summary>
+            <param name="strFldName">字段名</param>
+            <param name="strCondition">条件串</param>
+            <returns>获取的字段值列表</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.clsUsers_IsExist(System.String)">
+            <summary>
+            是否存在一个帐户
+            </summary>
+            <param name="strUserId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.IsExistRoleIdForPrj(System.String,System.String)">
+            <summary>
+            系统是否存在一个角色
+            </summary>
+            <param name="strUserId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.AddaUserIntoUsers(System.String,System.String,System.String)">
+            <summary>
+            添加一个用户帐号
+            </summary>
+            <param name="strUserId"></param>
+            <param name="strUserName"></param>
+            <param name="strPassword"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.AddRoleIdForUser(System.String,System.String,System.String)">
+            <summary>
+            为帐户增加一个角色
+            </summary>
+            <param name="strUserId"></param>
+            <param name="strRoleId"></param>
+            <param name="strPrjId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.DelRoleIdForUser(System.String,System.String,System.String)">
+            <summary>
+            为帐户删除一个角色
+            </summary>
+            <param name="strUserId"></param>
+            <param name="strRoleId"></param>
+            <param name="strPrjId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.Delete_AllRoleForUser(System.String,System.String)">
+            <summary>
+            为帐户删除所有角色
+            </summary>
+            <param name="strUserId"></param>
+            <param name="strRoleId"></param>
+            <param name="strPrjId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.getTodayStr(System.Int32)">
+            <summary>
+            功能：获取当前日期的字符串
+            日期格式：
+               日期的字符串的格式有三种：
+            	1、YYYYMMDD。	例如20050120
+            	2、YYYY-MM-DD	例如2005-01-20
+            	3、YYYY/MM/DD	例如2005/01/20
+            </summary>
+            <param name="intFormat">日期格式，共有3种，传入参数0,1，2
+            						参数不同，函数返回值就不同，
+            						参见上面的日期格式
+            </param>
+            <returns>返回当前日期的字符串</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.clsUserGroupPotence_GetUserGroupPotence(System.String)">
+            <summary>
+            通过条件获取用户组权限
+            </summary>
+            <param name="strCondition"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.clsRoleMenusEx_GetUpMenuTable(System.String,System.String)">
+            <summary>
+            获取当前角色的顶层菜单列表，以DATATABLE的形式返回
+            </summary>
+            <param name="strCondtion"></param>
+            <returns>以DATATABLE形式表示的顶层菜单列表</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.clsRoleMenusEx_GetSubMenuTable(System.String,System.String)">
+            <summary>
+            获取当前角色的顶层菜单列表，以DATATABLE的形式返回
+            </summary>
+            <param name="strCondtion"></param>
+            <returns>以DATATABLE形式表示的顶层菜单列表</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.clsUserMenus_funGetFldValue(System.String,System.String)">
+            <summary>
+            功能：获取当前表中的符合条件的某字段的值，以列表返回
+            </summary>
+            <param name="strFldName">字段名</param>
+            <param name="strCondition">条件串</param>
+            <returns>获取的字段值列表</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.clsUsers_funSetFldValue(System.String,System.String,System.String)">
+            <summary>
+            功能：设置当前表中的符合条件的某字段的值
+            </summary>
+            <param name="strFldName">字段名</param>
+            <param name="strValue">值</param>
+            <param name="strCondition">条件串</param>
+            <returns>影响的记录数</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.clsUsers_IsExistCondRec(System.String)">
+            <summary>
+            功能：判断是否存在某一条件的记录
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>如果存在就返回TRUE，否则返回FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.clsUsers_funGetRecCountByCond(System.String)">
+            <summary>
+            功能：获取当前表中满足条件的记录数
+            </summary>
+            <param name="strCondtion">所给定的记录条件</param>
+            <returns>记录数，为整型</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.GetUserMenuHTML2(System.String,System.String,System.String)">
+            <summary>
+            获取用户菜单的HTML代码
+            </summary>
+            <param name="strCurrPrjId"></param>
+            <param name="strCurrUserRoleId"></param>
+            <param name="strUserId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.Get_RolesOfPrj(System.String)">
+            <summary>
+            获取系统的角色列表
+            </summary>
+            <param name="PrjId">项目编号</param>
+            <returns>数据表</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.Get_RoleObjListOfPrj(System.String)">
+            <summary>
+            获取系统的角色对象列表
+            </summary>
+            <param name="PrjId">项目编号</param>
+            <returns>数据表</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.Get_RoleUserRelationObjListOfPrj(System.String)">
+            <summary>
+            获取系统的角色用户关系对象列表
+            </summary>
+            <param name="PrjId">项目编号</param>
+            <returns>数据表</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.Get_UserObjListOfPrj(System.String)">
+            <summary>
+            获取系统的用户对象列表
+            </summary>
+            <param name="PrjId">项目编号</param>
+            <returns>对象列表</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.Get_UserDataTableOfPrj(System.String)">
+            <summary>
+            获取系统的用户对象列表
+            </summary>
+            <param name="PrjId">项目编号</param>
+            <returns>对象列表</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.Get_DepartMentObjList">
+            <summary>
+            获取所有部门的对象列表
+            </summary>
+            <returns>对象列表</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.Get_UserStateObjList">
+            <summary>
+            获取用户状态对象列表
+            </summary>
+            <returns>对象列表</returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.MenuAndPotence.Get_DepartMentDataTable">
+            <summary>
+            获取所有部门的对象列表
+            </summary>
+            <returns>对象列表</returns>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsCodeTypeWS">
+            <summary>
+            代码类型(CodeType)
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsCodeTypeWS.GetCodeTypeServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsCodeTypeWS.BindDdl_CodeTypeId(System.Web.UI.WebControls.DropDownList)">
+            绑定下拉框的函数代码
+        </member>
+        <member name="M:GeneralPlatform4WS.clsCodeTypeWS.BindLv_CodeType(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsPrjFileRelaWS">
+            <summary>
+            项目相关文件(PrjFileRela)
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsPrjFileRelaWS.GetPrjFileRelaServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsPrjFileRelaWS.BindLv_PrjFileRela(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsPrjSite4DownLoadWS">
+            <summary>
+            文件下载站点(PrjSite4DownLoad)
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsPrjSite4DownLoadWS.GetPrjSite4DownLoadServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsPrjSite4DownLoadWS.BindDdl_PrjSiteId(System.Web.UI.WebControls.DropDownList)">
+            绑定下拉框的函数代码
+        </member>
+        <member name="M:GeneralPlatform4WS.clsPrjSite4DownLoadWS.BindLv_PrjSite4DownLoad(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsUserCodePathWS">
+            <summary>
+            用户生成路径(UserCodePath)
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUserCodePathWS.GetUserCodePathServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUserCodePathWS.BindLv_UserCodePath(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsUserDownLoadDetailLogWS">
+            <summary>
+            用户下载日志细节(UserDownLoadDetailLog)
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUserDownLoadDetailLogWS.GetUserDownLoadDetailLogServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUserDownLoadDetailLogWS.BindLv_UserDownLoadDetailLog(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsUserDownLoadLogWS">
+            <summary>
+            用户下载日志(UserDownLoadLog)
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUserDownLoadLogWS.GetUserDownLoadLogServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsUserDownLoadLogWS.BindLv_UserDownLoadLog(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsvPrjFileRelaWS">
+            <summary>
+            vPrjFileRela(vPrjFileRela)
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsvPrjFileRelaWS.GetvPrjFileRelaServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsvPrjFileRelaWS.BindLv_vPrjFileRela(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsvPrjSite4DownLoadWS">
+            <summary>
+            vPrjSite4DownLoad(vPrjSite4DownLoad)
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsvPrjSite4DownLoadWS.GetvPrjSite4DownLoadServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsvPrjSite4DownLoadWS.BindLv_vPrjSite4DownLoad(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsvUserDownLoadDetailLogWS">
+            <summary>
+            vUserDownLoadDetailLog(vUserDownLoadDetailLog)
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsvUserDownLoadDetailLogWS.GetvUserDownLoadDetailLogServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsvUserDownLoadDetailLogWS.BindLv_vUserDownLoadDetailLog(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="T:GeneralPlatform4WS.clsvUserDownLoadLogWS">
+            <summary>
+            vUserDownLoadLog(vUserDownLoadLog)
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsvUserDownLoadLogWS.GetvUserDownLoadLogServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform4WS.clsvUserDownLoadLogWS.BindLv_vUserDownLoadLog(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能：根据界面上查询控件中所设置内容查询表记录，
+            			 并显示在ListView中。
+             </summary>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceCodeType.clsCodeTypeEN">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceCodeType.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceCodeType.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceCodeType.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceCodeType.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceCodeType.clsCodeTypeEN.CodeTypeId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceCodeType.clsCodeTypeEN.CodeTypeName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceCodeType.clsCodeTypeEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceCodeType.clsCodeTypeEN.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceCodeType.clsCodeTypeEN.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceCodeType.clsCodeTypeEN.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceDepartmentInfo.clsDepartmentInfoEN">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceDepartmentInfo.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceDepartmentInfo.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceDepartmentInfo.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceDepartmentInfo.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceDepartmentInfo.clsDepartmentInfoEN.DepartmentId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceDepartmentInfo.clsDepartmentInfoEN.DepartmentName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceDepartmentInfo.clsDepartmentInfoEN.UpDepartmentId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceDepartmentInfo.clsDepartmentInfoEN.DepartmentTypeId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceDepartmentInfo.clsDepartmentInfoEN.DepartMentId4Card">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceDepartmentInfo.clsDepartmentInfoEN.IsAcademy">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceDepartmentInfo.clsDepartmentInfoEN.SubjectTypeId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceDepartmentInfo.clsDepartmentInfoEN.DepartmentAbbrName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceDepartmentInfo.clsDepartmentInfoEN.OrderNum">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceDepartmentInfo.clsDepartmentInfoEN.IsExam">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceDepartmentInfo.clsDepartmentInfoEN.InUse">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceDepartmentInfo.clsDepartmentInfoEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceDepartmentInfo.clsDepartmentInfoEN.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceDepartmentInfo.clsDepartmentInfoEN.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceDepartmentInfo.clsDepartmentInfoEN.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferencePrjFileRela.clsPrjFileRelaEN">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferencePrjFileRela.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjFileRela.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjFileRela.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjFileRela.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjFileRela.clsPrjFileRelaEN.mId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjFileRela.clsPrjFileRelaEN.PrjId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjFileRela.clsPrjFileRelaEN.FileName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjFileRela.clsPrjFileRelaEN.FilePath">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjFileRela.clsPrjFileRelaEN.IsNeedDownLoad">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjFileRela.clsPrjFileRelaEN.Version">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjFileRela.clsPrjFileRelaEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjFileRela.clsPrjFileRelaEN.UpdUserId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjFileRela.clsPrjFileRelaEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjFileRela.clsPrjFileRelaEN.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjFileRela.clsPrjFileRelaEN.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjFileRela.clsPrjFileRelaEN.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferencePrjMenus.clsPrjMenusEN">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferencePrjMenus.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjMenus.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjMenus.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjMenus.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjMenus.clsPrjMenusEN.MenuId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjMenus.clsPrjMenusEN.MenuName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjMenus.clsPrjMenusEN.PrjId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjMenus.clsPrjMenusEN.UpMenuId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjMenus.clsPrjMenusEN.LinkFile">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjMenus.clsPrjMenusEN.ImgFile">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjMenus.clsPrjMenusEN.RoleId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjMenus.clsPrjMenusEN.OrderNum">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjMenus.clsPrjMenusEN.IsLeafNode">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjMenus.clsPrjMenusEN.MenuSetId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjMenus.clsPrjMenusEN.MenuTitle">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjMenus.clsPrjMenusEN.PageDispModeId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjMenus.clsPrjMenusEN.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjMenus.clsPrjMenusEN.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjMenus.clsPrjMenusEN.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferencePrjPotence.clsPrjPotenceEN">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferencePrjPotence.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjPotence.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjPotence.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjPotence.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjPotence.clsPrjPotenceEN.PotenceId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjPotence.clsPrjPotenceEN.PotenceName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjPotence.clsPrjPotenceEN.PrjId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjPotence.clsPrjPotenceEN.PotenceTypeId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjPotence.clsPrjPotenceEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjPotence.clsPrjPotenceEN.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjPotence.clsPrjPotenceEN.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjPotence.clsPrjPotenceEN.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferencePrjSite4DownLoad.clsPrjSite4DownLoadEN">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferencePrjSite4DownLoad.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjSite4DownLoad.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjSite4DownLoad.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjSite4DownLoad.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjSite4DownLoad.clsPrjSite4DownLoadEN.PrjSiteId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjSite4DownLoad.clsPrjSite4DownLoadEN.PrjSiteName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjSite4DownLoad.clsPrjSite4DownLoadEN.PrjId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjSite4DownLoad.clsPrjSite4DownLoadEN.FtpServer">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjSite4DownLoad.clsPrjSite4DownLoadEN.FtpUserId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjSite4DownLoad.clsPrjSite4DownLoadEN.FtpUserPassword">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjSite4DownLoad.clsPrjSite4DownLoadEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjSite4DownLoad.clsPrjSite4DownLoadEN.UpdUserId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjSite4DownLoad.clsPrjSite4DownLoadEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjSite4DownLoad.clsPrjSite4DownLoadEN.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjSite4DownLoad.clsPrjSite4DownLoadEN.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjSite4DownLoad.clsPrjSite4DownLoadEN.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferencePrjUserRelation.clsPrjUserRelationEN">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferencePrjUserRelation.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjUserRelation.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjUserRelation.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjUserRelation.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjUserRelation.clsPrjUserRelationEN.mId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjUserRelation.clsPrjUserRelationEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjUserRelation.clsPrjUserRelationEN.PrjId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjUserRelation.clsPrjUserRelationEN.UserId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjUserRelation.clsPrjUserRelationEN.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjUserRelation.clsPrjUserRelationEN.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencePrjUserRelation.clsPrjUserRelationEN.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceRoleMenus.clsRoleMenusEN">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceRoleMenus.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceRoleMenus.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceRoleMenus.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceRoleMenus.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceRoleMenus.clsRoleMenusEN.mId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceRoleMenus.clsRoleMenusEN.RoleId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceRoleMenus.clsRoleMenusEN.PrjId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceRoleMenus.clsRoleMenusEN.MenuId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceRoleMenus.clsRoleMenusEN.IsDisp">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceRoleMenus.clsRoleMenusEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceRoleMenus.clsRoleMenusEN.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceRoleMenus.clsRoleMenusEN.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceRoleMenus.clsRoleMenusEN.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceSubjectRelation.clsSubjectRelationEN">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceSubjectRelation.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceSubjectRelation.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceSubjectRelation.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceSubjectRelation.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceSubjectRelation.clsSubjectRelationEN.mId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceSubjectRelation.clsSubjectRelationEN.UserId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceSubjectRelation.clsSubjectRelationEN.LeaderId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceSubjectRelation.clsSubjectRelationEN.IsDirectLeader">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceSubjectRelation.clsSubjectRelationEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceSubjectRelation.clsSubjectRelationEN.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceSubjectRelation.clsSubjectRelationEN.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceSubjectRelation.clsSubjectRelationEN.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceTSysPara.clsTSysParaEN">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceTSysPara.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceTSysPara.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceTSysPara.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceTSysPara.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceTSysPara.clsTSysParaEN.mId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceTSysPara.clsTSysParaEN.SysParaName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceTSysPara.clsTSysParaEN.SysParaValue">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceTSysPara.clsTSysParaEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceTSysPara.clsTSysParaEN.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceTSysPara.clsTSysParaEN.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceTSysPara.clsTSysParaEN.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceUserCodePath.clsUserCodePathEN">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceUserCodePath.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserCodePath.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserCodePath.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserCodePath.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.mId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.PrjId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.UserId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.CodeTypeId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.CodePath">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.CodePathBackup">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.IsTemplate">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.UpdUserId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserCodePath.clsUserCodePathEN.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceUserDownLoadDetailLog.clsUserDownLoadDetailLogEN">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceUserDownLoadDetailLog.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserDownLoadDetailLog.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserDownLoadDetailLog.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserDownLoadDetailLog.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserDownLoadDetailLog.clsUserDownLoadDetailLogEN.mId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserDownLoadDetailLog.clsUserDownLoadDetailLogEN.UserDownLoadLogId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserDownLoadDetailLog.clsUserDownLoadDetailLogEN.FileName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserDownLoadDetailLog.clsUserDownLoadDetailLogEN.Version">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserDownLoadDetailLog.clsUserDownLoadDetailLogEN.IsSuccess">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserDownLoadDetailLog.clsUserDownLoadDetailLogEN.LogInfo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserDownLoadDetailLog.clsUserDownLoadDetailLogEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserDownLoadDetailLog.clsUserDownLoadDetailLogEN.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserDownLoadDetailLog.clsUserDownLoadDetailLogEN.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserDownLoadDetailLog.clsUserDownLoadDetailLogEN.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceUserDownLoadLog.clsUserDownLoadLogEN">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceUserDownLoadLog.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserDownLoadLog.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserDownLoadLog.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserDownLoadLog.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserDownLoadLog.clsUserDownLoadLogEN.UserDownLoadLogId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserDownLoadLog.clsUserDownLoadLogEN.UserId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserDownLoadLog.clsUserDownLoadLogEN.PrjSiteId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserDownLoadLog.clsUserDownLoadLogEN.DownLownDate">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserDownLoadLog.clsUserDownLoadLogEN.IsSuccess">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserDownLoadLog.clsUserDownLoadLogEN.LogInfo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserDownLoadLog.clsUserDownLoadLogEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserDownLoadLog.clsUserDownLoadLogEN.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserDownLoadLog.clsUserDownLoadLogEN.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserDownLoadLog.clsUserDownLoadLogEN.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceUserGroupPotence.clsUserGroupPotenceEN">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceUserGroupPotence.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserGroupPotence.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserGroupPotence.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserGroupPotence.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserGroupPotence.clsUserGroupPotenceEN.mId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserGroupPotence.clsUserGroupPotenceEN.UserId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserGroupPotence.clsUserGroupPotenceEN.GroupId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserGroupPotence.clsUserGroupPotenceEN.RoleId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserGroupPotence.clsUserGroupPotenceEN.PrjId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserGroupPotence.clsUserGroupPotenceEN.PotenceId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserGroupPotence.clsUserGroupPotenceEN.RelaMid">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserGroupPotence.clsUserGroupPotenceEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserGroupPotence.clsUserGroupPotenceEN.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserGroupPotence.clsUserGroupPotenceEN.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserGroupPotence.clsUserGroupPotenceEN.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceUserMenus.clsUserMenusEN">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceUserMenus.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserMenus.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserMenus.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserMenus.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserMenus.clsUserMenusEN.mId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserMenus.clsUserMenusEN.UserId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserMenus.clsUserMenusEN.PrjId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserMenus.clsUserMenusEN.IsUseRoleMenu">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserMenus.clsUserMenusEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserMenus.clsUserMenusEN.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserMenus.clsUserMenusEN.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserMenus.clsUserMenusEN.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceUserRoleRelation.clsUserRoleRelationEN">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceUserRoleRelation.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserRoleRelation.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserRoleRelation.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserRoleRelation.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserRoleRelation.clsUserRoleRelationEN.mId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserRoleRelation.clsUserRoleRelationEN.UserId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserRoleRelation.clsUserRoleRelationEN.RoleId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserRoleRelation.clsUserRoleRelationEN.PrjId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserRoleRelation.clsUserRoleRelationEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserRoleRelation.clsUserRoleRelationEN.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserRoleRelation.clsUserRoleRelationEN.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserRoleRelation.clsUserRoleRelationEN.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceUserRoles.clsUserRolesEN">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceUserRoles.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserRoles.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserRoles.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserRoles.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserRoles.clsUserRolesEN.RoleId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserRoles.clsUserRolesEN.RoleName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserRoles.clsUserRolesEN.PrjId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserRoles.clsUserRolesEN.IsInUse">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserRoles.clsUserRolesEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserRoles.clsUserRolesEN.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserRoles.clsUserRolesEN.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserRoles.clsUserRolesEN.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceUserState.clsUserStateEN">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceUserState.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserState.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserState.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserState.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserState.clsUserStateEN.UserStateId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserState.clsUserStateEN.UserStateName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserState.clsUserStateEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserState.clsUserStateEN.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserState.clsUserStateEN.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUserState.clsUserStateEN.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceUsers.clsUsersEN">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceUsers.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUsers.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUsers.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUsers.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUsers.clsUsersEN.UserId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUsers.clsUsersEN.UserName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUsers.clsUsersEN.DepartmentId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUsers.clsUsersEN.UserStateId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUsers.clsUsersEN.Password">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUsers.clsUsersEN.IdentityID">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUsers.clsUsersEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUsers.clsUsersEN.CardNo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUsers.clsUsersEN.IsLeaved">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUsers.clsUsersEN.OptDate">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUsers.clsUsersEN.OptUser">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUsers.clsUsersEN.StuIdTeacherId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUsers.clsUsersEN.id_GradeBase">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUsers.clsUsersEN.Card_State">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUsers.clsUsersEN.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUsers.clsUsersEN.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceUsers.clsUsersEN.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceViewPotence.clsViewPotenceEN">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferenceViewPotence.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceViewPotence.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceViewPotence.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceViewPotence.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceViewPotence.clsViewPotenceEN.mId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceViewPotence.clsViewPotenceEN.ViewId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceViewPotence.clsViewPotenceEN.PrjId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceViewPotence.clsViewPotenceEN.PotenceId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceViewPotence.clsViewPotenceEN.Level">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceViewPotence.clsViewPotenceEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceViewPotence.clsViewPotenceEN.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceViewPotence.clsViewPotenceEN.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferenceViewPotence.clsViewPotenceEN.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferencevPrjFileRela.clsvPrjFileRelaEN">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferencevPrjFileRela.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjFileRela.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjFileRela.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjFileRela.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjFileRela.clsvPrjFileRelaEN.mId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjFileRela.clsvPrjFileRelaEN.PrjId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjFileRela.clsvPrjFileRelaEN.PrjName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjFileRela.clsvPrjFileRelaEN.FileName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjFileRela.clsvPrjFileRelaEN.Version">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjFileRela.clsvPrjFileRelaEN.FilePath">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjFileRela.clsvPrjFileRelaEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjFileRela.clsvPrjFileRelaEN.UpdUserId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjFileRela.clsvPrjFileRelaEN.IsNeedDownLoad">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjFileRela.clsvPrjFileRelaEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjFileRela.clsvPrjFileRelaEN.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjFileRela.clsvPrjFileRelaEN.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjFileRela.clsvPrjFileRelaEN.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferencevPrjSite4DownLoad.clsvPrjSite4DownLoadEN">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferencevPrjSite4DownLoad.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjSite4DownLoad.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjSite4DownLoad.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjSite4DownLoad.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjSite4DownLoad.clsvPrjSite4DownLoadEN.PrjSiteId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjSite4DownLoad.clsvPrjSite4DownLoadEN.PrjSiteName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjSite4DownLoad.clsvPrjSite4DownLoadEN.PrjId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjSite4DownLoad.clsvPrjSite4DownLoadEN.PrjName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjSite4DownLoad.clsvPrjSite4DownLoadEN.FtpServer">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjSite4DownLoad.clsvPrjSite4DownLoadEN.FtpUserId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjSite4DownLoad.clsvPrjSite4DownLoadEN.FtpUserPassword">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjSite4DownLoad.clsvPrjSite4DownLoadEN.UpdUserId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjSite4DownLoad.clsvPrjSite4DownLoadEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjSite4DownLoad.clsvPrjSite4DownLoadEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjSite4DownLoad.clsvPrjSite4DownLoadEN.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjSite4DownLoad.clsvPrjSite4DownLoadEN.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevPrjSite4DownLoad.clsvPrjSite4DownLoadEN.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferencevRelaOfPotenceAndSymbol.clsvRelaOfPotenceAndSymbolEN">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferencevRelaOfPotenceAndSymbol.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRelaOfPotenceAndSymbol.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRelaOfPotenceAndSymbol.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRelaOfPotenceAndSymbol.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRelaOfPotenceAndSymbol.clsvRelaOfPotenceAndSymbolEN.RelaMid">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRelaOfPotenceAndSymbol.clsvRelaOfPotenceAndSymbolEN.PotenceTypeName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRelaOfPotenceAndSymbol.clsvRelaOfPotenceAndSymbolEN.PrjId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRelaOfPotenceAndSymbol.clsvRelaOfPotenceAndSymbolEN.PotenceId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRelaOfPotenceAndSymbol.clsvRelaOfPotenceAndSymbolEN.PotenceName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRelaOfPotenceAndSymbol.clsvRelaOfPotenceAndSymbolEN.PrjName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRelaOfPotenceAndSymbol.clsvRelaOfPotenceAndSymbolEN.SymbolForProgramme">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRelaOfPotenceAndSymbol.clsvRelaOfPotenceAndSymbolEN.SymbolName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRelaOfPotenceAndSymbol.clsvRelaOfPotenceAndSymbolEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRelaOfPotenceAndSymbol.clsvRelaOfPotenceAndSymbolEN.PotenceTypeId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRelaOfPotenceAndSymbol.clsvRelaOfPotenceAndSymbolEN.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRelaOfPotenceAndSymbol.clsvRelaOfPotenceAndSymbolEN.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRelaOfPotenceAndSymbol.clsvRelaOfPotenceAndSymbolEN.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferencevRoleMenus.clsvRoleMenusEN">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferencevRoleMenus.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRoleMenus.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRoleMenus.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRoleMenus.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRoleMenus.clsvRoleMenusEN.mId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRoleMenus.clsvRoleMenusEN.RoleId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRoleMenus.clsvRoleMenusEN.RoleName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRoleMenus.clsvRoleMenusEN.MenuId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRoleMenus.clsvRoleMenusEN.MenuName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRoleMenus.clsvRoleMenusEN.UpMenuId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRoleMenus.clsvRoleMenusEN.UpMenuName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRoleMenus.clsvRoleMenusEN.LinkFile">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRoleMenus.clsvRoleMenusEN.ImgFile">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRoleMenus.clsvRoleMenusEN.OrderNum">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRoleMenus.clsvRoleMenusEN.IsDisp">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRoleMenus.clsvRoleMenusEN.IsLeafNode">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRoleMenus.clsvRoleMenusEN.MenuSetId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRoleMenus.clsvRoleMenusEN.MenuTitle">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRoleMenus.clsvRoleMenusEN.PageDispModeId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRoleMenus.clsvRoleMenusEN.PrjName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRoleMenus.clsvRoleMenusEN.MenuSetName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRoleMenus.clsvRoleMenusEN.PageDispModeName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRoleMenus.clsvRoleMenusEN.PrjId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRoleMenus.clsvRoleMenusEN.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRoleMenus.clsvRoleMenusEN.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevRoleMenus.clsvRoleMenusEN.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferencevUserDownLoadDetailLog.clsvUserDownLoadDetailLogEN">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferencevUserDownLoadDetailLog.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadDetailLog.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadDetailLog.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadDetailLog.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadDetailLog.clsvUserDownLoadDetailLogEN.mId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadDetailLog.clsvUserDownLoadDetailLogEN.UserDownLoadLogId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadDetailLog.clsvUserDownLoadDetailLogEN.PrjSiteId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadDetailLog.clsvUserDownLoadDetailLogEN.PrjSiteName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadDetailLog.clsvUserDownLoadDetailLogEN.PrjId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadDetailLog.clsvUserDownLoadDetailLogEN.PrjName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadDetailLog.clsvUserDownLoadDetailLogEN.UserId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadDetailLog.clsvUserDownLoadDetailLogEN.FileName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadDetailLog.clsvUserDownLoadDetailLogEN.Version">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadDetailLog.clsvUserDownLoadDetailLogEN.DownLownDate">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadDetailLog.clsvUserDownLoadDetailLogEN.IsSuccess">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadDetailLog.clsvUserDownLoadDetailLogEN.LogInfo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadDetailLog.clsvUserDownLoadDetailLogEN.FtpServer">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadDetailLog.clsvUserDownLoadDetailLogEN.FtpUserId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadDetailLog.clsvUserDownLoadDetailLogEN.FtpUserPassword">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadDetailLog.clsvUserDownLoadDetailLogEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadDetailLog.clsvUserDownLoadDetailLogEN.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadDetailLog.clsvUserDownLoadDetailLogEN.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadDetailLog.clsvUserDownLoadDetailLogEN.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferencevUserDownLoadLog.clsvUserDownLoadLogEN">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferencevUserDownLoadLog.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadLog.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadLog.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadLog.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadLog.clsvUserDownLoadLogEN.UserDownLoadLogId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadLog.clsvUserDownLoadLogEN.PrjSiteId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadLog.clsvUserDownLoadLogEN.PrjSiteName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadLog.clsvUserDownLoadLogEN.PrjId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadLog.clsvUserDownLoadLogEN.PrjName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadLog.clsvUserDownLoadLogEN.UserId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadLog.clsvUserDownLoadLogEN.DownLownDate">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadLog.clsvUserDownLoadLogEN.LogInfo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadLog.clsvUserDownLoadLogEN.IsSuccess">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadLog.clsvUserDownLoadLogEN.FtpServer">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadLog.clsvUserDownLoadLogEN.FtpUserId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadLog.clsvUserDownLoadLogEN.FtpUserPassword">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadLog.clsvUserDownLoadLogEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadLog.clsvUserDownLoadLogEN.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadLog.clsvUserDownLoadLogEN.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUserDownLoadLog.clsvUserDownLoadLogEN.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferencevUsers.clsvUsersEN">
+            <remarks/>
+        </member>
+        <member name="T:GeneralPlatform4WS.ServiceReferencevUsers.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsvUsersEN.UserId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsvUsersEN.UserName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsvUsersEN.DepartmentId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsvUsersEN.DepartmentName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsvUsersEN.UserStateId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsvUsersEN.UserStateName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsvUsersEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsvUsersEN.DepartmentAbbrName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsvUsersEN.DepartmentTypeId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsvUsersEN.DepartmentTypeName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsvUsersEN.IdentityDesc">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsvUsersEN.IdentityID">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsvUsersEN.SubjectTypeName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsvUsersEN.UpDepartmentId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsvUsersEN.UpDepartmentName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsvUsersEN.BeginYearMonth">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsvUsersEN.EndYearMonth">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsvUsersEN.GradeBaseID">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsvUsersEN.GradeBaseName">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsvUsersEN.id_GradeBase">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsvUsersEN.IsOffed">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsvUsersEN.CardNo">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsvUsersEN.StuIdTeacherId">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsvUsersEN.Card_State">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsvUsersEN.EnterSchoolDate">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsvUsersEN.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsvUsersEN.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:GeneralPlatform4WS.ServiceReferencevUsers.clsvUsersEN.IsCheckProperty">
+            <remarks/>
+        </member>
+    </members>
+</doc>

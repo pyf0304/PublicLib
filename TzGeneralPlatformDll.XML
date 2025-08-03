@@ -1,0 +1,2208 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>TzGeneralPlatformDll</name>
+    </assembly>
+    <members>
+        <member name="M:GeneralPlatform.Entity.clsUsers.ClearUpdateState">
+            <summary>
+            清除修改状态,即清空存储脏字段信息的HashTable列表.
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsUsers.UserId">
+            <summary>
+            用户ID
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsUsers.UserName">
+            <summary>
+            用户名
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsUsers.DepartmentId">
+            <summary>
+            部门Id
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsUsers.UserStateId">
+            <summary>
+            用户状态Id
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsUsers.Password">
+            <summary>
+            口令
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsUsers.Memo">
+            <summary>
+            备注
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform.Entity.clsUserRoles.ClearUpdateState">
+            <summary>
+            清除修改状态,即清空存储脏字段信息的HashTable列表.
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsUserRoles.RoleId">
+            <summary>
+            角色Id
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsUserRoles.RoleName">
+            <summary>
+            角色名称
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsUserRoles.PrjId">
+            <summary>
+            项目编号
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsUserRoles.Memo">
+            <summary>
+            备注
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform.Entity.clsRelaOfPotenceAndSymbol.ClearUpdateState">
+            <summary>
+            清除修改状态,即清空存储脏字段信息的HashTable列表.
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsRelaOfPotenceAndSymbol.RelaMid">
+            <summary>
+            流水号
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsRelaOfPotenceAndSymbol.PotenceId">
+            <summary>
+            权限ID
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsRelaOfPotenceAndSymbol.SymbolForProgramme">
+            <summary>
+            编程标志
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsRelaOfPotenceAndSymbol.SymbolName">
+            <summary>
+            标志名称
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsRelaOfPotenceAndSymbol.Memo">
+            <summary>
+            备注
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsRelaOfPotenceAndSymbol.PrjId">
+            <summary>
+            项目编号
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform.BusinessLogic.clsProjectsBL.GetDataTable_Projects(System.String)">
+            绑定下拉框的函数代码
+        </member>
+        <member name="M:GeneralPlatform.BusinessLogic.clsProjectsBL.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:GeneralPlatform.BusinessLogic.clsProjectsBL.CheckPropertyNew(GeneralPlatform.Entity.clsProjects)">
+            <summary>
+            检查字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform.BusinessLogic.clsPrjPotenceBL.CheckPropertyNew(GeneralPlatform.Entity.clsPrjPotence)">
+            <summary>
+            检查字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            </summary>
+        </member>
+        <member name="T:TzGeneralPlatformDll2.clsUsersEx">
+            <summary>
+            clsUsersEx 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUsers.AddnewUserss(System.Data.DataTable,System.String@)">
+            <summary>
+            把多条记录同时插入到表中!
+            </summary>
+            <param name="oDT"></param>
+            <param name="strResult"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUsers.UpdateMultiRec(System.String)">
+            <summary>
+            功能：修改多条记录
+            </summary>
+            <param name="strCondition"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUsers.DelUsers(System.String)">
+            <summary>
+            功能：删除多条记录，带条件的删除
+            </summary>
+            <param name="strCondition">需要删除的记录条件</param>
+            <returns>返回删除的记录0。</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUsers.GetUsersT(System.String)">
+            <summary>
+            功能：获取某一条件的DataTable，其中的代码转换成相应的名称
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUsers.GetUsersV(System.String)">
+            <summary>
+            功能：获取某一条件的相关表视图(View)
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="T:TzGeneralPlatformDll2.clsUserRolesEx">
+            <summary>
+            clsUserRolesEx 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserRoles.AddnewUserRoless(System.Data.DataTable,System.String@)">
+            <summary>
+            把多条记录同时插入到表中!
+            </summary>
+            <param name="oDT"></param>
+            <param name="strResult"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserRoles.UpdateMultiRec(System.String)">
+            <summary>
+            功能：修改多条记录
+            </summary>
+            <param name="strCondition"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserRoles.DelUserRoles(System.String)">
+            <summary>
+            功能：删除多条记录，带条件的删除
+            </summary>
+            <param name="strCondition">需要删除的记录条件</param>
+            <returns>返回删除的记录0。</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserRoles.GetUserRolesT(System.String)">
+            <summary>
+            功能：获取某一条件的DataTable，其中的代码转换成相应的名称
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserRoles.GetUserRolesV(System.String)">
+            <summary>
+            功能：获取某一条件的相关表视图(View)
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsvRoleMenus.IsExist(System.Int64)">
+            <summary>
+            判断当前表中是否存在给定关键字值的记录
+            </summary>
+            <param name="lngmId">给定的关键字值</param>
+            <returns>返回是否存在?</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsvRoleMenus.GetID(System.String)">
+            <summary>
+            获取当前表满足条件的所有记录的关键字值列表
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的关键字值列表</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsvRoleMenus.GetFirstID(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsvRoleMenus.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsvRoleMenus.mId">
+            <summary>
+            流水号
+            </summary>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsvRoleMenus.PrjId">
+            <summary>
+            项目编号
+            </summary>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsvRoleMenus.RoleId">
+            <summary>
+            角色Id
+            </summary>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsvRoleMenus.MenuId">
+            <summary>
+            菜单Id
+            </summary>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsvRoleMenus.MenuName">
+            <summary>
+            菜单名
+            </summary>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsvRoleMenus.UpMenuId">
+            <summary>
+            上级菜单Id
+            </summary>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsvRoleMenus.LinkFile">
+            <summary>
+            链接文件
+            </summary>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsvRoleMenus.ImgFile">
+            <summary>
+            图像文件
+            </summary>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsvRoleMenus.OrderNum">
+            <summary>
+            排序号
+            </summary>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsvRoleMenus.IsDisp">
+            <summary>
+            是否显示
+            </summary>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsvRoleMenus.IsLeafNode">
+            <summary>
+            是否叶子
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform.BusinessLogic.clsUsersBL.GetDataTable_Users(System.String)">
+            绑定下拉框的函数代码
+        </member>
+        <member name="M:GeneralPlatform.BusinessLogic.clsUsersBL.CheckPropertyNew(GeneralPlatform.Entity.clsUsers)">
+            <summary>
+            检查字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform.BusinessLogic.clsUsersBLEx.GetUsersAllSubObj(System.String,System.String)">
+            <summary>
+            获取用户的所有子对象列表
+            </summary>
+            <param name="strUserId">当前用户</param>
+            <param name="strPrjId">当前工程</param>
+            <returns>扩展用户对象，包括子对象列表</returns>
+        </member>
+        <member name="M:GeneralPlatform.BusinessLogic.clsUsersBLEx.GetUsersAllSubObj4CurrRole(GeneralPlatform.Entity.clsUsersEx,System.String,System.String,System.String)">
+            <summary>
+            获取用户的当前所选角色的所有子对象列表
+            </summary>
+            <param name="strUserId">当前用户</param>
+            <param name="strRoleId">当前角色</param>
+            <param name="strPrjId">当前工程</param>
+            <returns>扩展用户对象，包括子对象列表</returns>
+        </member>
+        <member name="M:GeneralPlatform.BusinessLogic.clsRelaOfPotenceAndSymbolBL.GetDataTable_RelaOfPotenceAndSymbol(System.String)">
+            绑定下拉框的函数代码
+        </member>
+        <member name="M:GeneralPlatform.BusinessLogic.clsRelaOfPotenceAndSymbolBL.CheckPropertyNew(GeneralPlatform.Entity.clsRelaOfPotenceAndSymbol)">
+            <summary>
+            检查字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUserRolesDA.AddNewRecord(GeneralPlatform.Entity.clsUserRoles)">
+            <summary>
+            添加新记录
+            </summary>
+            <returns>添加是否成功?</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUserRolesDA.AddNewRecordBySQL(GeneralPlatform.Entity.clsUserRoles)">
+            <summary>
+            功能：通过SQL命令来插入记录
+            主要用于上传文件时。
+            </summary>
+            <returns>如果插入成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUserRolesDA.AddNewRecordBySQL2(GeneralPlatform.Entity.clsUserRoles)">
+            <summary>
+            /// 功能：通过SQL命令来插入记录,该方式是优化方式
+            /// 优点:1、能够处理字段中的单撇问题；2、能够使字段值为NULL的字段无需插入
+            </summary>
+            <returns>如果插入成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUserRolesDA.AddNewRecordBySQL(GeneralPlatform.Entity.clsUserRoles,System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction)">
+            <summary>
+            功能：通过SQL命令来插入记录
+            主要用于上传文件时。
+            </summary>
+            <returns>如果插入成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUserRolesDA.AddNewRecordBySQL2(GeneralPlatform.Entity.clsUserRoles,System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction)">
+            <summary>
+            功能：通过SQL命令来插入记录
+            主要用于上传文件时。
+            </summary>
+            <returns>如果插入成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUserRolesDA.AddnewUserRoless(System.Data.DataTable,System.String@)">
+            <summary>
+            把多条记录同时插入到表中!
+            </summary>
+            <param name="oDT"></param>
+            <param name="strResult"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUserRolesDA.UpdateUserRolesBySP(GeneralPlatform.Entity.clsUserRoles)">
+            <summary>
+            /// 功能：通过存储过程(StoreProcedure)来修改记录
+            /// 缺点:1、不能支持事务处理.
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUserRolesDA.UpdateBySql(GeneralPlatform.Entity.clsUserRoles)">
+            <summary>
+            /// 功能：通过SQL命令来修改记录,该方式是非优化方式
+            /// 缺点:1、不能处理字段中的单撇问题；2、不能处理脏字段,即只有修改过的字段才需要修改同步到数据库.
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUserRolesDA.UpdateBySql2(GeneralPlatform.Entity.clsUserRoles)">
+            <summary>
+            /// 功能：通过SQL命令来修改记录,该方式是优化方式
+            /// 优点:1、能够处理字段中的单撇问题；2、能够处理脏字段,即只有修改过的字段才需要修改同步到数据库.
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUserRolesDA.UpdateBySql(GeneralPlatform.Entity.clsUserRoles,System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction)">
+            <summary>
+            /// 功能：通过SQL命令来修改记录,支持事务处理,该方式是非优化方式
+            /// 优点:1、支持事务处理.
+            /// 缺点:1、不能处理字段中的单撇问题；
+            ///      2、不能处理脏字段,即只有修改过的字段才需要修改同步到数据库;
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUserRolesDA.UpdateBySql2(GeneralPlatform.Entity.clsUserRoles,System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction)">
+            <summary>
+            /// 功能：通过SQL命令来修改记录,支持事务处理,该方式是优化方式
+            /// 优点:1、能够处理字段中的单撇问题；
+            ///      2、能够处理脏字段,即只有修改过的字段才需要修改同步到数据库;
+            ///      3、支持事务处理.
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUserRolesDA.DelUserRoles(System.String)">
+            <summary>
+            功能：删除多条记录，带条件的删除
+            </summary>
+            <param name="strCondition">需要删除的记录条件</param>
+            <returns>返回删除的记录0。</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUserRolesDA.GetUserRolesT(System.String)">
+            <summary>
+            功能：获取某一条件的DataTable，其中的代码转换成相应的名称
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUserRolesDA.GetUserRolesV(System.String)">
+            <summary>
+            功能：获取某一条件的相关表视图(View)
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUserRolesDA.IsExist(System.String)">
+            <summary>
+            判断当前表中是否存在给定关键字值的记录
+            </summary>
+            <param name="strRoleId">给定的关键字值</param>
+            <returns>返回是否存在?</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUserRolesDA.IsExistCondRec(System.String)">
+            <summary>
+            功能：判断是否存在某一条件的记录
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>如果存在就返回TRUE，否则返回FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUserRolesDA.CheckPropertyNew(GeneralPlatform.Entity.clsUserRoles)">
+            <summary>
+            检查字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUserRolesDA.GetID(System.String)">
+            <summary>
+            获取当前表满足条件的所有记录的关键字值列表
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的关键字值列表</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUserRolesDA.GetFirstID(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUserRolesDA.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="T:TzGeneralPlatformDll2.clsPubPara">
+            <summary>
+            clsPubPara 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjPotence.AddNewRecord">
+            <summary>
+            添加新记录
+            </summary>
+            <returns>添加是否成功?</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjPotence.AddNewRecordBySQL">
+            <summary>
+            功能：通过SQL命令来插入记录
+                  主要用于上传文件时。
+            </summary>
+            <returns>如果插入成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjPotence.AddnewPrjPotences(System.Data.DataTable,System.String@)">
+            <summary>
+            把多条记录同时插入到表中!
+            </summary>
+            <param name="oDT"></param>
+            <param name="strResult"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjPotence.UpdateMultiRec(System.String)">
+            <summary>
+            功能：修改多条记录
+            </summary>
+            <param name="strCondition"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjPotence.DelPrjPotence(System.String)">
+            <summary>
+            功能：删除多条记录，带条件的删除
+            </summary>
+            <param name="strCondition">需要删除的记录条件</param>
+            <returns>返回删除的记录0。</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjPotence.GetPrjPotenceT(System.String)">
+            <summary>
+            功能：获取某一条件的DataTable，其中的代码转换成相应的名称
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjPotence.GetPrjPotenceV(System.String)">
+            <summary>
+            功能：获取某一条件的相关表视图(View)
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjPotence.IsExist(System.String)">
+            <summary>
+            判断当前表中是否存在给定关键字值的记录
+            </summary>
+            <param name="strPotenceId">给定的关键字值</param>
+            <returns>返回是否存在?</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjPotence.CheckPropertyNew">
+            <summary>
+            检查字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            </summary>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjPotence.GetID(System.String)">
+            <summary>
+            获取当前表满足条件的所有记录的关键字值列表
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的关键字值列表</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjPotence.GetFirstID(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjPotence.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsPrjPotence.PotenceId">
+            <summary>
+            权限ID
+            </summary>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsPrjPotence.PrjId">
+            <summary>
+            项目编号
+            </summary>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsPrjPotence.PotenceName">
+            <summary>
+            权限名称
+            </summary>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsPrjPotence.PotenceTypeId">
+            <summary>
+            权限类型Id
+            </summary>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsPrjPotence.Memo">
+            <summary>
+            备注
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform.BusinessLogic.clsUserRolesBL.GetDataTable_UserRoles(System.String)">
+            绑定下拉框的函数代码
+        </member>
+        <member name="M:GeneralPlatform.BusinessLogic.clsUserRolesBL.CheckPropertyNew(GeneralPlatform.Entity.clsUserRoles)">
+            <summary>
+            检查字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform.Entity.clsProjects.ClearUpdateState">
+            <summary>
+            清除修改状态,即清空存储脏字段信息的HashTable列表.
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsProjects.PrjId">
+            <summary>
+            项目编号
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsProjects.PrjName">
+            <summary>
+            工程名
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsProjects.PrjDomain">
+            <summary>
+            工程域名
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsProjects.PrjMainDataBase">
+            <summary>
+            工程主数据库
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsProjects.IpAddress">
+            <summary>
+            IP地址
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsProjects.DataBaseUserId">
+            <summary>
+            数据库用户Id
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsProjects.DataBasePwd">
+            <summary>
+            数据库用户口令
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsProjects.UserId">
+            <summary>
+            用户ID
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsProjects.UpdDate">
+            <summary>
+            UpdDate
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsProjects.IsDefaultPrj">
+            <summary>
+            是否默认工程
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsProjects.Memo">
+            <summary>
+            备注
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUsersDA.AddNewRecord(GeneralPlatform.Entity.clsUsers)">
+            <summary>
+            添加新记录
+            </summary>
+            <returns>添加是否成功?</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUsersDA.AddNewRecordBySQL(GeneralPlatform.Entity.clsUsers)">
+            <summary>
+            功能：通过SQL命令来插入记录
+            主要用于上传文件时。
+            </summary>
+            <returns>如果插入成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUsersDA.AddNewRecordBySQL2(GeneralPlatform.Entity.clsUsers)">
+            <summary>
+            /// 功能：通过SQL命令来插入记录,该方式是优化方式
+            /// 优点:1、能够处理字段中的单撇问题；2、能够使字段值为NULL的字段无需插入
+            </summary>
+            <returns>如果插入成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUsersDA.AddNewRecordBySQL(GeneralPlatform.Entity.clsUsers,System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction)">
+            <summary>
+            功能：通过SQL命令来插入记录
+            主要用于上传文件时。
+            </summary>
+            <returns>如果插入成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUsersDA.AddNewRecordBySQL2(GeneralPlatform.Entity.clsUsers,System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction)">
+            <summary>
+            功能：通过SQL命令来插入记录
+            主要用于上传文件时。
+            </summary>
+            <returns>如果插入成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUsersDA.AddnewUserss(System.Data.DataTable,System.String@)">
+            <summary>
+            把多条记录同时插入到表中!
+            </summary>
+            <param name="oDT"></param>
+            <param name="strResult"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUsersDA.UpdateUsersBySP(GeneralPlatform.Entity.clsUsers)">
+            <summary>
+            /// 功能：通过存储过程(StoreProcedure)来修改记录
+            /// 缺点:1、不能支持事务处理.
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUsersDA.UpdateBySql(GeneralPlatform.Entity.clsUsers)">
+            <summary>
+            /// 功能：通过SQL命令来修改记录,该方式是非优化方式
+            /// 缺点:1、不能处理字段中的单撇问题；2、不能处理脏字段,即只有修改过的字段才需要修改同步到数据库.
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUsersDA.UpdateBySql2(GeneralPlatform.Entity.clsUsers)">
+            <summary>
+            /// 功能：通过SQL命令来修改记录,该方式是优化方式
+            /// 优点:1、能够处理字段中的单撇问题；2、能够处理脏字段,即只有修改过的字段才需要修改同步到数据库.
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUsersDA.UpdateBySql(GeneralPlatform.Entity.clsUsers,System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction)">
+            <summary>
+            /// 功能：通过SQL命令来修改记录,支持事务处理,该方式是非优化方式
+            /// 优点:1、支持事务处理.
+            /// 缺点:1、不能处理字段中的单撇问题；
+            ///      2、不能处理脏字段,即只有修改过的字段才需要修改同步到数据库;
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUsersDA.UpdateBySql2(GeneralPlatform.Entity.clsUsers,System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction)">
+            <summary>
+            /// 功能：通过SQL命令来修改记录,支持事务处理,该方式是优化方式
+            /// 优点:1、能够处理字段中的单撇问题；
+            ///      2、能够处理脏字段,即只有修改过的字段才需要修改同步到数据库;
+            ///      3、支持事务处理.
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUsersDA.DelUsers(System.String)">
+            <summary>
+            功能：删除多条记录，带条件的删除
+            </summary>
+            <param name="strCondition">需要删除的记录条件</param>
+            <returns>返回删除的记录0。</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUsersDA.GetUsersT(System.String)">
+            <summary>
+            功能：获取某一条件的DataTable，其中的代码转换成相应的名称
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUsersDA.GetUsersV(System.String)">
+            <summary>
+            功能：获取某一条件的相关表视图(View)
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUsersDA.IsExist(System.String)">
+            <summary>
+            判断当前表中是否存在给定关键字值的记录
+            </summary>
+            <param name="strUserId">给定的关键字值</param>
+            <returns>返回是否存在?</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUsersDA.IsExistCondRec(System.String)">
+            <summary>
+            功能：判断是否存在某一条件的记录
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>如果存在就返回TRUE，否则返回FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUsersDA.CheckPropertyNew(GeneralPlatform.Entity.clsUsers)">
+            <summary>
+            检查字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUsersDA.GetID(System.String)">
+            <summary>
+            获取当前表满足条件的所有记录的关键字值列表
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的关键字值列表</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUsersDA.GetFirstID(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsUsersDA.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserMenus.ClearUpdateState">
+            <summary>
+            清除修改状态,即清空存储脏字段信息的HashTable列表.
+            </summary>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserMenus.AddNewRecord">
+            <summary>
+            添加新记录
+            </summary>
+            <returns>添加是否成功?</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserMenus.AddNewRecordBySQL">
+            <summary>
+            功能：通过SQL命令来插入记录
+            主要用于上传文件时。
+            </summary>
+            <returns>如果插入成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserMenus.AddNewRecordBySQL2">
+            <summary>
+            /// 功能：通过SQL命令来插入记录,该方式是优化方式
+            /// 优点:1、能够处理字段中的单撇问题；2、能够使字段值为NULL的字段无需插入
+            </summary>
+            <returns>如果插入成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserMenus.AddNewRecordBySQL(System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction)">
+            <summary>
+            功能：通过SQL命令来插入记录
+            主要用于上传文件时。
+            </summary>
+            <returns>如果插入成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserMenus.AddNewRecordBySQL2(System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction)">
+            <summary>
+            功能：通过SQL命令来插入记录
+            主要用于上传文件时。
+            </summary>
+            <returns>如果插入成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserMenus.AddnewUserMenuss(System.Data.DataTable,System.String@)">
+            <summary>
+            把多条记录同时插入到表中!
+            </summary>
+            <param name="oDT"></param>
+            <param name="strResult"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserMenus.UpdateUserMenusBySP">
+            <summary>
+            /// 功能：通过存储过程(StoreProcedure)来修改记录
+            /// 缺点:1、不能支持事务处理.
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserMenus.UpdateBySql">
+            <summary>
+            /// 功能：通过SQL命令来修改记录,该方式是非优化方式
+            /// 缺点:1、不能处理字段中的单撇问题；2、不能处理脏字段,即只有修改过的字段才需要修改同步到数据库.
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserMenus.UpdateBySql2">
+            <summary>
+            /// 功能：通过SQL命令来修改记录,该方式是优化方式
+            /// 优点:1、能够处理字段中的单撇问题；2、能够处理脏字段,即只有修改过的字段才需要修改同步到数据库.
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserMenus.UpdateBySql(System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction)">
+            <summary>
+            /// 功能：通过SQL命令来修改记录,支持事务处理,该方式是非优化方式
+            /// 优点:1、支持事务处理.
+            /// 缺点:1、不能处理字段中的单撇问题；
+            ///      2、不能处理脏字段,即只有修改过的字段才需要修改同步到数据库;
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserMenus.UpdateBySql2(System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction)">
+            <summary>
+            /// 功能：通过SQL命令来修改记录,支持事务处理,该方式是优化方式
+            /// 优点:1、能够处理字段中的单撇问题；
+            ///      2、能够处理脏字段,即只有修改过的字段才需要修改同步到数据库;
+            ///      3、支持事务处理.
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserMenus.UpdateMultiRec(System.String)">
+            <summary>
+            功能：修改多条记录
+            </summary>
+            <param name="strCondition"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserMenus.DelUserMenus(System.String)">
+            <summary>
+            功能：删除多条记录，带条件的删除
+            </summary>
+            <param name="strCondition">需要删除的记录条件</param>
+            <returns>返回删除的记录0。</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserMenus.GetUserMenusT(System.String)">
+            <summary>
+            功能：获取某一条件的DataTable，其中的代码转换成相应的名称
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserMenus.GetUserMenusV(System.String)">
+            <summary>
+            功能：获取某一条件的相关表视图(View)
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserMenus.IsExist(System.Int64)">
+            <summary>
+            判断当前表中是否存在给定关键字值的记录
+            </summary>
+            <param name="lngmId">给定的关键字值</param>
+            <returns>返回是否存在?</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserMenus.CheckPropertyNew">
+            <summary>
+            检查字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            </summary>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserMenus.GetID(System.String)">
+            <summary>
+            获取当前表满足条件的所有记录的关键字值列表
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的关键字值列表</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserMenus.GetFirstID(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserMenus.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsUserMenus.mId">
+            <summary>
+            流水号
+            </summary>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsUserMenus.UserId">
+            <summary>
+            用户ID
+            </summary>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsUserMenus.PrjId">
+            <summary>
+            项目编号
+            </summary>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsUserMenus.IsUseRoleMenu">
+            <summary>
+            是否使用角色菜单
+            </summary>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsUserMenus.Memo">
+            <summary>
+            备注
+            </summary>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjMenus.AddNewRecord">
+            <summary>
+            添加新记录
+            </summary>
+            <returns>添加是否成功?</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjMenus.AddNewRecordBySQL">
+            <summary>
+            功能：通过SQL命令来插入记录
+            主要用于上传文件时。
+            </summary>
+            <returns>如果插入成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjMenus.AddNewRecordBySQL2">
+            <summary>
+            功能：通过SQL命令来插入记录
+            主要用于上传文件时。
+            </summary>
+            <returns>如果插入成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjMenus.AddNewRecordBySQL(System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction)">
+            <summary>
+            功能：通过SQL命令来插入记录
+            主要用于上传文件时。
+            </summary>
+            <returns>如果插入成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjMenus.AddNewRecordBySQL2(System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction)">
+            <summary>
+            功能：通过SQL命令来插入记录
+            主要用于上传文件时。
+            </summary>
+            <returns>如果插入成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjMenus.AddnewPrjMenuss(System.Data.DataTable,System.String@)">
+            <summary>
+            把多条记录同时插入到表中!
+            </summary>
+            <param name="oDT"></param>
+            <param name="strResult"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjMenus.UpdateMultiRec(System.String)">
+            <summary>
+            功能：修改多条记录
+            </summary>
+            <param name="strCondition"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjMenus.DelPrjMenus(System.String)">
+            <summary>
+            功能：删除多条记录，带条件的删除
+            </summary>
+            <param name="strCondition">需要删除的记录条件</param>
+            <returns>返回删除的记录0。</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjMenus.GetPrjMenusT(System.String)">
+            <summary>
+            功能：获取某一条件的DataTable，其中的代码转换成相应的名称
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjMenus.GetPrjMenusV(System.String)">
+            <summary>
+            功能：获取某一条件的相关表视图(View)
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjMenus.IsExist(System.String)">
+            <summary>
+            判断当前表中是否存在给定关键字值的记录
+            </summary>
+            <param name="strMenuId">给定的关键字值</param>
+            <returns>返回是否存在?</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjMenus.CheckPropertyNew">
+            <summary>
+            检查字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            </summary>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjMenus.GetID(System.String)">
+            <summary>
+            获取当前表满足条件的所有记录的关键字值列表
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的关键字值列表</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjMenus.GetFirstID(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjMenus.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsPrjMenus.MenuId">
+            <summary>
+            菜单Id
+            </summary>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsPrjMenus.MenuName">
+            <summary>
+            菜单名
+            </summary>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsPrjMenus.PrjId">
+            <summary>
+            项目编号
+            </summary>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsPrjMenus.UpMenuId">
+            <summary>
+            上级菜单Id
+            </summary>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsPrjMenus.LinkFile">
+            <summary>
+            链接文件
+            </summary>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsPrjMenus.ImgFile">
+            <summary>
+            图像文件
+            </summary>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsPrjMenus.RoleId">
+            <summary>
+            角色Id
+            </summary>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsPrjMenus.OrderNum">
+            <summary>
+            排序号
+            </summary>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.clsPrjMenus.IsLeafNode">
+            <summary>
+            是否叶子
+            </summary>
+        </member>
+        <member name="T:TzGeneralPlatformDll2.MenuAndPotence">
+            <summary>
+            Class1 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.WriteConfig">
+            <summary>
+            配置默认的Config文件
+            </summary>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.ReadConfig">
+            <summary>
+            读Config配置文件
+            </summary>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.UserLogin(System.String,System.String)">
+            <summary>
+            用户登录接口函数
+            </summary>
+            <param name="strUserId">用户号</param>
+            <param name="strUserPassword">用户口令</param>
+            <returns>正确返回 true</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.Get_UserStateId(System.String)">
+            <summary>
+            返回帐户当前状态号
+            </summary>
+            <param name="strUserId">帐户名</param>
+            <returns>状态号：01表示正常，02表示暂停，0表示没有该用户</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.Get_UserRoles(System.String)">
+            <summary>
+            获取该帐户在本系统中的角色列表，其中包含列：用户号 UserId ，姓名UserName， 角色号RoleId ，角色名称Role
+            </summary>
+            <param name="strUserId">用户号</param>
+            <returns>数据表，其中包含列：用户号 UserId ，姓名UserName， 角色号RoleId ，角色名称Role </returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.Get_UserRoleObjList(System.String,System.String)">
+            <summary>
+            获取该帐户在本系统中的角色列表，其中包含列：用户号 UserId ，姓名UserName， 角色号RoleId ，角色名称Role
+            </summary>
+            <param name="strUserId">用户号</param>
+            <returns>数据表，其中包含列：用户号 UserId ，姓名UserName， 角色号RoleId ，角色名称Role </returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.Get_UserRolePotence(System.String)">
+            <summary>
+            获取角色权限列表
+            </summary>
+            <param name="strRoleId"></param>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.GetRoleIdByPotenceId(System.Collections.ArrayList)">
+            <summary>
+            根据权限类型获取权限列表
+            </summary>
+            <param name="strPotenceTypeId">权限类型ID</param>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.GetRoleIdByPotenceTypeId(System.String)">
+            <summary>
+            根据权限类型获取权限列表
+            </summary>
+            <param name="strPotenceTypeId">权限类型ID</param>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.GetRoleIdByPotenceTypeIdWithoutRoleIdList(System.String,System.Collections.ArrayList)">
+            <summary>
+            根据权限类型获取权限列表
+            </summary>
+            <param name="strPotenceTypeId">权限类型ID</param>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.GetPotenceByTypeId(System.String)">
+            <summary>
+            根据权限类型获取权限列表
+            </summary>
+            <param name="strPotenceTypeId">权限类型ID</param>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.Get_PotenceByRoleId(System.String)">
+            <summary>
+            获取角色权限列表
+            </summary>
+            <param name="strRoleId"></param>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.Get_PotenceLevel(System.String,System.String)">
+            <summary>
+            获取用户在当前页面的使用等级
+            </summary>
+            <param name="ViewId">界面编号</param>
+            <returns>返回等级号，0表示没有权使用</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.Get_PotenceLevel(System.String,System.Collections.ArrayList)">
+            <summary>
+            获取用户在当前页面的使用等级
+            </summary>
+            <param name="ViewId">界面编号</param>
+            <returns>返回等级号，0表示没有权使用</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.Get_PotenceSymbolForCurrentView(System.String,System.String)">
+            <summary>
+            获取用户在当前页面的使用标志
+            </summary>
+            <param name="ViewId">界面编号</param>
+            <returns>返回等级号，0表示没有权使用</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.Get_UserMenu4CurrentUser(System.String,System.String)">
+            <summary>
+            获取用户当前系统中的菜单
+            </summary>
+            <returns>以html形式返回的菜单</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.Get_UserMenu4CurrentUser_ThreeLayer(System.String,System.String)">
+            <summary>
+            获取用户当前系统中的菜单
+            </summary>
+            <returns>以html形式返回的菜单</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.Change_CurrentUserPassword(System.String,System.String,System.String)">
+            <summary>
+            修改当前用户的系统口令
+            </summary>
+            <param name="strOldPassword">用户当前的密码，用以验证</param>
+            <param name="strNewPassword">用户需要修改的新密码</param>
+            <returns>修改成功，返回true，失败返回false</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.Change_UserPassword(System.String,System.String,System.String,System.String)">
+            <summary>
+            修改给定用户的系统口令
+            </summary>
+            <param name="strOldPassword">用户当前的密码，用以验证</param>
+            <param name="strNewPassword">用户需要修改的新密码</param>
+            <returns>修改成功，返回true，失败返回false</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.Check_Login(System.String,System.String,System.String)">
+            <summary>
+            检查用户当前登陆信息是否正确
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.Get_CurrPrjRoles">
+            <summary>
+            获取当前项目的角色列表
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.Add_UserAndRoleIntoUsersForCurrPrj(System.String,System.String,System.String,System.String)">
+            <summary>
+            添加一个用户帐号,并设置角色
+            </summary>
+            <param name="UserId"></param>
+            <param name="UserName"></param>
+            <param name="Password"></param>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.Delete_RoleForUser(System.String,System.String)">
+            <summary>
+            为帐号删除一个角色
+            </summary>
+            <param name="UserId"></param>
+            <param name="RoleId"></param>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.DeleteUser(System.String,System.String@)">
+            <summary>
+            删除当前工程的一个用户帐号，只有当前用户帐号所有工程中均没有角色时，才能删除
+            </summary>
+            <param name="UserId"></param>
+            <param name="RoleId"></param>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.Add_RoleForUser(System.String,System.String)">
+            <summary>
+            为帐号添加一个当前项目中的角色
+            </summary>
+            <param name="UserId"></param>
+            <param name="RoleId"></param>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.Get_UserRoleRelationByJoinUsers1(System.String,System.String)">
+            <summary>
+            获取用户角色关系表
+            </summary>
+            <param name="strUserId">帐号</param>
+            <param name="strUserPrjId">项目号</param>
+            <returns>数据表</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.Get_UserRoleRelationByJoinUsersV(System.String,System.String)">
+            <summary>
+            获取用户角色关系表
+            </summary>
+            <param name="strUserId">帐号</param>
+            <param name="strUserPrjId">项目号</param>
+            <returns>数据表</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.clsUsers_funGetFldValue(System.String,System.String)">
+            <summary>
+            功能：获取当前表中的符合条件的某字段的值，以列表返回
+            </summary>
+            <param name="strFldName">字段名</param>
+            <param name="strCondition">条件串</param>
+            <returns>获取的字段值列表</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.clsUsers_IsExist(System.String)">
+            <summary>
+            是否存在一个帐户
+            </summary>
+            <param name="strUserId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.IsExistRoleIdForPrj(System.String,System.String)">
+            <summary>
+            系统是否存在一个角色
+            </summary>
+            <param name="strUserId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.AddaUserIntoUsers(System.String,System.String,System.String)">
+            <summary>
+            添加一个用户帐号
+            </summary>
+            <param name="strUserId"></param>
+            <param name="strUserName"></param>
+            <param name="strPassword"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.AddRoleIdForUser(System.String,System.String,System.String)">
+            <summary>
+            为帐户增加一个角色
+            </summary>
+            <param name="strUserId"></param>
+            <param name="strRoleId"></param>
+            <param name="strPrjId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.DelRoleIdForUser(System.String,System.String,System.String)">
+            <summary>
+            为帐户删除一个角色
+            </summary>
+            <param name="strUserId"></param>
+            <param name="strRoleId"></param>
+            <param name="strPrjId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.Delete_AllRoleForUser(System.String,System.String)">
+            <summary>
+            为帐户删除所有角色
+            </summary>
+            <param name="strUserId"></param>
+            <param name="strRoleId"></param>
+            <param name="strPrjId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.getTodayStr(System.Int32)">
+            <summary>
+            功能：获取当前日期的字符串
+            日期格式：
+               日期的字符串的格式有三种：
+            	1、YYYYMMDD。	例如20050120
+            	2、YYYY-MM-DD	例如2005-01-20
+            	3、YYYY/MM/DD	例如2005/01/20
+            </summary>
+            <param name="intFormat">日期格式，共有3种，传入参数0,1，2
+            						参数不同，函数返回值就不同，
+            						参见上面的日期格式
+            </param>
+            <returns>返回当前日期的字符串</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.clsUserGroupPotence_GetUserGroupPotence(System.String)">
+            <summary>
+            通过条件获取用户组权限
+            </summary>
+            <param name="strCondition"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.clsRoleMenusEx_GetUpMenuTable(System.String,System.String)">
+            <summary>
+            获取当前角色的顶层菜单列表，以DATATABLE的形式返回
+            </summary>
+            <param name="strCondtion"></param>
+            <returns>以DATATABLE形式表示的顶层菜单列表</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.clsRoleMenusEx_GetSubMenuTable(System.String,System.String)">
+            <summary>
+            获取当前角色的顶层菜单列表，以DATATABLE的形式返回
+            </summary>
+            <param name="strCondtion"></param>
+            <returns>以DATATABLE形式表示的顶层菜单列表</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.clsUserMenus_funGetFldValue(System.String,System.String)">
+            <summary>
+            功能：获取当前表中的符合条件的某字段的值，以列表返回
+            </summary>
+            <param name="strFldName">字段名</param>
+            <param name="strCondition">条件串</param>
+            <returns>获取的字段值列表</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.clsUsers_funSetFldValue(System.String,System.String,System.String)">
+            <summary>
+            功能：设置当前表中的符合条件的某字段的值
+            </summary>
+            <param name="strFldName">字段名</param>
+            <param name="strValue">值</param>
+            <param name="strCondition">条件串</param>
+            <returns>影响的记录数</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.clsUsers_IsExistCondRec(System.String)">
+            <summary>
+            功能：判断是否存在某一条件的记录
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>如果存在就返回TRUE，否则返回FALSE</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.clsUsers_funGetRecCountByCond(System.String)">
+            <summary>
+            功能：获取当前表中满足条件的记录数
+            </summary>
+            <param name="strCondtion">所给定的记录条件</param>
+            <returns>记录数，为整型</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.Get_RolesOfPrj(System.String)">
+            <summary>
+            获取系统的角色列表
+            </summary>
+            <param name="PrjId">项目编号</param>
+            <returns>数据表</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.Get_RoleObjListOfPrj(System.String)">
+            <summary>
+            获取系统的角色对象列表
+            </summary>
+            <param name="PrjId">项目编号</param>
+            <returns>数据表</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.Get_RoleUserRelationObjListOfPrj(System.String)">
+            <summary>
+            获取系统的角色用户关系对象列表
+            </summary>
+            <param name="PrjId">项目编号</param>
+            <returns>数据表</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.Get_UserObjListOfPrj(System.String)">
+            <summary>
+            获取系统的用户对象列表
+            </summary>
+            <param name="PrjId">项目编号</param>
+            <returns>对象列表</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.Get_UserDataTableOfPrj(System.String)">
+            <summary>
+            获取系统的用户对象列表
+            </summary>
+            <param name="PrjId">项目编号</param>
+            <returns>对象列表</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.Get_DepartMentObjList">
+            <summary>
+            获取所有部门的对象列表
+            </summary>
+            <returns>对象列表</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.Get_UserStateObjList">
+            <summary>
+            获取用户状态对象列表
+            </summary>
+            <returns>对象列表</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.MenuAndPotence.Get_DepartMentDataTable">
+            <summary>
+            获取所有部门的对象列表
+            </summary>
+            <returns>对象列表</returns>
+        </member>
+        <member name="P:TzGeneralPlatformDll2.MenuAndPotence.ConfigFile">
+            <summary>
+            读写属性，设置FileSvrCfg文件的路径
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform.Entity.clsUsersEx.arrUserRoleObjLst">
+            <summary>
+            当前用户的角色对象列表
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform.Entity.clsUsersEx.arrPrjPotenceObjLst">
+            <summary>
+            当前用户的所有权限对象
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform.Entity.clsUsersEx.arrPrjPotenceAndSymbolObjLst">
+            <summary>
+            当前用户的所有权限标志对象列表
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform.Entity.clsUsersEx.arrPrjPotenceObjLst4CurrRole">
+            <summary>
+            当前用户的当前所选角色的所有权限对象
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform.Entity.clsUsersEx.arrPrjPotenceAndSymbolObjLst4CurrRole">
+            <summary>
+            当前用户的当前所选角色的所有权限标志对象列表
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsUsersEx.RoleId">
+            <summary>
+            当前所选角色
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsProjectsDA.AddNewRecord(GeneralPlatform.Entity.clsProjects)">
+            <summary>
+            添加新记录
+            </summary>
+            <returns>添加是否成功?</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsProjectsDA.AddNewRecordBySQL(GeneralPlatform.Entity.clsProjects)">
+            <summary>
+            功能：通过SQL命令来插入记录
+            主要用于上传文件时。
+            </summary>
+            <returns>如果插入成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsProjectsDA.AddNewRecordBySQL2(GeneralPlatform.Entity.clsProjects)">
+            <summary>
+            /// 功能：通过SQL命令来插入记录,该方式是优化方式
+            /// 优点:1、能够处理字段中的单撇问题；2、能够使字段值为NULL的字段无需插入
+            </summary>
+            <returns>如果插入成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsProjectsDA.AddNewRecordBySQL(GeneralPlatform.Entity.clsProjects,System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction)">
+            <summary>
+            功能：通过SQL命令来插入记录
+            主要用于上传文件时。
+            </summary>
+            <returns>如果插入成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsProjectsDA.AddNewRecordBySQL2(GeneralPlatform.Entity.clsProjects,System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction)">
+            <summary>
+            功能：通过SQL命令来插入记录
+            主要用于上传文件时。
+            </summary>
+            <returns>如果插入成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsProjectsDA.AddnewProjectss(System.Data.DataTable,System.String@)">
+            <summary>
+            把多条记录同时插入到表中!
+            </summary>
+            <param name="oDT"></param>
+            <param name="strResult"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsProjectsDA.UpdateProjectsBySP(GeneralPlatform.Entity.clsProjects)">
+            <summary>
+            /// 功能：通过存储过程(StoreProcedure)来修改记录
+            /// 缺点:1、不能支持事务处理.
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsProjectsDA.UpdateBySql(GeneralPlatform.Entity.clsProjects)">
+            <summary>
+            /// 功能：通过SQL命令来修改记录,该方式是非优化方式
+            /// 缺点:1、不能处理字段中的单撇问题；2、不能处理脏字段,即只有修改过的字段才需要修改同步到数据库.
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsProjectsDA.UpdateBySql2(GeneralPlatform.Entity.clsProjects)">
+            <summary>
+            /// 功能：通过SQL命令来修改记录,该方式是优化方式
+            /// 优点:1、能够处理字段中的单撇问题；2、能够处理脏字段,即只有修改过的字段才需要修改同步到数据库.
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsProjectsDA.UpdateBySql(GeneralPlatform.Entity.clsProjects,System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction)">
+            <summary>
+            /// 功能：通过SQL命令来修改记录,支持事务处理,该方式是非优化方式
+            /// 优点:1、支持事务处理.
+            /// 缺点:1、不能处理字段中的单撇问题；
+            ///      2、不能处理脏字段,即只有修改过的字段才需要修改同步到数据库;
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsProjectsDA.UpdateBySql2(GeneralPlatform.Entity.clsProjects,System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction)">
+            <summary>
+            /// 功能：通过SQL命令来修改记录,支持事务处理,该方式是优化方式
+            /// 优点:1、能够处理字段中的单撇问题；
+            ///      2、能够处理脏字段,即只有修改过的字段才需要修改同步到数据库;
+            ///      3、支持事务处理.
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsProjectsDA.DelProjects(System.String)">
+            <summary>
+            功能：删除多条记录，带条件的删除
+            </summary>
+            <param name="strCondition">需要删除的记录条件</param>
+            <returns>返回删除的记录0。</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsProjectsDA.GetProjectsT(System.String)">
+            <summary>
+            功能：获取某一条件的DataTable，其中的代码转换成相应的名称
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsProjectsDA.GetProjectsV(System.String)">
+            <summary>
+            功能：获取某一条件的相关表视图(View)
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsProjectsDA.IsExist(System.String)">
+            <summary>
+            判断当前表中是否存在给定关键字值的记录
+            </summary>
+            <param name="strPrjId">给定的关键字值</param>
+            <returns>返回是否存在?</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsProjectsDA.IsExistCondRec(System.String)">
+            <summary>
+            功能：判断是否存在某一条件的记录
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>如果存在就返回TRUE，否则返回FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsProjectsDA.CheckPropertyNew(GeneralPlatform.Entity.clsProjects)">
+            <summary>
+            检查字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsProjectsDA.GetID(System.String)">
+            <summary>
+            获取当前表满足条件的所有记录的关键字值列表
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的关键字值列表</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsProjectsDA.GetFirstID(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsProjectsDA.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsPrjPotenceDA.AddNewRecord(GeneralPlatform.Entity.clsPrjPotence)">
+            <summary>
+            添加新记录
+            </summary>
+            <returns>添加是否成功?</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsPrjPotenceDA.AddNewRecordBySQL(GeneralPlatform.Entity.clsPrjPotence)">
+            <summary>
+            功能：通过SQL命令来插入记录
+            主要用于上传文件时。
+            </summary>
+            <returns>如果插入成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsPrjPotenceDA.AddNewRecordBySQL2(GeneralPlatform.Entity.clsPrjPotence)">
+            <summary>
+            /// 功能：通过SQL命令来插入记录,该方式是优化方式
+            /// 优点:1、能够处理字段中的单撇问题；2、能够使字段值为NULL的字段无需插入
+            </summary>
+            <returns>如果插入成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsPrjPotenceDA.AddNewRecordBySQL(GeneralPlatform.Entity.clsPrjPotence,System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction)">
+            <summary>
+            功能：通过SQL命令来插入记录
+            主要用于上传文件时。
+            </summary>
+            <returns>如果插入成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsPrjPotenceDA.AddNewRecordBySQL2(GeneralPlatform.Entity.clsPrjPotence,System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction)">
+            <summary>
+            功能：通过SQL命令来插入记录
+            主要用于上传文件时。
+            </summary>
+            <returns>如果插入成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsPrjPotenceDA.AddnewPrjPotences(System.Data.DataTable,System.String@)">
+            <summary>
+            把多条记录同时插入到表中!
+            </summary>
+            <param name="oDT"></param>
+            <param name="strResult"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsPrjPotenceDA.UpdatePrjPotenceBySP(GeneralPlatform.Entity.clsPrjPotence)">
+            <summary>
+            /// 功能：通过存储过程(StoreProcedure)来修改记录
+            /// 缺点:1、不能支持事务处理.
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsPrjPotenceDA.UpdateBySql(GeneralPlatform.Entity.clsPrjPotence)">
+            <summary>
+            /// 功能：通过SQL命令来修改记录,该方式是非优化方式
+            /// 缺点:1、不能处理字段中的单撇问题；2、不能处理脏字段,即只有修改过的字段才需要修改同步到数据库.
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsPrjPotenceDA.UpdateBySql2(GeneralPlatform.Entity.clsPrjPotence)">
+            <summary>
+            /// 功能：通过SQL命令来修改记录,该方式是优化方式
+            /// 优点:1、能够处理字段中的单撇问题；2、能够处理脏字段,即只有修改过的字段才需要修改同步到数据库.
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsPrjPotenceDA.UpdateBySql(GeneralPlatform.Entity.clsPrjPotence,System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction)">
+            <summary>
+            /// 功能：通过SQL命令来修改记录,支持事务处理,该方式是非优化方式
+            /// 优点:1、支持事务处理.
+            /// 缺点:1、不能处理字段中的单撇问题；
+            ///      2、不能处理脏字段,即只有修改过的字段才需要修改同步到数据库;
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsPrjPotenceDA.UpdateBySql2(GeneralPlatform.Entity.clsPrjPotence,System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction)">
+            <summary>
+            /// 功能：通过SQL命令来修改记录,支持事务处理,该方式是优化方式
+            /// 优点:1、能够处理字段中的单撇问题；
+            ///      2、能够处理脏字段,即只有修改过的字段才需要修改同步到数据库;
+            ///      3、支持事务处理.
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsPrjPotenceDA.DelPrjPotence(System.String)">
+            <summary>
+            功能：删除多条记录，带条件的删除
+            </summary>
+            <param name="strCondition">需要删除的记录条件</param>
+            <returns>返回删除的记录0。</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsPrjPotenceDA.GetPrjPotenceT(System.String)">
+            <summary>
+            功能：获取某一条件的DataTable，其中的代码转换成相应的名称
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsPrjPotenceDA.GetPrjPotenceV(System.String)">
+            <summary>
+            功能：获取某一条件的相关表视图(View)
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsPrjPotenceDA.IsExist(System.String)">
+            <summary>
+            判断当前表中是否存在给定关键字值的记录
+            </summary>
+            <param name="strPotenceId">给定的关键字值</param>
+            <returns>返回是否存在?</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsPrjPotenceDA.IsExistCondRec(System.String)">
+            <summary>
+            功能：判断是否存在某一条件的记录
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>如果存在就返回TRUE，否则返回FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsPrjPotenceDA.CheckPropertyNew(GeneralPlatform.Entity.clsPrjPotence)">
+            <summary>
+            检查字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsPrjPotenceDA.GetID(System.String)">
+            <summary>
+            获取当前表满足条件的所有记录的关键字值列表
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的关键字值列表</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsPrjPotenceDA.GetFirstID(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsPrjPotenceDA.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="T:TzGeneralPlatformDll2.clsTSysPara">
+            <summary>
+            clsSysPara 的摘要说明。
+            </summary>
+        </member>
+        <member name="F:TzGeneralPlatformDll2.clsTSysPara.strXmlSpParaFileName">
+            <summary>
+            用于定义SQL存储过程的XML文件名称
+            </summary>
+        </member>
+        <member name="F:TzGeneralPlatformDll2.clsTSysPara.strConnectStrName">
+            连接串名称
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsDepartmentInfo.AddnewDepartmentInfos(System.Data.DataTable,System.String@)">
+            <summary>
+            把多条记录同时插入到表中!
+            </summary>
+            <param name="oDT"></param>
+            <param name="strResult"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsDepartmentInfo.UpdateMultiRec(System.String)">
+            <summary>
+            功能：修改多条记录
+            </summary>
+            <param name="strCondition"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsDepartmentInfo.DelDepartmentInfo(System.String)">
+            <summary>
+            功能：删除多条记录，带条件的删除
+            </summary>
+            <param name="strCondition">需要删除的记录条件</param>
+            <returns>返回删除的记录0。</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsDepartmentInfo.GetDepartmentInfoT(System.String)">
+            <summary>
+            功能：获取某一条件的DataTable，其中的代码转换成相应的名称
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsDepartmentInfo.GetDepartmentInfoV(System.String)">
+            <summary>
+            功能：获取某一条件的相关表视图(View)
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="T:TzGeneralPlatformDll2.clsPrjMenusEx">
+            <summary>
+            clsPrjMenusEx 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjMenusEx.getTopMenuCount(System.String)">
+            <summary>
+            获取某工程的顶层菜单数
+            </summary>
+            <param name="strPrjId">需要计算顶层菜单数的工程号</param>
+            <returns>工程的顶层菜单数</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjMenusEx.getSubMenuCount(System.String,System.String)">
+            <summary>
+            获取某工程、某顶层下的子菜单数
+            </summary>
+            <param name="strPrjId">需要计算顶层子菜单数的工程号</param>
+            <param name="strUpMenuId">需要计算顶层的子菜单数的顶层菜单号</param>
+            <returns>工程中某顶层的子菜单数</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjMenusEx.getNewSubMenuOrderNum(System.String,System.String)">
+            <summary>
+            获取新的子菜单的序号
+            </summary>
+            <param name="strPrjId"></param>
+            <param name="strUpMenuId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjMenusEx.DownOrderByOneForTopMenu(System.String,System.String)">
+            <summary>
+            功能：下降顶层菜单的序号，仅仅1步
+            </summary>
+            <param name="strPrjId">工程号</param>
+            <param name="strMenuId">顶层菜单号</param>
+            <returns>如果增1成功就返回true, 否则返回false</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjMenusEx.DownOrderByOneForSubMenu(System.String,System.String)">
+            <summary>
+            功能：子顶层菜单的序号，仅仅1步
+            </summary>
+            <param name="strPrjId">工程号</param>
+            <param name="strMenuId">顶层菜单号</param>
+            <returns>如果增1成功就返回true, 否则返回false</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjMenusEx.UpOrderByOneForTopMenu(System.String,System.String)">
+            <summary>
+            功能：上移顶层菜单的序号，仅仅1步
+            </summary>
+            <param name="strPrjId">工程号</param>
+            <param name="strMenuId">顶层菜单号</param>
+            <returns>如果增1成功就返回true, 否则返回false</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjMenusEx.UpOrderByOneForSubMenu(System.String,System.String)">
+            <summary>
+            功能：上移子顶层菜单的序号，仅仅1步
+            </summary>
+            <param name="strPrjId">工程号</param>
+            <param name="strMenuId">子菜单号</param>
+            <returns>如果增1成功就返回true, 否则返回false</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjMenusEx.UpOrderByOne(System.String,System.Int32)">
+            <summary>
+            功能：上升序号，仅仅1步
+            </summary>
+            <param name="strViewId">界面ID</param>
+            <param name="intStepIndex">当前步骤序号</param>
+            <returns>如果增1成功就返回true, 否则返回false.</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsPrjMenusEx.GetViewOptStepsT(System.String,System.String)">
+            <summary>
+            功能：获取某一条件的DataTable，其中的代码转换成相应的名称
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="M:GeneralPlatform.Entity.clsPrjPotence.ClearUpdateState">
+            <summary>
+            清除修改状态,即清空存储脏字段信息的HashTable列表.
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsPrjPotence.PotenceId">
+            <summary>
+            权限ID
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsPrjPotence.PrjId">
+            <summary>
+            项目编号
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsPrjPotence.PotenceName">
+            <summary>
+            权限名称
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsPrjPotence.PotenceTypeId">
+            <summary>
+            权限类型Id
+            </summary>
+        </member>
+        <member name="P:GeneralPlatform.Entity.clsPrjPotence.Memo">
+            <summary>
+            备注
+            </summary>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserState.AddnewUserStates(System.Data.DataTable,System.String@)">
+            <summary>
+            把多条记录同时插入到表中!
+            </summary>
+            <param name="oDT"></param>
+            <param name="strResult"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserState.UpdateMultiRec(System.String)">
+            <summary>
+            功能：修改多条记录
+            </summary>
+            <param name="strCondition"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserState.DelUserState(System.String)">
+            <summary>
+            功能：删除多条记录，带条件的删除
+            </summary>
+            <param name="strCondition">需要删除的记录条件</param>
+            <returns>返回删除的记录0。</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserState.GetUserStateT(System.String)">
+            <summary>
+            功能：获取某一条件的DataTable，其中的代码转换成相应的名称
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserState.GetUserStateV(System.String)">
+            <summary>
+            功能：获取某一条件的相关表视图(View)
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="T:GeneralPlatform.Entity.SysPara.clsSysPara">
+            <summary>
+            clsSysPara 的摘要说明。
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform.Entity.SysPara.clsSysPara.strXmlSpParaFileName">
+            <summary>
+            用于定义SQL存储过程的XML文件名称
+            </summary>
+        </member>
+        <member name="F:GeneralPlatform.Entity.SysPara.clsSysPara.strConnectStrName">
+            连接串名称
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsProjects.AddnewProjectss(System.Data.DataTable,System.String@)">
+            <summary>
+            把多条记录同时插入到表中!
+            </summary>
+            <param name="oDT"></param>
+            <param name="strResult"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsProjects.UpdateMultiRec(System.String)">
+            <summary>
+            功能：修改多条记录
+            </summary>
+            <param name="strCondition"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsProjects.DelProjects(System.String)">
+            <summary>
+            功能：删除多条记录，带条件的删除
+            </summary>
+            <param name="strCondition">需要删除的记录条件</param>
+            <returns>返回删除的记录0。</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsProjects.GetProjectsT(System.String)">
+            <summary>
+            功能：获取某一条件的DataTable，其中的代码转换成相应的名称
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsProjects.GetProjectsV(System.String)">
+            <summary>
+            功能：获取某一条件的相关表视图(View)
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsRelaOfPotenceAndSymbolDA.AddNewRecord(GeneralPlatform.Entity.clsRelaOfPotenceAndSymbol)">
+            <summary>
+            添加新记录
+            </summary>
+            <returns>添加是否成功?</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsRelaOfPotenceAndSymbolDA.AddNewRecordBySQL(GeneralPlatform.Entity.clsRelaOfPotenceAndSymbol)">
+            <summary>
+            功能：通过SQL命令来插入记录
+            主要用于上传文件时。
+            </summary>
+            <returns>如果插入成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsRelaOfPotenceAndSymbolDA.AddNewRecordBySQL2(GeneralPlatform.Entity.clsRelaOfPotenceAndSymbol)">
+            <summary>
+            /// 功能：通过SQL命令来插入记录,该方式是优化方式
+            /// 优点:1、能够处理字段中的单撇问题；2、能够使字段值为NULL的字段无需插入
+            </summary>
+            <returns>如果插入成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsRelaOfPotenceAndSymbolDA.AddNewRecordBySQL(GeneralPlatform.Entity.clsRelaOfPotenceAndSymbol,System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction)">
+            <summary>
+            功能：通过SQL命令来插入记录
+            主要用于上传文件时。
+            </summary>
+            <returns>如果插入成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsRelaOfPotenceAndSymbolDA.AddNewRecordBySQL2(GeneralPlatform.Entity.clsRelaOfPotenceAndSymbol,System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction)">
+            <summary>
+            功能：通过SQL命令来插入记录
+            主要用于上传文件时。
+            </summary>
+            <returns>如果插入成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsRelaOfPotenceAndSymbolDA.AddnewRelaOfPotenceAndSymbols(System.Data.DataTable,System.String@)">
+            <summary>
+            把多条记录同时插入到表中!
+            </summary>
+            <param name="oDT"></param>
+            <param name="strResult"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsRelaOfPotenceAndSymbolDA.UpdateRelaOfPotenceAndSymbolBySP(GeneralPlatform.Entity.clsRelaOfPotenceAndSymbol)">
+            <summary>
+            /// 功能：通过存储过程(StoreProcedure)来修改记录
+            /// 缺点:1、不能支持事务处理.
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsRelaOfPotenceAndSymbolDA.UpdateBySql(GeneralPlatform.Entity.clsRelaOfPotenceAndSymbol)">
+            <summary>
+            /// 功能：通过SQL命令来修改记录,该方式是非优化方式
+            /// 缺点:1、不能处理字段中的单撇问题；2、不能处理脏字段,即只有修改过的字段才需要修改同步到数据库.
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsRelaOfPotenceAndSymbolDA.UpdateBySql2(GeneralPlatform.Entity.clsRelaOfPotenceAndSymbol)">
+            <summary>
+            /// 功能：通过SQL命令来修改记录,该方式是优化方式
+            /// 优点:1、能够处理字段中的单撇问题；2、能够处理脏字段,即只有修改过的字段才需要修改同步到数据库.
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsRelaOfPotenceAndSymbolDA.UpdateBySql(GeneralPlatform.Entity.clsRelaOfPotenceAndSymbol,System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction)">
+            <summary>
+            /// 功能：通过SQL命令来修改记录,支持事务处理,该方式是非优化方式
+            /// 优点:1、支持事务处理.
+            /// 缺点:1、不能处理字段中的单撇问题；
+            ///      2、不能处理脏字段,即只有修改过的字段才需要修改同步到数据库;
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsRelaOfPotenceAndSymbolDA.UpdateBySql2(GeneralPlatform.Entity.clsRelaOfPotenceAndSymbol,System.Data.SqlClient.SqlConnection,System.Data.SqlClient.SqlTransaction)">
+            <summary>
+            /// 功能：通过SQL命令来修改记录,支持事务处理,该方式是优化方式
+            /// 优点:1、能够处理字段中的单撇问题；
+            ///      2、能够处理脏字段,即只有修改过的字段才需要修改同步到数据库;
+            ///      3、支持事务处理.
+            </summary>
+            <returns>如果修改成功则返回TRUE，否则为FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsRelaOfPotenceAndSymbolDA.DelRelaOfPotenceAndSymbol(System.String)">
+            <summary>
+            功能：删除多条记录，带条件的删除
+            </summary>
+            <param name="strCondition">需要删除的记录条件</param>
+            <returns>返回删除的记录0。</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsRelaOfPotenceAndSymbolDA.GetRelaOfPotenceAndSymbolT(System.String)">
+            <summary>
+            功能：获取某一条件的DataTable，其中的代码转换成相应的名称
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsRelaOfPotenceAndSymbolDA.GetRelaOfPotenceAndSymbolV(System.String)">
+            <summary>
+            功能：获取某一条件的相关表视图(View)
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsRelaOfPotenceAndSymbolDA.IsExist(System.Int64)">
+            <summary>
+            判断当前表中是否存在给定关键字值的记录
+            </summary>
+            <param name="lngRelaMid">给定的关键字值</param>
+            <returns>返回是否存在?</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsRelaOfPotenceAndSymbolDA.IsExistCondRec(System.String)">
+            <summary>
+            功能：判断是否存在某一条件的记录
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>如果存在就返回TRUE，否则返回FALSE</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsRelaOfPotenceAndSymbolDA.CheckPropertyNew(GeneralPlatform.Entity.clsRelaOfPotenceAndSymbol)">
+            <summary>
+            检查字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            </summary>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsRelaOfPotenceAndSymbolDA.GetID(System.String)">
+            <summary>
+            获取当前表满足条件的所有记录的关键字值列表
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的关键字值列表</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsRelaOfPotenceAndSymbolDA.GetFirstID(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:GeneralPlatform.DAL.clsRelaOfPotenceAndSymbolDA.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            </summary>
+            <param name="strCondtion">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="F:TzGeneralPlatformDll2.clsUserRoleRelation.mlngmId">
+            该函数不存在:
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserRoleRelation.AddnewUserRoleRelations(System.Data.DataTable,System.String@)">
+            <summary>
+            把多条记录同时插入到表中!
+            </summary>
+            <param name="oDT"></param>
+            <param name="strResult"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserRoleRelation.UpdateMultiRec(System.String)">
+            <summary>
+            功能：修改多条记录
+            </summary>
+            <param name="strCondition"></param>
+            <returns></returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserRoleRelation.DelUserRoleRelation(System.String)">
+            <summary>
+            功能：删除多条记录，带条件的删除
+            </summary>
+            <param name="strCondition">需要删除的记录条件</param>
+            <returns>返回删除的记录0。</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserRoleRelation.GetUserRoleRelationT(System.String)">
+            <summary>
+            功能：获取某一条件的DataTable，其中的代码转换成相应的名称
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+        <member name="M:TzGeneralPlatformDll2.clsUserRoleRelation.GetUserRoleRelationV(System.String)">
+            <summary>
+            功能：获取某一条件的相关表视图(View)
+            </summary>
+            <param name="strCondition">条件串</param>
+            <returns>返回已经转换代码的DataTable</returns>
+        </member>
+    </members>
+</doc>

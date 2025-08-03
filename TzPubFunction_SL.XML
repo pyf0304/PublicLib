@@ -1,0 +1,1304 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>TzPubFunction_SL</name>
+    </assembly>
+    <members>
+        <member name="T:com.taishsoft.commexception.clsDbObjException">
+            <summary>
+            clsDbObjException 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.common.clsAggregate">
+            <summary>
+            clsAggregate 的摘要说明。
+            该类专门用处理一些集合方面的函数
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.common.clsAggregate.TwoAggrDiff(System.Collections.Generic.List{System.Object},System.Collections.Generic.List{System.Object})">
+            <summary>
+            求两个集合的差集
+            </summary>
+            <param name="arrAllSet">母集：是原集合中所有的元素</param>
+            <param name="arrSubSet">是某一子集</param>
+            <returns>母集减去子集得到的差</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsAggregate.UniteTwoAggr(System.Collections.Generic.List{System.Object}@,System.Collections.Generic.List{System.Object})">
+            <summary>
+            求两个集合的并集
+            </summary>
+            <param name="arrSetA">母集：是原集合中所有的元素</param>
+            <param name="arrSetB">是某一子集</param>
+            <returns>母集减去子集得到的差</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsAggregate.IntersectTwoAggr(System.Collections.Generic.List{System.Object},System.Collections.Generic.List{System.Object})">
+            <summary>
+            求两个集合的交集
+            </summary>
+            <param name="arrSetA">子集A</param>
+            <param name="arrSetB">子集B</param>
+            <returns>两个子集的交集</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsArray.GetSqlInStrByArray(System.Collections.Generic.List{System.String},System.Boolean)">
+            <summary>
+            根据列表获取SQL中的IN串
+            </summary>
+            <param name="arrValues">关键字列表</param>
+            <param name="bolIsHaveQuote">是否有引号</param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsArray.Join(System.Collections.Generic.List{System.String},System.String)">
+            <summary>
+            把列表拼接成字符串，并可以指定分隔串
+            </summary>
+            <param name="arrValues">关键字列表</param>
+            <param name="strSplitStr">分隔串</param>
+            <returns>组合成的字符串</returns>
+        </member>
+        <member name="T:com.taishsoft.common.clsBoolObj_TrueOrFalse">
+            <summary>
+            Bind_TrueOrFalse 的摘要说明。//
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.common.clsCommonRegular">
+            <summary>
+            正则表达式类的摘要说明
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.common.clsCommonRegular.IsValidEmail(System.String,System.String@)">
+            <summary>
+            校验给定的值格式与电子邮箱是否相符
+            </summary>
+            <param name="SrcEmail"></param>
+            <param name="Error"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsCommonRegular.IsValidZip(System.String,System.String@)">
+            <summary>
+            校验给定的值格式与邮编是否相符
+            </summary>
+            <param name="SrcZip"></param>
+            <param name="Error"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsCommonRegular.IsValidSSN(System.String,System.String@)">
+            <summary>
+            校验给定的值格式与身份证是否相符
+            </summary>
+            <param name="SrcSSNField"></param>
+            <param name="Error"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsCommonRegular.GetUrlFieldError(System.String)">
+            <summary>
+            判断给定的值格式与URL是否相符
+            </summary>
+            <param name="ErrorField"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsCommonRegular.IsValidDate(System.String,System.String@)">
+            <summary>
+            判断给定的是否为日期类型
+            </summary>
+            <param name="SrcDate">给定的字符串</param>
+            <param name="Error"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsCommonRegular.IsValidNumber(System.String,System.String@)">
+            <summary>
+            判断给定的是否为数值型
+            </summary>
+            <param name="SrcNumber"></param>
+            <param name="Error"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsCommonRegular.ReplaceHTML(System.String)">
+            <summary>
+            去除含有HTML的数据
+            </summary>
+            <param name="SrcHTML"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsCommonRegular.ReplaceDECODEHTML(System.String)">
+            <summary>
+            去除含有HTML的数据
+            </summary>
+            <param name="SrcHTML"></param>
+            <returns></returns>
+        </member>
+        <member name="T:com.taishsoft.common.clsDataTypeTrans">
+            <summary>
+            clsDataTypeTrans 的摘要说明。
+            该类主要用于：数据类型转换
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.common.clsDataTypeTrans.FloatToStr(System.Single,System.Int32)">
+            <summary>
+            浮点型-->格式字符串
+            </summary>
+            <param name="fltValue">浮点型值</param>
+            <param name="intPrecision">小数位数</param>
+            <returns></returns>
+        </member>
+        <member name="T:com.taishsoft.common.clsDateTime">
+            <summary>
+            clsDateTime 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.op_Equality(com.taishsoft.common.clsDateTime,com.taishsoft.common.clsDateTime)">
+            <summary>
+            
+            </summary>
+            <param name="objDTA"></param>
+            <param name="objDTB"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.op_Inequality(com.taishsoft.common.clsDateTime,com.taishsoft.common.clsDateTime)">
+            <summary>
+            
+            </summary>
+            <param name="objDTA"></param>
+            <param name="objDTB"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.getTodayStr(System.Int32)">
+            <summary>
+            功能：获取当前日期的字符串
+            日期格式：
+               日期的字符串的格式有三种：
+            	1、YYYYMMDD。	例如20050120
+            	2、YYYY-MM-DD	例如2005-01-20
+            	3、YYYY/MM/DD	例如2005/01/20
+            </summary>
+            <param name="intFormat">日期格式，共有3种，传入参数0,1，2
+            						参数不同，函数返回值就不同，
+            						参见上面的日期格式
+            </param>
+            <returns>返回当前日期的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.getTodayStr2(System.Int32)">
+            <summary>
+            功能：获取当前日期时间的字符串
+            日期格式：
+               日期的字符串的格式有三种：
+            	1、YYYYMMDD。	例如20050120
+            	2、YYYY-MM-DD	例如2005-01-20
+            	3、YYYY/MM/DD	例如2005/01/20
+            </summary>
+            <param name="intFormat">日期格式，共有3种，传入参数0,1，2
+            						参数不同，函数返回值就不同，
+            						参见上面的日期格式
+            </param>
+            <returns>返回当前日期的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.getTodayDateTimeStr(System.Int32)">
+            <summary>
+            功能：获取当前日期时间的字符串
+            日期格式：
+               日期的字符串的格式有三种：
+            	1、YYYYMMDDHHMMSS。	例如20050120
+            	2、YYYY-MM-DD	例如2005-01-20
+            	3、YYYY/MM/DD	例如2005/01/20
+            </summary>
+            <param name="intFormat">日期格式，共有3种，传入参数0,1，2
+            						参数不同，函数返回值就不同，
+            						参见上面的日期格式
+            </param>
+            <returns>返回当前日期的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.getCurrMonth(System.Int32)">
+            <summary>
+            功能：获取当前月的字符串
+            月的格式：
+               月的字符串的格式有三种：
+            	1、YYYYMM。	例如200501
+            	2、YYYY-MM-DD	例如2005-01
+            	3、YYYY/MM/DD	例如2005/01
+            </summary>
+            <param name="intFormat">月的格式，共有3种，传入参数0,1，2
+            						参数不同，函数返回值就不同，
+            						参见上面的月的格式
+            </param>
+            <returns>返回当前月的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.getCurrTime(System.Int32)">
+            <summary>
+            功能：获取当前时间的字符串
+            日期格式：
+               日期的字符串的格式有三种：
+            	1、HHMMSS。	例如182505
+            	2、HH:MM:SS	例如18:25:05
+            </summary>
+            <param name="intFormat">日期格式，共有2种，传入参数0,1
+            						参数不同，函数返回值就不同，
+            						参见上面的日期格式
+            </param>
+            <returns>返回当前时间的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.IsDate(System.String)">
+            <summary>
+            判断给定字符串是否是日期型数据
+            </summary>
+            <param name="strValue">需要判断的字符串</param>
+            <returns>True/False</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.IsDigit(System.String)">
+            <summary>
+            判断是否是数字
+            </summary>
+            <param name="strValue">需要判断的字符串</param>
+            <returns>True/False</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.IsFloat(System.String)">
+            <summary>
+            判断是否是浮点型数值
+            </summary>
+            <param name="strValue">需要判断的字符串</param>
+            <returns>True/False</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.IsNumeric(System.String)">
+            <summary>
+            判断是否是整型数值
+            </summary>
+            <param name="strValue">需要判断的字符串</param>
+            <returns>True/False</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.GetUpdDateByFile(System.String)">
+            <summary>
+            功能:获取所给文件的最后修改日期
+            </summary>
+            <param name="strFile">所给文件全名</param>
+            <returns>返回的8位日期串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.getDateStr(System.DateTime,System.Int32)">
+            <summary>
+            功能：获取所给标准日期的日期字符串
+            日期格式：
+               日期的字符串的格式有三种：
+            	1、YYYYMMDD。	例如20050120
+            	2、YYYY-MM-DD	例如2005-01-20
+            	3、YYYY/MM/DD	例如2005/01/20
+            </summary>
+            <param name="dtTemp">所给标准日期</param>
+            <param name="intFormat">日期格式,0:8位日期,1:10位横杠日期,2:10位斜杠日期</param>
+            <returns>返回:指定格式的日期串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.ChangeDateToDate8(System.DateTime)">
+            <summary>
+            把所给标准日期转换成8位日期
+            </summary>
+            <param name="dtDate">标准日期</param>
+            <returns>8位日期</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.ChangeDateToDate14(System.DateTime)">
+            <summary>
+            把所给标准日期转换成14位日期时间
+            </summary>
+            <param name="dtDate">标准日期</param>
+            <returns>14位日期时间串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.ChangeDateToDate10(System.String)">
+            <summary>
+            把8位日期转换成带斜杠"/"的函数
+            </summary>
+            <param name="strDate">所给的8位日期</param>
+            <returns>返回的10位斜杠日期</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.GetDateStrWithYMD(System.String)">
+            <summary>
+            把8位日期转换成带斜杠"年月日"的函数
+            </summary>
+            <param name="strDate">8位标准的日期串</param>
+            <returns>带有年月日的标准日期串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.GetDateStrWithYMD">
+            <summary>
+            把日期转换成带斜杠"年月日"的函数
+            </summary>
+            <returns>带有年月日的标准日期串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.GetDateStr10(System.String)">
+            <summary>
+            把日期转换成带斜杠"/"的函数
+            </summary>
+            <returns>返回的10位斜杠日期</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsDateTime.getDateStr(System.Int32)">
+            <summary>
+            功能：获取所给标准日期的日期字符串
+            日期格式：
+               日期的字符串的格式有三种：
+            	1、YYYYMMDD。	例如20050120
+            	2、YYYY-MM-DD	例如2005-01-20
+            	3、YYYY/MM/DD	例如2005/01/20
+            </summary>
+            <param name="intFormat">日期格式,0:8位日期,1:10位横杠日期,2:10位斜杠日期</param>
+            <returns>返回:指定格式的日期串</returns>
+        </member>
+        <member name="T:com.taishsoft.common.clsLog">
+            <summary>
+            日志类
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.combineStr(System.String,System.Int32)">
+            <summary>
+            组装字符串，
+            </summary>
+            <param name="mStr">原来的字符串</param>
+            <param name="count">该字符串的重复次数</param>
+            <returns>组装好的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.combineStrS(System.String,System.Int32)">
+            <summary>
+            组装字符串，
+            </summary>
+            <param name="mStr">原来的字符串</param>
+            <param name="count">该字符串的重复次数</param>
+            <returns>组装好的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.FstUcase(System.String@)">
+            <summary>
+            功能:使给定的字符串首字母大写
+            </summary>
+            <param name="mStr"></param>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.GetBinaryS(System.Int32)">
+            <summary>
+            把一个整型转换成一个二进制的字符串
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.GetSimpleFName(System.String)">
+            <summary>
+            从带有目录的文件名中获取简单的文件名
+            </summary>
+            <param name="strFileName">带有目录的文件名</param>
+            <returns>不带目录的简单的文件名</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.GetSimpleFName_S(System.String)">
+            <summary>
+            从带有目录的文件名中获取简单的文件名
+            </summary>
+            <param name="strFileName">带有目录的文件名</param>
+            <returns>不带目录的简单的文件名</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.GetSimplePath(System.String)">
+            <summary>
+            从多级目录中获取最后一层目录名
+            </summary>
+            <param name="strFileName">带有目录的文件名</param>
+            <returns>不带目录的简单的文件名</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.GetFileExtName(System.String)">
+            <summary>
+            根据文件名，获取该文件的扩展名
+            </summary>
+            <param name="strFileName">给定的文件名</param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.GetPureFileName(System.String)">
+            <summary>
+            根据文件名，获取该文件的去除扩展名的纯粹文件名
+            </summary>
+            <param name="strFileName">给定的文件名</param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.IsDate(System.String)">
+            <summary>
+            判断给定字符串是否是日期型数据
+            </summary>
+            <param name="strValue">需要判断的字符串</param>
+            <returns>True/False</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.IsBoolean(System.String)">
+            <summary>
+            判断给定字符串是否是布尔型数据
+            </summary>
+            <param name="strValue">需要判断的字符串</param>
+            <returns>True/False</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.IsBit(System.String)">
+            <summary>
+            判断给定字符串是否是Bit型数据
+            </summary>
+            <param name="strValue">需要判断的字符串</param>
+            <returns>True/False</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.IsDigit(System.String)">
+            <summary>
+            判断是否是数字
+            </summary>
+            <param name="strValue">需要判断的字符串</param>
+            <returns>True/False</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.IsLetter(System.String)">
+            <summary>
+            判断是否是字母
+            </summary>
+            <param name="strValue">需要判断的字符串</param>
+            <returns>True/False</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.IsFloat(System.String)">
+            <summary>
+            判断是否是浮点型数值
+            </summary>
+            <param name="strValue">需要判断的字符串</param>
+            <returns>True/False</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.IsNumeric(System.String)">
+            <summary>
+            判断是否是整型数值
+            </summary>
+            <param name="strValue">需要判断的字符串</param>
+            <returns>True/False</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.getTodayStr(System.Int32)">
+            <summary>
+            功能：获取当前日期的字符串
+            日期格式：
+               日期的字符串的格式有三种：
+            	1、YYYYMMDD。	例如20050120
+            	2、YYYY-MM-DD	例如2005-01-20
+            	3、YYYY/MM/DD	例如2005/01/20
+            	4、YYYY年MM月DD日
+            	5、YYYY年MM月DD日 星期X
+            </summary>
+            <param name="intFormat">日期格式，共有3种，传入参数0,1，2
+            						参数不同，函数返回值就不同，
+            						参见上面的日期格式
+            </param>
+            <returns>返回当前日期的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.getCurrMonth(System.Int32)">
+            <summary>
+            功能：获取当前月的字符串
+            月的格式：
+               月的字符串的格式有三种：
+            	1、YYYYMM。	例如200501
+            	2、YYYY-MM-DD	例如2005-01
+            	3、YYYY/MM/DD	例如2005/01
+            	4、YYYY年MM月DD日
+            	5、YYYY年MM月DD日 星期X
+            </summary>
+            <param name="intFormat">月的格式，共有3种，传入参数0,1，2，3,4
+            						参数不同，函数返回值就不同，
+            						参见上面的月的格式
+            </param>
+            <returns>返回当前月的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.getTodayStr_S(System.Int32)">
+            <summary>
+            功能：获取当前日期的字符串
+            日期格式：
+               日期的字符串的格式有三种：
+            	1、YYYYMMDD。	例如20050120
+            	2、YYYY-MM-DD	例如2005-01-20
+            	3、YYYY/MM/DD	例如2005/01/20
+            </summary>
+            <param name="intFormat">日期格式，共有3种，传入参数0,1，2
+            						参数不同，函数返回值就不同，
+            						参见上面的日期格式
+            </param>
+            <returns>返回当前日期的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.getCurrMonth_S(System.Int32)">
+            <summary>
+            功能：获取当前月的字符串
+            月的格式：
+               月的字符串的格式有三种：
+            	1、YYYYMM。	例如200501
+            	2、YYYY-MM-DD	例如2005-01
+            	3、YYYY/MM/DD	例如2005/01
+            </summary>
+            <param name="intFormat">月的格式，共有3种，传入参数0,1，2
+            						参数不同，函数返回值就不同，
+            						参见上面的月的格式
+            </param>
+            <returns>返回当前月的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.ToSBC(System.String)">
+             <summary>
+             转全角的函数(SBC case)
+             </summary>
+             <param name="input">任意字符串</param>
+             <returns>全角字符串</returns>
+            <remarks>
+            全角空格为12288，半角空格为32
+            其他字符半角(33-126)与全角(65281-65374)的对应关系是：均相差65248
+            </remarks>        
+        </member>
+        <member name="M:com.taishsoft.common.clsString.ToDBC(System.String)">
+             <summary>
+             转半角的函数(DBC case)
+             </summary>
+             <param name="input">任意字符串</param>
+             <returns>半角字符串</returns>
+            <remarks>
+            全角空格为12288，半角空格为32
+            其他字符半角(33-126)与全角(65281-65374)的对应关系是：均相差65248
+            </remarks>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.ToDBC_S(System.String)">
+             <summary>
+             转半角的函数(DBC case)
+             </summary>
+             <param name="input">任意字符串</param>
+             <returns>半角字符串</returns>
+            <remarks>
+            全角空格为12288，半角空格为32
+            其他字符半角(33-126)与全角(65281-65374)的对应关系是：均相差65248
+            </remarks>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.ToDBC_S160(System.String)">
+             <summary>
+             转半角的函数(DBC case)
+             </summary>
+             <param name="input">任意字符串</param>
+             <returns>半角字符串</returns>
+            <remarks>
+            全角空格为12288，半角空格为32
+            其他字符半角(33-126)与全角(65281-65374)的对应关系是：均相差65248
+            </remarks>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.getStrLenS(System.String)">
+            <summary>
+            获取字符串的实际字节长度，其中汉字是2个字节，字母是一个字节
+            </summary>
+            <param name="strTemp">提供的字符串</param>
+            <returns>返回的字节长度</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.FindRelaRightBrackets(System.String,System.Int32)">
+            <summary>
+            找相应的右括号（Brackets：括号）
+            </summary>
+            <param name="strValue">字符串值</param>
+            <param name="iStartPos">起始位置</param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.RemoveEndsBrackets(System.String)">
+            <summary>
+            去除两端（Ends）的括号（Brackets）
+            </summary>
+            <param name="strValue"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.GB2312ToUtf8(System.String)">
+            <summary>
+            把gb2312的字符串转换成UTF8的字符串
+            </summary>
+            <param name="strSource">源字符串</param>
+            <returns>转换成的目标字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.GB2312ToUtf8Bytes(System.String)">
+            <summary>
+            把gb2312的字符串转换成UTF8的字节数组
+            </summary>
+            <param name="strSource">源字符串</param>
+            <returns>目标字节数组</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.HexStringToByteArray(System.String)">
+            <summary>
+            把二进制字符串转换成相应的二进制数组
+            </summary>
+            <param name="s"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsString.ByteArrayToHexString(System.Byte[])">
+            <summary>
+            把二进制数组转换成字符串
+            </summary>
+            <param name="data"></param>
+            <returns></returns>
+        </member>
+        <member name="T:com.taishsoft.common.clsSysPara_TzPubFunction">
+            <summary>
+            clsSysPara 的摘要说明。
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.common.clsSysPara_TzPubFunction.strXmlSpParaFileName">
+            <summary>
+            用于定义SQL存储过程的XML文件名称
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.common.clsSysPara_TzPubFunction.strConnectStrName">
+            连接串名称
+        </member>
+        <member name="F:com.taishsoft.common.clsSysPara_TzPubFunction.bolIsUseConnectStrName">
+            <summary>
+            是否使用连接串名
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.common.clsSysPara_TzPubFunction.strUserId">
+            <summary>
+            用户ID
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.common.clsSysPara_TzPubFunction.strConnectString">
+            <summary>
+            连接串
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.common.clsSysPara_TzPubFunction.strVersion">
+            <summary>
+            PubDataBase的版本
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.common.clsTranslate.TransNullToStr(System.Object)">
+            <summary>
+            把可能为null的对象转换为字符串,如果为NULL就返回空串
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsTranslate.TransNullToStr_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为字符串,如果为NULL就返回空串
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsTranslate.TransNullToInt(System.Object)">
+            <summary>
+            把可能为null的对象转换为整型,如果为NULL就返回0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的整型值</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsTranslate.TransNullToInt_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为整型,如果为NULL就返回0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的整型值</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsTranslate.TransNullToShort(System.Object)">
+            <summary>
+            把可能为null的对象转换为短整型,如果为NULL就返回0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的短整型值</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsTranslate.TransNullToShort_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为短整型,如果为NULL就返回0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的短整型值</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsTranslate.TransNullToDate(System.Object)">
+            <summary>
+            把可能为null的对象转换为日期型,如果为NULL就返回#1/1/1900#(最小的日期)
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的日期型值</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsTranslate.TransNullToDate_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为日期型,如果为NULL就返回#1/1/1900#(最小的日期)
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的日期型值</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsTranslate.TransNullToFloat(System.Object)">
+            <summary>
+            把可能为null的对象转换为浮点型,如果为NULL就返回0.0f
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的浮点型值</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsTranslate.TransNullToFloat_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为浮点型,如果为NULL就返回0.0f
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的浮点型值</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsTranslate.TransNullToDouble(System.Object)">
+            <summary>
+            把可能为null的对象转换为双精浮点型,如果为NULL就返回0.0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的双精浮点型值</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsTranslate.TransNullToDouble_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为双精浮点型,如果为NULL就返回0.0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的双精浮点型值</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsTranslate.TransNullToBool(System.Object)">
+            <summary>
+            把可能为null的对象转换为布尔型,如果为NULL就返回假(false)
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的布尔型值</returns>
+        </member>
+        <member name="M:com.taishsoft.common.clsTranslate.TransNullToBool_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为布尔型,如果为NULL就返回假(false)
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的布尔型值</returns>
+        </member>
+        <member name="T:com.taishsoft.comm_db_obj.clsConnectStrObj">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.comm_db_obj.clsConnectStrObj.ConnectStringName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.comm_db_obj.clsConnectStrObj.ConnectStringValue">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.comm_db_obj.clsConnectStrObj.ConnectStringProviderName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.comm_db_obj.clsEntityBase.htProperty">
+            <summary>
+            用于记录在修改属性过程中哪些属性被设置过
+            </summary>
+            
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.#ctor">
+            该函数不存在:
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.SetInit">
+            <summary>
+            设置类的有些属性初始值
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.comm_db_obj.clsEntityBase.ErrNo">
+            <summary>
+            错误号
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.comm_db_obj.clsEntityBase.DispErrMsg">
+            <summary>
+            错误信息
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.comm_db_obj.clsEntityBase.TabName_Curr">
+            <summary>
+            当前类(对象)的表名
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.comm_db_obj.clsEntityBase.TabKeyFldName">
+            <summary>
+            当前类(对象)的表关键字段名
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.TransNullToStr(System.Object)">
+            <summary>
+            把可能为null的对象转换为字符串,如果为NULL就返回空串
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.TransNullToStr_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为字符串,如果为NULL就返回空串
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.TransNullToInt(System.Object)">
+            <summary>
+            把可能为null的对象转换为整型,如果为NULL就返回0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的整型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.TransNullToInt_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为整型,如果为NULL就返回0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的整型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.TransNullToShort(System.Object)">
+            <summary>
+            把可能为null的对象转换为短整型,如果为NULL就返回0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的短整型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.TransNullToShort_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为短整型,如果为NULL就返回0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的短整型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.TransNullToDate(System.Object)">
+            <summary>
+            把可能为null的对象转换为日期型,如果为NULL就返回#1/1/1900#(最小的日期)
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的日期型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.TransNullToDate_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为日期型,如果为NULL就返回#1/1/1900#(最小的日期)
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的日期型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.TransNullToFloat(System.Object)">
+            <summary>
+            把可能为null的对象转换为浮点型,如果为NULL就返回0.0f
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的浮点型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.TransNullToFloat_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为浮点型,如果为NULL就返回0.0f
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的浮点型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.TransNullToDouble(System.Object)">
+            <summary>
+            把可能为null的对象转换为双精浮点型,如果为NULL就返回0.0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的双精浮点型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.TransNullToDouble_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为双精浮点型,如果为NULL就返回0.0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的双精浮点型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.TransNullToBool(System.Object)">
+            <summary>
+            把可能为null的对象转换为布尔型,如果为NULL就返回假(false)
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的布尔型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase.TransNullToBool_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为布尔型,如果为NULL就返回假(false)
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的布尔型值</returns>
+        </member>
+        <member name="T:com.taishsoft.comm_db_obj.clsEntityBase2">
+            <summary>
+            实体对象的基类2
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.comm_db_obj.clsEntityBase2.CurrTabName">
+            <summary>
+            当前表名，与该类相关的表名
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.comm_db_obj.clsEntityBase2.lstUpdatedFldCol">
+            <summary>
+            用于记录在修改属性过程中哪些属性被设置过
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.comm_db_obj.clsEntityBase2.lstKeyFldNames">
+            <summary>
+            当前对象的关键字名集合
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.comm_db_obj.clsEntityBase2.mstrErrMsg_Tz">
+            <summary>
+            出错信息
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.comm_db_obj.clsEntityBase2.mintErrNo">
+            <summary>
+            错误信息号 0:正常,1:房间号为空,2:学号为空
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.comm_db_obj.clsEntityBase2.mstrDispErrMsg">
+            <summary>
+            对外显示的错误信息
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.comm_db_obj.clsEntityBase2.mstrModuleName">
+            <summary>
+            当前模块名，即当前类名
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.comm_db_obj.clsEntityBase2.mblnDisposed">
+            <summary>
+            是否已经释放对象(用于析构函数)
+            </summary>
+        </member>
+        <member name="F:com.taishsoft.comm_db_obj.clsEntityBase2.EXCEPTION_MSG">
+            <summary>
+            异常信息
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.#ctor">
+            <summary>
+            构造函数
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.SetInit">
+            <summary>
+            给类的有些通用属性进行初始值
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.comm_db_obj.clsEntityBase2.ErrNo">
+            <summary>
+            错误号
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.comm_db_obj.clsEntityBase2.DispErrMsg">
+            <summary>
+            错误信息
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.comm_db_obj.clsEntityBase2.TabName_Curr">
+            <summary>
+            当前类(对象)的表名
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.comm_db_obj.clsEntityBase2.TabKeyFldNames">
+            <summary>
+            当前类(对象)的表关键字段名
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.TransNullToStr(System.Object)">
+            <summary>
+            把可能为null的对象转换为字符串,如果为NULL就返回空串
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.TransNullToStr_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为字符串,如果为NULL就返回空串
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的字符串</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.TransNullToInt(System.Object)">
+            <summary>
+            把可能为null的对象转换为整型,如果为NULL就返回0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的整型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.TransNullToInt_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为整型,如果为NULL就返回0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的整型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.TransNullToShort(System.Object)">
+            <summary>
+            把可能为null的对象转换为短整型,如果为NULL就返回0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的短整型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.TransNullToShort_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为短整型,如果为NULL就返回0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的短整型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.TransNullToDate(System.Object)">
+            <summary>
+            把可能为null的对象转换为日期型,如果为NULL就返回#1/1/1900#(最小的日期)
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的日期型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.TransNullToDate_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为日期型,如果为NULL就返回#1/1/1900#(最小的日期)
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的日期型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.TransNullToFloat(System.Object)">
+            <summary>
+            把可能为null的对象转换为浮点型,如果为NULL就返回0.0f
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的浮点型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.TransNullToFloat_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为浮点型,如果为NULL就返回0.0f
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的浮点型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.TransNullToDouble(System.Object)">
+            <summary>
+            把可能为null的对象转换为双精浮点型,如果为NULL就返回0.0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的双精浮点型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.TransNullToDouble_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为双精浮点型,如果为NULL就返回0.0
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的双精浮点型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.TransNullToBool(System.Object)">
+            <summary>
+            把可能为null的对象转换为布尔型,如果为NULL就返回假(false)
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的布尔型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.TransNullToBool_S(System.Object)">
+            <summary>
+            把可能为null的对象转换为布尔型,如果为NULL就返回假(false)
+            </summary>
+            <param name="obj">给出的对象</param>
+            <returns>返回的布尔型值</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.AddUpdatedFld(System.String)">
+            <summary>
+            添加已经修改的字段
+            </summary>
+            <param name="strFldName">字段名</param>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.IsUpdated(System.String)">
+            <summary>
+            检查字段是否修改过。
+            </summary>
+            <param name="strFldName">字段名</param>
+            <returns>返回 true:修改过；false:未修改</returns>
+        </member>
+        <member name="M:com.taishsoft.comm_db_obj.clsEntityBase2.ClearUpdateState">
+            <summary>
+            清除修改状态,即清空存储脏字段信息的lstUpdatedFldCol集合.
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.file.clsFile.CreateFileByString(System.String,System.String,System.String)">
+            <summary>
+            建立文件通过特定的编码
+            </summary>
+            <param name="strFullFileName"></param>
+            <param name="strFileContent"></param>
+            <param name="strEncoding"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.file.clsFile.CreateFileByString(System.String,System.String,System.Text.Encoding)">
+            <summary>
+            建立文件通过特定的编码
+            </summary>
+            <param name="strFullFileName"></param>
+            <param name="strFileContent"></param>
+            <param name="strEncoding"></param>
+            <returns></returns>
+        </member>
+        <member name="M:com.taishsoft.file.clsFile.GetContentFromIsoFile(System.String)">
+            <summary>
+            从隔离文件中获取文件内容
+            </summary>
+            <param name="strIsoFileName">隔离文件名</param>
+            <returns>文件内容</returns>
+        </member>
+        <member name="M:com.taishsoft.file.clsFile.GetContentFromTextFile_Lines(System.String,System.Int32)">
+            <summary>
+            获取文本文件的前几行文本
+            </summary>
+            <param name="strFullFileName">文件标识符</param>
+            <param name="intLine">前N行</param>
+            <returns>读取的文本</returns>
+        </member>
+        <member name="T:com.taishsoft.util.OrderWay">
+            <summary>
+            排序方式
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.util.clsBiDimDistribute">
+            <summary>
+            clsBiDimDistribute 的摘要说明。
+            主要用于二维控件的分布，例如一组控件，一行3列显示
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.util.clsBiDimDistribute.GetPosition(System.Int32)">
+            <summary>
+            获取某序号(index)点的当前位置
+            </summary>
+            <param name="intIndex">点序号</param>
+            <returns>序号点的位置</returns>
+        </member>
+        <member name="M:com.taishsoft.util.clsBiDimDistribute.GetCtlHeigh(System.Int32)">
+            <summary>
+            获取用户控件的高度，根据内部的子控件数
+            </summary>
+            <param name="intCtlNum">子控件数</param>
+            <returns>用户控件的高度</returns>
+        </member>
+        <member name="M:com.taishsoft.util.clsBiDimDistribute.GetCtlWidth">
+            <summary>
+            获取用户控件的宽度，根据内部的控件列数
+            </summary>
+            <returns>用户控件的宽度</returns>
+        </member>
+        <member name="T:com.taishsoft.util.clsExportField">
+            <summary>
+            Bind_TrueOrFalse 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.util.clsNodeObj">
+            <summary>
+            clsNodeObj 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.util.IBindListView">
+            <summary>
+            IBindListView 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.util.IFindClm">
+            <summary>
+            IFindClm 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.util.IGetMemoInfo">
+            <summary>
+            GetMemoInfo 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.util.IGetValueFromDialog">
+            <summary>
+            IBindListView 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.util.IGetValueFromDialog.SetValue(System.String)">
+            <summary>
+            设置值
+            </summary>
+            <param name="strValue">设置的值</param>
+        </member>
+        <member name="T:com.taishsoft.util.IGetValueFromDialog2">
+            <summary>
+            IBindListView 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.util.IGetValueFromDialog2.SetValue(System.String,System.String)">
+            <summary>
+            设置值，利用接口的可能有多个字段
+            </summary>
+            <param name="strFieldName">字段名称</param>
+            <param name="strFieldValue">字段值</param>
+        </member>
+        <member name="T:com.taishsoft.util.IGetArrayValueFromDialog">
+            <summary>
+            IBindListView 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.util.IGetArrayValueFromDialog.SetValue(System.String,System.Collections.Generic.List{System.String})">
+            <summary>
+            设置值，利用接口的可能有多个字段
+            </summary>
+            <param name="strFieldName">字段名称</param>
+            <param name="arrValue">多个字段值</param>
+        </member>
+        <member name="T:com.taishsoft.util.IGetWeekValueFromDS">
+            <summary>
+            IBindListView 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.util.INotifyEditEnd">
+            <summary>
+            INotifyEditEnd 的功能是通知结束编辑（添加、修改）。
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.util.ISetAdminCls">
+            <summary>
+            ISetTeacherInfo 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.util.ISetClassRoom">
+            <summary>
+            ISetClassRoom 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.util.ISetClassRoom.SetClassRoom(System.String,System.Int32)">
+            <summary>
+            设置教室
+            </summary>
+            <param name="id_ClassRoom">教室流水号</param>
+            <param name="intNum">序号</param>
+        </member>
+        <member name="T:com.taishsoft.util.ISetPkEduCls">
+            <summary>
+            ISetPkEduCls 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.util.ISetTeacherInfo">
+            <summary>
+            ISetTeacherInfo 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.util.ISetTeacherInfo.SetTeacherInfo(System.String)">
+            <summary>
+            设置老师信息
+            </summary>
+            <param name="id_Teacher"></param>
+        </member>
+        <member name="T:com.taishsoft.util.ISetValueToDS">
+            <summary>
+            ISetValueToDS 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.util.ISetValueToDS.SetDSValue(System.Int32,System.Int32,System.String,System.String,System.String)">
+            <summary>
+            设置DS（）的值
+            </summary>
+            <param name="intRow"></param>
+            <param name="intCol"></param>
+            <param name="strMenuName"></param>
+            <param name="Value"></param>
+            <param name="Memo"></param>
+            <returns></returns>
+        </member>
+        <member name="T:com.taishsoft.util.IShceGroup">
+            <summary>
+            IShceGroup 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.util.IShceGroup.GaoShceGroup(System.Int32)">
+            <summary>
+            高ShceGroup
+            </summary>
+            <param name="intNum"></param>
+        </member>
+        <member name="M:com.taishsoft.util.IShceGroup.ZhongShceGroup(System.Int32)">
+            <summary>
+            中ShceGroup
+            </summary>
+            <param name="intNum"></param>
+        </member>
+        <member name="M:com.taishsoft.util.IShceGroup.DiShceGroup(System.Int32)">
+            <summary>
+            低ShceGroup
+            </summary>
+            <param name="intNum"></param>
+        </member>
+        <member name="M:com.taishsoft.util.IShceGroup.DelShceGroup(System.Int32)">
+            <summary>
+            删除ShceGroup
+            </summary>
+            <param name="intNum"></param>
+        </member>
+    </members>
+</doc>

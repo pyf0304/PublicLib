@@ -1,0 +1,74 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>TzMail4</name>
+    </assembly>
+    <members>
+        <member name="T:TzMail4.clsEmail">
+            <summary>
+            clsEmail 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:TzMail4.clsEmail.SendEmail">
+            <summary>
+            设置完所有发送信息，就可以用这个方法进行发送了
+            </summary>
+            <returns>如果发送信息设置有误将返回false,详细的错误信息可以在属性ErrorMsg中获得；\n发送成功返回true;</returns>
+        </member>
+        <member name="P:TzMail4.clsEmail.MailFrom">
+            <summary>
+            发送者
+            </summary>
+        </member>
+        <member name="P:TzMail4.clsEmail.UserName">
+            <summary>
+            登录服务器用的用户名
+            </summary>
+        </member>
+        <member name="P:TzMail4.clsEmail.Password">
+            <summary>
+            登录用户的口令
+            </summary>
+        </member>
+        <member name="P:TzMail4.clsEmail.MailTo">
+            <summary>
+            发送到的邮件地址，中间用";"分隔
+            </summary>
+        </member>
+        <member name="P:TzMail4.clsEmail.SmtpServer">
+            <summary>
+            邮件服务器
+            </summary>
+        </member>
+        <member name="P:TzMail4.clsEmail.MailToLst">
+            <summary>
+            获取或设置收信人Email地址列表，以Arrlist设置或获取；
+            </summary>
+        </member>
+        <member name="P:TzMail4.clsEmail.CopyToWithSender">
+            <summary>
+            获取或设置抄送者Email地址列表，以Arrlist设置或获取；
+            </summary>
+        </member>
+        <member name="P:TzMail4.clsEmail.CopyToWithoutSender">
+            <summary>
+            获取或设置暗送者Email地址列表，以Arrlist设置或获取
+            </summary>
+        </member>
+        <member name="P:TzMail4.clsEmail.MailBody">
+            <summary>
+            获取或设置要发送邮件的正文
+            </summary>
+        </member>
+        <member name="P:TzMail4.clsEmail.MailSubject">
+            <summary>
+            获取或设置要发送邮件的主题
+            </summary>
+        </member>
+        <member name="P:TzMail4.clsEmail.ErrorMsg">
+            <summary>
+            获取错误信息
+            </summary>
+        </member>
+    </members>
+</doc>

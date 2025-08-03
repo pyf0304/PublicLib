@@ -1,0 +1,273 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>EduAdmin4WS</name>
+    </assembly>
+    <members>
+        <member name="T:EduAdmin4WS.clsSchoolCalendarExWS">
+            <summary>
+            校历扩展类
+            </summary>
+        </member>
+        <member name="M:EduAdmin4WS.clsSchoolCalendarExWS.GetSchoolCalendarExServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:EduAdmin4WS.clsSchoolCalendarWS">
+            <summary>
+            校历(SchoolCalendar)
+            </summary>
+        </member>
+        <member name="M:EduAdmin4WS.clsSchoolCalendarWS.GetSchoolCalendarServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:EduAdmin4WS.clsSchoolCalendarWS.#ctor">
+            <summary>
+            构造函数
+            </summary>
+        </member>
+        <member name="M:EduAdmin4WS.clsSchoolCalendarWS.GetDataTable_SchoolCalendarWs(System.String)">
+            <summary>
+            获取校历表数据
+            </summary>
+            <param name="strWhereCond"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduAdmin4WS.clsSchoolCalendarWS.GetDataTable_SchoolCalendarVWs(System.String)">
+            <summary>
+            获取校历视图数据
+            </summary>
+            <param name="strWhereCond"></param>
+            <returns></returns>
+        </member>
+        <member name="M:EduAdmin4WS.clsSchoolCalendarWS.GetSchoolCalendarVWs(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strWhereCond"></param>
+            <returns></returns>
+        </member>
+        <member name="T:EduAdmin4WS.clsCjStuScoreExWS">
+            <summary>
+            学生成绩扩展类
+            </summary>
+        </member>
+        <member name="M:EduAdmin4WS.clsCjStuScoreExWS.GetCjStuScoreExServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:EduAdmin4WS.clsCjStuScoreExWS.#ctor">
+            <summary>
+            构造函数
+            </summary>
+        </member>
+        <member name="M:EduAdmin4WS.clsCjStuScoreExWS.AddCjStuScore(System.String,System.String,System.Int32,System.String,System.String)">
+            <summary>
+            插入综合素质讲座成绩
+            </summary>
+            <param name="strStuId">学号</param>
+            <param name="strCourseId">课程ID</param>
+            <param name="intMark">学分</param>
+            <param name="strCourseTypeId">课程类型</param>
+            <param name="strUserId">用户ID</param>
+            <returns>是否成功？</returns>
+        </member>
+        <member name="T:EduAdmin4WS.clsSysPara">
+            <summary>
+            clsSysPara。
+            </summary>
+        </member>
+        <member name="F:EduAdmin4WS.clsSysPara.CurrPrjId">
+            <summary>
+            当前工程ID
+            </summary>
+        </member>
+        <member name="F:EduAdmin4WS.clsSysPara.CurrSelPrjId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduAdmin4WS.clsSysPara.strUserId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduAdmin4WS.clsSysPara.strXMLFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduAdmin4WS.clsSysPara.strXMLFileName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduAdmin4WS.clsSysPara.strXMLDirectory">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduAdmin4WS.clsSysPara.strXmlSpParaFileName">
+            <summary>
+            用于定义SQL存储过程的XML文件名称
+            </summary>
+        </member>
+        <member name="F:EduAdmin4WS.clsSysPara.ConfigFileName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduAdmin4WS.clsSysPara.strXmlDataSourceFileName">
+            <summary>
+            Xml数据源
+            </summary>
+        </member>
+        <member name="F:EduAdmin4WS.clsSysPara.bolIsUseXmlDataSource">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduAdmin4WS.clsSysPara.strConnectStrName">
+            连接串名称
+        </member>
+        <member name="F:EduAdmin4WS.clsSysPara.bolIsUseConnectStrName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduAdmin4WS.clsSysPara.TempWebFolder">
+            <summary>
+            临时文件目录FOR WEB
+            </summary>
+        </member>
+        <member name="F:EduAdmin4WS.clsSysPara.TempFileFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduAdmin4WS.clsSysPara.UpLoadFilesWebFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduAdmin4WS.clsSysPara.UpLoadFilesFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduAdmin4WS.clsSysPara.DownLoadFilesWebFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduAdmin4WS.clsSysPara.DownLoadFilesFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduAdmin4WS.clsSysPara.FileSvrFileName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduAdmin4WS.clsSysPara.ErrorPage">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduAdmin4WS.clsSysPara.SuccessPage">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduAdmin4WS.clsSysPara.strCurrIPAddressAndPort">
+            <summary>
+            当前机器的IPAddress
+            </summary>
+        </member>
+        <member name="F:EduAdmin4WS.clsSysPara.strCurrIPAddressAndPort_Local">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:EduAdmin4WS.clsSysPara.strCurrPrx">
+            <summary>
+            当前机器的端口号
+            </summary>
+        </member>
+        <member name="F:EduAdmin4WS.clsSysPara.bolIsLocalHost">
+            <summary>
+            是否本机调试状态
+            </summary>
+        </member>
+        <member name="T:EduAdmin4WS.clsSrv_WebStdAndXXMsgWS">
+            <summary>
+            学生信息查询以及信息类服务
+            </summary>
+        </member>
+        <member name="M:EduAdmin4WS.clsSrv_WebStdAndXXMsgWS.GetSrv_WebStdAndXXMsgExServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:EduAdmin4WS.ServiceReferenceSchoolCalendar.clsSchoolCalendar">
+            <remarks/>
+        </member>
+        <member name="T:EduAdmin4WS.ServiceReferenceSchoolCalendar.clsGeneralTab2">
+            <remarks/>
+        </member>
+        <member name="P:EduAdmin4WS.ServiceReferenceSchoolCalendar.clsGeneralTab2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="P:EduAdmin4WS.ServiceReferenceSchoolCalendar.clsGeneralTab2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:EduAdmin4WS.ServiceReferenceSchoolCalendar.clsGeneralTab2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:EduAdmin4WS.ServiceReferenceSchoolCalendar.clsGeneralTab2.S_Name">
+            <remarks/>
+        </member>
+        <member name="P:EduAdmin4WS.ServiceReferenceSchoolCalendar.clsGeneralTab2.S_ObjectType">
+            <remarks/>
+        </member>
+        <member name="P:EduAdmin4WS.ServiceReferenceSchoolCalendar.clsSchoolCalendar.ConnectString_Obj">
+            <remarks/>
+        </member>
+        <member name="P:EduAdmin4WS.ServiceReferenceSchoolCalendar.clsSchoolCalendar.Id_SchoolCelendar">
+            <remarks/>
+        </member>
+        <member name="P:EduAdmin4WS.ServiceReferenceSchoolCalendar.clsSchoolCalendar.CurrDate">
+            <remarks/>
+        </member>
+        <member name="P:EduAdmin4WS.ServiceReferenceSchoolCalendar.clsSchoolCalendar.SchoolYear">
+            <remarks/>
+        </member>
+        <member name="P:EduAdmin4WS.ServiceReferenceSchoolCalendar.clsSchoolCalendar.SchoolTerm">
+            <remarks/>
+        </member>
+        <member name="P:EduAdmin4WS.ServiceReferenceSchoolCalendar.clsSchoolCalendar.WeekIndex">
+            <remarks/>
+        </member>
+        <member name="P:EduAdmin4WS.ServiceReferenceSchoolCalendar.clsSchoolCalendar.WeekDay">
+            <remarks/>
+        </member>
+        <member name="P:EduAdmin4WS.ServiceReferenceSchoolCalendar.clsSchoolCalendar.WeekDayDesc">
+            <remarks/>
+        </member>
+        <member name="P:EduAdmin4WS.ServiceReferenceSchoolCalendar.clsSchoolCalendar.Memo">
+            <remarks/>
+        </member>
+        <member name="T:EduAdmin4WS.ServiceReferenceSchoolCalendar.clsSchoolCalendarEx">
+            <remarks/>
+        </member>
+    </members>
+</doc>

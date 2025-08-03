@@ -1,0 +1,3883 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Questionnaire4WS</name>
+    </assembly>
+    <members>
+        <member name="T:Questionnaire4WS.clscc_CourseWS">
+            <summary>
+            课程信息表(cc_Course)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clscc_CourseWS.arrcc_CourseObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clscc_CourseWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseWS.Getcc_CourseServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseWS.BindCbo_CourseId(System.Windows.Forms.ComboBox)">
+            <summary>
+            绑定基于Win的下拉框
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_ComboBoxBindFunction)
+            </summary>
+            <param name="objComboBox">需要绑定当前表的下拉框</param>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseWS.BindDdl_CourseId(System.Web.UI.WebControls.DropDownList)">
+            <summary>
+            绑定基于Web的下拉框
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_DdlBindFunction)
+            </summary>
+            <param name="objDDL">需要绑定当前表的下拉框</param>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseWS.BindLv_cc_Course(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseWS.CheckPropertyNew(Questionnaire4WS.ServiceReferencecc_Course.clscc_CourseEN)">
+            <summary>
+            检查对象字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4WS_CheckPropertyNew)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseWS.GetDataTableWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseWS.GetDataTable_TopWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseWS.GetDataTableByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseWS.Getcc_CourseWs(Questionnaire4WS.ServiceReferencecc_Course.clscc_CourseEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objcc_CourseEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseWS.GetFirstcc_Course_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseWS.GetCourseNameByCourseId_Cache(System.String)">
+            <summary>
+            根据关键字获取相关名称, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecNameByKey_Cache)
+            </summary>
+            <param name = "strCourseId">所给的关键字</param>
+            <returns>根据关键字获取的名称</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseWS.GetObjByCourseId_Cache(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "strCourseId">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseWS.UpdateBySqlWithCondition(Questionnaire4WS.ServiceReferencecc_Course.clscc_CourseEN,System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_UpdateBySqlWithCondition)
+            </summary>
+            <param name = "objcc_CourseEN">需要修改的对象</param>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseWS.GetMaxStrIdWs">
+            <summary>
+            获取当前表关键字值的最大值,再加1,避免重复
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetMaxStrId)
+            </summary>
+            <returns>当前表关键字值的最大值,再加1</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseWS.GetMaxStrIdByPrefixWs(System.String)">
+            <summary>
+            根据前缀获取当前表关键字值的最大值,再加1,避免重复
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetMaxStrIdByPrefix)
+            </summary>
+            <returns>当前表关键字值的最大值,再加1</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseWS.getStrLen(System.String)">
+            <summary>
+            获取字符串长度,其中汉字为2个字节,英文为1个字节
+            (AutoGCLib.AutoGCPubFuncV6:GengetStrLen)
+            </summary>
+            <param name = "strTemp">给定的原字符串</param>
+            <returns>返回字符串长度</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:Questionnaire4WS.clsTeachingSolutionWS">
+            <summary>
+            教学方案(TeachingSolution)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsTeachingSolutionWS.arrTeachingSolutionObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsTeachingSolutionWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsTeachingSolutionWS.GetTeachingSolutionServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsTeachingSolutionWS.BindCbo_TeachingSolutionId(System.Windows.Forms.ComboBox)">
+            <summary>
+            绑定基于Win的下拉框
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_ComboBoxBindFunction)
+            </summary>
+            <param name="objComboBox">需要绑定当前表的下拉框</param>
+        </member>
+        <member name="M:Questionnaire4WS.clsTeachingSolutionWS.BindDdl_TeachingSolutionId(System.Web.UI.WebControls.DropDownList)">
+            <summary>
+            绑定基于Web的下拉框
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_DdlBindFunction)
+            </summary>
+            <param name="objDDL">需要绑定当前表的下拉框</param>
+        </member>
+        <member name="M:Questionnaire4WS.clsTeachingSolutionWS.BindLv_TeachingSolution(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsTeachingSolutionWS.CheckPropertyNew(Questionnaire4WS.ServiceReferenceTeachingSolution.clsTeachingSolutionEN)">
+            <summary>
+            检查对象字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4WS_CheckPropertyNew)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsTeachingSolutionWS.GetDataTableWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsTeachingSolutionWS.GetDataTable_TopWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsTeachingSolutionWS.GetDataTableByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsTeachingSolutionWS.GetTeachingSolutionWs(Questionnaire4WS.ServiceReferenceTeachingSolution.clsTeachingSolutionEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objTeachingSolutionEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsTeachingSolutionWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsTeachingSolutionWS.GetFirstTeachingSolution_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsTeachingSolutionWS.GetTeachingSolutionNameByTeachingSolutionId_Cache(System.String)">
+            <summary>
+            根据关键字获取相关名称, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecNameByKey_Cache)
+            </summary>
+            <param name = "strTeachingSolutionId">所给的关键字</param>
+            <returns>根据关键字获取的名称</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsTeachingSolutionWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsTeachingSolutionWS.GetObjByTeachingSolutionId_Cache(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "strTeachingSolutionId">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsTeachingSolutionWS.UpdateBySqlWithCondition(Questionnaire4WS.ServiceReferenceTeachingSolution.clsTeachingSolutionEN,System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_UpdateBySqlWithCondition)
+            </summary>
+            <param name = "objTeachingSolutionEN">需要修改的对象</param>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsTeachingSolutionWS.GetMaxStrIdWs">
+            <summary>
+            获取当前表关键字值的最大值,再加1,避免重复
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetMaxStrId)
+            </summary>
+            <returns>当前表关键字值的最大值,再加1</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsTeachingSolutionWS.GetMaxStrIdByPrefixWs(System.String)">
+            <summary>
+            根据前缀获取当前表关键字值的最大值,再加1,避免重复
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetMaxStrIdByPrefix)
+            </summary>
+            <returns>当前表关键字值的最大值,再加1</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsTeachingSolutionWS.getStrLen(System.String)">
+            <summary>
+            获取字符串长度,其中汉字为2个字节,英文为1个字节
+            (AutoGCLib.AutoGCPubFuncV6:GengetStrLen)
+            </summary>
+            <param name = "strTemp">给定的原字符串</param>
+            <returns>返回字符串长度</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsTeachingSolutionWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:Questionnaire4WS.clsvTeachingSolutionWS">
+            <summary>
+            v教学方案(vTeachingSolution)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsvTeachingSolutionWS.arrvTeachingSolutionObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsvTeachingSolutionWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsvTeachingSolutionWS.GetvTeachingSolutionServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvTeachingSolutionWS.BindCbo_TeachingSolutionId(System.Windows.Forms.ComboBox)">
+            <summary>
+            绑定基于Win的下拉框
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_ComboBoxBindFunction)
+            </summary>
+            <param name="objComboBox">需要绑定当前表的下拉框</param>
+        </member>
+        <member name="M:Questionnaire4WS.clsvTeachingSolutionWS.BindDdl_TeachingSolutionId(System.Web.UI.WebControls.DropDownList)">
+            <summary>
+            绑定基于Web的下拉框
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_DdlBindFunction)
+            </summary>
+            <param name="objDDL">需要绑定当前表的下拉框</param>
+        </member>
+        <member name="M:Questionnaire4WS.clsvTeachingSolutionWS.BindLv_vTeachingSolution(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsvTeachingSolutionWS.GetDataTableWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvTeachingSolutionWS.GetDataTable_TopWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvTeachingSolutionWS.GetDataTableByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvTeachingSolutionWS.GetvTeachingSolutionWs(Questionnaire4WS.ServiceReferencevTeachingSolution.clsvTeachingSolutionEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objvTeachingSolutionEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvTeachingSolutionWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvTeachingSolutionWS.GetFirstvTeachingSolution_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvTeachingSolutionWS.GetTeachingSolutionNameByTeachingSolutionId_Cache(System.String)">
+            <summary>
+            根据关键字获取相关名称, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecNameByKey_Cache)
+            </summary>
+            <param name = "strTeachingSolutionId">所给的关键字</param>
+            <returns>根据关键字获取的名称</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvTeachingSolutionWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsvTeachingSolutionWS.GetObjByTeachingSolutionId_Cache(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "strTeachingSolutionId">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvTeachingSolutionWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:Questionnaire4WS.clscc_CourseTeacherRelationWS">
+            <summary>
+            课程和教师关系表(cc_CourseTeacherRelation)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clscc_CourseTeacherRelationWS.arrcc_CourseTeacherRelationObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clscc_CourseTeacherRelationWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseTeacherRelationWS.Getcc_CourseTeacherRelationServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseTeacherRelationWS.BindLv_cc_CourseTeacherRelation(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseTeacherRelationWS.CheckPropertyNew(Questionnaire4WS.ServiceReferencecc_CourseTeacherRelation.clscc_CourseTeacherRelationEN)">
+            <summary>
+            检查对象字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4WS_CheckPropertyNew)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseTeacherRelationWS.GetDataTableWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseTeacherRelationWS.GetDataTable_TopWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseTeacherRelationWS.GetDataTableByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseTeacherRelationWS.Getcc_CourseTeacherRelationWs(Questionnaire4WS.ServiceReferencecc_CourseTeacherRelation.clscc_CourseTeacherRelationEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objcc_CourseTeacherRelationEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseTeacherRelationWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseTeacherRelationWS.GetFirstcc_CourseTeacherRelation_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseTeacherRelationWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseTeacherRelationWS.GetObjByCourseTeacherRelationId_Cache(System.Int64)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "lngCourseTeacherRelationId">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseTeacherRelationWS.AddNewRecordBySql2WithReturnKey(Questionnaire4WS.ServiceReferencecc_CourseTeacherRelation.clscc_CourseTeacherRelationEN)">
+            <summary>
+            把表对象添加到数据库中,并且返回该记录的关键字(针对Identity关键字)
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_AddNewRecordBySql2WithReturnKey)
+            </summary>
+            <param name = "objcc_CourseTeacherRelationEN">需要添加的表对象</param>
+            <returns>返回新添加记录的关键字</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseTeacherRelationWS.UpdateBySqlWithCondition(Questionnaire4WS.ServiceReferencecc_CourseTeacherRelation.clscc_CourseTeacherRelationEN,System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_UpdateBySqlWithCondition)
+            </summary>
+            <param name = "objcc_CourseTeacherRelationEN">需要修改的对象</param>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseTeacherRelationWS.getStrLen(System.String)">
+            <summary>
+            获取字符串长度,其中汉字为2个字节,英文为1个字节
+            (AutoGCLib.AutoGCPubFuncV6:GengetStrLen)
+            </summary>
+            <param name = "strTemp">给定的原字符串</param>
+            <returns>返回字符串长度</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseTeacherRelationWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:Questionnaire4WS.clsvcc_CourseTeacherRelationWS">
+            <summary>
+            v课程和教师关系表(vcc_CourseTeacherRelation)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsvcc_CourseTeacherRelationWS.arrvcc_CourseTeacherRelationObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsvcc_CourseTeacherRelationWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseTeacherRelationWS.Getvcc_CourseTeacherRelationServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseTeacherRelationWS.BindLv_vcc_CourseTeacherRelation(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseTeacherRelationWS.GetDataTableWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseTeacherRelationWS.GetDataTable_TopWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseTeacherRelationWS.GetDataTableByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseTeacherRelationWS.Getvcc_CourseTeacherRelationWs(Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objvcc_CourseTeacherRelationEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseTeacherRelationWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseTeacherRelationWS.GetFirstvcc_CourseTeacherRelation_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseTeacherRelationWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseTeacherRelationWS.GetObjByCourseTeacherRelationId_Cache(System.Int64)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "lngCourseTeacherRelationId">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseTeacherRelationWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:Questionnaire4WS.clsvCurrEduClsStuWS">
+            <summary>
+            v教学班与学生关系表(vCurrEduClsStu)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsvCurrEduClsStuWS.arrvCurrEduClsStuObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsvCurrEduClsStuWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsvCurrEduClsStuWS.GetvCurrEduClsStuServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvCurrEduClsStuWS.BindLv_vCurrEduClsStu(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsvCurrEduClsStuWS.GetDataTableWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvCurrEduClsStuWS.GetDataTable_TopWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvCurrEduClsStuWS.GetDataTableByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvCurrEduClsStuWS.GetvCurrEduClsStuWs(Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objvCurrEduClsStuEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvCurrEduClsStuWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvCurrEduClsStuWS.GetFirstvCurrEduClsStu_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvCurrEduClsStuWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsvCurrEduClsStuWS.GetObjByid_EduClassStu_Cache(System.Int64)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "lngid_EduClassStu">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvCurrEduClsStuWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:Questionnaire4WS.clscc_CourseExamPaperRelationshipWS">
+            <summary>
+            题目与试卷关系表(cc_CourseExamPaperRelationship)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clscc_CourseExamPaperRelationshipWS.arrcc_CourseExamPaperRelationshipObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clscc_CourseExamPaperRelationshipWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperRelationshipWS.Getcc_CourseExamPaperRelationshipServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperRelationshipWS.BindLv_cc_CourseExamPaperRelationship(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperRelationshipWS.CheckPropertyNew(Questionnaire4WS.ServiceReferencecc_CourseExamPaperRelationship.clscc_CourseExamPaperRelationshipEN)">
+            <summary>
+            检查对象字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4WS_CheckPropertyNew)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperRelationshipWS.GetDataTableWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperRelationshipWS.GetDataTable_TopWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperRelationshipWS.GetDataTableByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperRelationshipWS.Getcc_CourseExamPaperRelationshipWs(Questionnaire4WS.ServiceReferencecc_CourseExamPaperRelationship.clscc_CourseExamPaperRelationshipEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objcc_CourseExamPaperRelationshipEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperRelationshipWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperRelationshipWS.GetFirstcc_CourseExamPaperRelationship_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperRelationshipWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperRelationshipWS.GetObjBymId_Cache(System.Int64)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "lngmId">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperRelationshipWS.AddNewRecordBySql2WithReturnKey(Questionnaire4WS.ServiceReferencecc_CourseExamPaperRelationship.clscc_CourseExamPaperRelationshipEN)">
+            <summary>
+            把表对象添加到数据库中,并且返回该记录的关键字(针对Identity关键字)
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_AddNewRecordBySql2WithReturnKey)
+            </summary>
+            <param name = "objcc_CourseExamPaperRelationshipEN">需要添加的表对象</param>
+            <returns>返回新添加记录的关键字</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperRelationshipWS.UpdateBySqlWithCondition(Questionnaire4WS.ServiceReferencecc_CourseExamPaperRelationship.clscc_CourseExamPaperRelationshipEN,System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_UpdateBySqlWithCondition)
+            </summary>
+            <param name = "objcc_CourseExamPaperRelationshipEN">需要修改的对象</param>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperRelationshipWS.getStrLen(System.String)">
+            <summary>
+            获取字符串长度,其中汉字为2个字节,英文为1个字节
+            (AutoGCLib.AutoGCPubFuncV6:GengetStrLen)
+            </summary>
+            <param name = "strTemp">给定的原字符串</param>
+            <returns>返回字符串长度</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperRelationshipWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:Questionnaire4WS.clscc_CourseExamPaperWS">
+            <summary>
+            考卷表(cc_CourseExamPaper)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clscc_CourseExamPaperWS.arrcc_CourseExamPaperObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clscc_CourseExamPaperWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperWS.Getcc_CourseExamPaperServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperWS.BindLv_cc_CourseExamPaper(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperWS.CheckPropertyNew(Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN)">
+            <summary>
+            检查对象字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4WS_CheckPropertyNew)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperWS.GetDataTableWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperWS.GetDataTable_TopWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperWS.GetDataTableByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperWS.Getcc_CourseExamPaperWs(Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objcc_CourseExamPaperEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperWS.GetFirstcc_CourseExamPaper_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperWS.GetObjByCourseExamPaperId_Cache(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "strCourseExamPaperId">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperWS.UpdateBySqlWithCondition(Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN,System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_UpdateBySqlWithCondition)
+            </summary>
+            <param name = "objcc_CourseExamPaperEN">需要修改的对象</param>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperWS.GetMaxStrIdWs">
+            <summary>
+            获取当前表关键字值的最大值,再加1,避免重复
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetMaxStrId)
+            </summary>
+            <returns>当前表关键字值的最大值,再加1</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperWS.GetMaxStrIdByPrefixWs(System.String)">
+            <summary>
+            根据前缀获取当前表关键字值的最大值,再加1,避免重复
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetMaxStrIdByPrefix)
+            </summary>
+            <returns>当前表关键字值的最大值,再加1</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperWS.getStrLen(System.String)">
+            <summary>
+            获取字符串长度,其中汉字为2个字节,英文为1个字节
+            (AutoGCLib.AutoGCPubFuncV6:GengetStrLen)
+            </summary>
+            <param name = "strTemp">给定的原字符串</param>
+            <returns>返回字符串长度</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:Questionnaire4WS.clscc_ExamGradeWS">
+            <summary>
+            题库等级(cc_ExamGrade)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clscc_ExamGradeWS.arrcc_ExamGradeObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clscc_ExamGradeWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_ExamGradeWS.Getcc_ExamGradeServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_ExamGradeWS.BindCbo_ExamGradeId(System.Windows.Forms.ComboBox)">
+            <summary>
+            绑定基于Win的下拉框
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_ComboBoxBindFunction)
+            </summary>
+            <param name="objComboBox">需要绑定当前表的下拉框</param>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_ExamGradeWS.BindDdl_ExamGradeId(System.Web.UI.WebControls.DropDownList)">
+            <summary>
+            绑定基于Web的下拉框
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_DdlBindFunction)
+            </summary>
+            <param name="objDDL">需要绑定当前表的下拉框</param>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_ExamGradeWS.BindLv_cc_ExamGrade(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_ExamGradeWS.CheckPropertyNew(Questionnaire4WS.ServiceReferencecc_ExamGrade.clscc_ExamGradeEN)">
+            <summary>
+            检查对象字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4WS_CheckPropertyNew)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_ExamGradeWS.GetDataTableWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_ExamGradeWS.GetDataTable_TopWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_ExamGradeWS.GetDataTableByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_ExamGradeWS.Getcc_ExamGradeWs(Questionnaire4WS.ServiceReferencecc_ExamGrade.clscc_ExamGradeEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objcc_ExamGradeEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_ExamGradeWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_ExamGradeWS.GetFirstcc_ExamGrade_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_ExamGradeWS.GetExamGradeNameByExamGradeId_Cache(System.String)">
+            <summary>
+            根据关键字获取相关名称, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecNameByKey_Cache)
+            </summary>
+            <param name = "strExamGradeId">所给的关键字</param>
+            <returns>根据关键字获取的名称</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_ExamGradeWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_ExamGradeWS.GetObjByExamGradeId_Cache(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "strExamGradeId">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_ExamGradeWS.UpdateBySqlWithCondition(Questionnaire4WS.ServiceReferencecc_ExamGrade.clscc_ExamGradeEN,System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_UpdateBySqlWithCondition)
+            </summary>
+            <param name = "objcc_ExamGradeEN">需要修改的对象</param>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_ExamGradeWS.GetMaxStrIdWs">
+            <summary>
+            获取当前表关键字值的最大值,再加1,避免重复
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetMaxStrId)
+            </summary>
+            <returns>当前表关键字值的最大值,再加1</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_ExamGradeWS.GetMaxStrIdByPrefixWs(System.String)">
+            <summary>
+            根据前缀获取当前表关键字值的最大值,再加1,避免重复
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetMaxStrIdByPrefix)
+            </summary>
+            <returns>当前表关键字值的最大值,再加1</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_ExamGradeWS.getStrLen(System.String)">
+            <summary>
+            获取字符串长度,其中汉字为2个字节,英文为1个字节
+            (AutoGCLib.AutoGCPubFuncV6:GengetStrLen)
+            </summary>
+            <param name = "strTemp">给定的原字符串</param>
+            <returns>返回字符串长度</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_ExamGradeWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:Questionnaire4WS.clsvcc_CourseExamPaperRelationshipWS">
+            <summary>
+            题目与试卷关系表(vcc_CourseExamPaperRelationship)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsvcc_CourseExamPaperRelationshipWS.arrvcc_CourseExamPaperRelationshipObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsvcc_CourseExamPaperRelationshipWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseExamPaperRelationshipWS.Getvcc_CourseExamPaperRelationshipServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseExamPaperRelationshipWS.BindLv_vcc_CourseExamPaperRelationship(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseExamPaperRelationshipWS.GetDataTableWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseExamPaperRelationshipWS.GetDataTable_TopWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseExamPaperRelationshipWS.GetDataTableByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseExamPaperRelationshipWS.Getvcc_CourseExamPaperRelationshipWs(Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objvcc_CourseExamPaperRelationshipEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseExamPaperRelationshipWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseExamPaperRelationshipWS.GetFirstvcc_CourseExamPaperRelationship_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseExamPaperRelationshipWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseExamPaperRelationshipWS.GetObjBymId_Cache(System.Int64)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "lngmId">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseExamPaperRelationshipWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:Questionnaire4WS.clsvcc_CourseExamPaperWS">
+            <summary>
+            v考卷表(vcc_CourseExamPaper)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsvcc_CourseExamPaperWS.arrvcc_CourseExamPaperObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsvcc_CourseExamPaperWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseExamPaperWS.Getvcc_CourseExamPaperServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseExamPaperWS.BindLv_vcc_CourseExamPaper(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseExamPaperWS.GetDataTableWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseExamPaperWS.GetDataTable_TopWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseExamPaperWS.GetDataTableByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseExamPaperWS.Getvcc_CourseExamPaperWs(Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objvcc_CourseExamPaperEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseExamPaperWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseExamPaperWS.GetFirstvcc_CourseExamPaper_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseExamPaperWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseExamPaperWS.GetObjByCourseExamPaperId_Cache(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "strCourseExamPaperId">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseExamPaperWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:Questionnaire4WS.clsAnswerWS">
+            <summary>
+            答案表(Answer)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsAnswerWS.arrAnswerObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsAnswerWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsAnswerWS.GetAnswerServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsAnswerWS.BindLv_Answer(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsAnswerWS.CheckPropertyNew(Questionnaire4WS.ServiceReferenceAnswer.clsAnswerEN)">
+            <summary>
+            检查对象字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4WS_CheckPropertyNew)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsAnswerWS.GetDataTableWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsAnswerWS.GetDataTable_TopWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsAnswerWS.GetDataTableByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsAnswerWS.GetAnswerWs(Questionnaire4WS.ServiceReferenceAnswer.clsAnswerEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objAnswerEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsAnswerWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsAnswerWS.GetFirstAnswer_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsAnswerWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsAnswerWS.GetObjByAnswerID_Cache(System.Int64)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "lngAnswerID">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsAnswerWS.AddNewRecordBySql2WithReturnKey(Questionnaire4WS.ServiceReferenceAnswer.clsAnswerEN)">
+            <summary>
+            把表对象添加到数据库中,并且返回该记录的关键字(针对Identity关键字)
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_AddNewRecordBySql2WithReturnKey)
+            </summary>
+            <param name = "objAnswerEN">需要添加的表对象</param>
+            <returns>返回新添加记录的关键字</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsAnswerWS.UpdateBySqlWithCondition(Questionnaire4WS.ServiceReferenceAnswer.clsAnswerEN,System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_UpdateBySqlWithCondition)
+            </summary>
+            <param name = "objAnswerEN">需要修改的对象</param>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsAnswerWS.getStrLen(System.String)">
+            <summary>
+            获取字符串长度,其中汉字为2个字节,英文为1个字节
+            (AutoGCLib.AutoGCPubFuncV6:GengetStrLen)
+            </summary>
+            <param name = "strTemp">给定的原字符串</param>
+            <returns>返回字符串长度</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsAnswerWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:Questionnaire4WS.clsQuestionnaireWS">
+            <summary>
+            题目表(Questionnaire)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsQuestionnaireWS.arrQuestionnaireObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsQuestionnaireWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsQuestionnaireWS.GetQuestionnaireServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsQuestionnaireWS.BindLv_Questionnaire(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsQuestionnaireWS.CheckPropertyNew(Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN)">
+            <summary>
+            检查对象字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4WS_CheckPropertyNew)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsQuestionnaireWS.GetDataTableWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsQuestionnaireWS.GetDataTable_TopWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsQuestionnaireWS.GetDataTableByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsQuestionnaireWS.GetQuestionnaireWs(Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objQuestionnaireEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsQuestionnaireWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsQuestionnaireWS.GetFirstQuestionnaire_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsQuestionnaireWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsQuestionnaireWS.GetObjByQuestionID_Cache(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "strQuestionID">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsQuestionnaireWS.UpdateBySqlWithCondition(Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN,System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_UpdateBySqlWithCondition)
+            </summary>
+            <param name = "objQuestionnaireEN">需要修改的对象</param>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsQuestionnaireWS.GetMaxStrIdWs">
+            <summary>
+            获取当前表关键字值的最大值,再加1,避免重复
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetMaxStrId)
+            </summary>
+            <returns>当前表关键字值的最大值,再加1</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsQuestionnaireWS.GetMaxStrIdByPrefixWs(System.String)">
+            <summary>
+            根据前缀获取当前表关键字值的最大值,再加1,避免重复
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetMaxStrIdByPrefix)
+            </summary>
+            <returns>当前表关键字值的最大值,再加1</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsQuestionnaireWS.getStrLen(System.String)">
+            <summary>
+            获取字符串长度,其中汉字为2个字节,英文为1个字节
+            (AutoGCLib.AutoGCPubFuncV6:GengetStrLen)
+            </summary>
+            <param name = "strTemp">给定的原字符串</param>
+            <returns>返回字符串长度</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsQuestionnaireWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:Questionnaire4WS.clsUserAnswerResultWS">
+            <summary>
+            用户问卷结果(UserAnswerResult)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsUserAnswerResultWS.arrUserAnswerResultObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsUserAnswerResultWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsUserAnswerResultWS.GetUserAnswerResultServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsUserAnswerResultWS.BindLv_UserAnswerResult(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsUserAnswerResultWS.CheckPropertyNew(Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN)">
+            <summary>
+            检查对象字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4WS_CheckPropertyNew)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsUserAnswerResultWS.GetDataTableWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsUserAnswerResultWS.GetDataTable_TopWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsUserAnswerResultWS.GetDataTableByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsUserAnswerResultWS.GetUserAnswerResultWs(Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objUserAnswerResultEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsUserAnswerResultWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsUserAnswerResultWS.GetFirstUserAnswerResult_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsUserAnswerResultWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsUserAnswerResultWS.GetObjByMinID_Cache(System.Int64)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "lngMinID">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsUserAnswerResultWS.AddNewRecordBySql2WithReturnKey(Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN)">
+            <summary>
+            把表对象添加到数据库中,并且返回该记录的关键字(针对Identity关键字)
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_AddNewRecordBySql2WithReturnKey)
+            </summary>
+            <param name = "objUserAnswerResultEN">需要添加的表对象</param>
+            <returns>返回新添加记录的关键字</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsUserAnswerResultWS.UpdateBySqlWithCondition(Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN,System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_UpdateBySqlWithCondition)
+            </summary>
+            <param name = "objUserAnswerResultEN">需要修改的对象</param>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsUserAnswerResultWS.getStrLen(System.String)">
+            <summary>
+            获取字符串长度,其中汉字为2个字节,英文为1个字节
+            (AutoGCLib.AutoGCPubFuncV6:GengetStrLen)
+            </summary>
+            <param name = "strTemp">给定的原字符串</param>
+            <returns>返回字符串长度</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsUserAnswerResultWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:Questionnaire4WS.clsUsersWS">
+            <summary>
+            用户表(Users)
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsUsersWS.arrUsersObjLst_Cache">
+            <summary>
+            静态的对象列表,用于缓存,针对记录较少,作为参数表可以使用
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsUsersWS.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsUsersWS.GetUsersServiceSoapClient">
+            <summary>
+            
+            (AutoGCLib.AutoGC6Cs_WS:A_GenWebServiceTransCode)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsUsersWS.BindCbo_UserId(System.Windows.Forms.ComboBox)">
+            <summary>
+            绑定基于Win的下拉框
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_ComboBoxBindFunction)
+            </summary>
+            <param name="objComboBox">需要绑定当前表的下拉框</param>
+        </member>
+        <member name="M:Questionnaire4WS.clsUsersWS.BindDdl_UserId(System.Web.UI.WebControls.DropDownList)">
+            <summary>
+            绑定基于Web的下拉框
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_DdlBindFunction)
+            </summary>
+            <param name="objDDL">需要绑定当前表的下拉框</param>
+        </member>
+        <member name="M:Questionnaire4WS.clsUsersWS.BindLv_Users(System.Windows.Forms.ListView,System.String)">
+            生成绑定ListView的代码
+             <summary>
+             函数功能:根据界面上查询控件中所设置内容查询表记录,
+            			 并显示在ListView中。
+             (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_BindListView)
+             </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsUsersWS.CheckPropertyNew(Questionnaire4WS.ServiceReferenceUsers.clsUsersEN)">
+            <summary>
+            检查对象字段值是否合法,1)检查是否可空;2)检查字段值长度是否超长,如果出错就抛出错误.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4WS_CheckPropertyNew)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsUsersWS.GetDataTableWs(System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsUsersWS.GetDataTable_TopWs(System.Int32,System.String)">
+            <summary>
+            根据条件获取数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetTopDataTable4Tab)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsUsersWS.GetDataTableByRangeWs(System.String,System.Int64,System.Int64)">
+            <summary>
+            根据条件获取一定范围的数据表,用DataTable表示
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetDataTable4TabByRange)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <param name = "lngMinNum">范围之最小值</param>
+            <param name = "lngMaxNum">范围之最大值</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsUsersWS.GetUsersWs(Questionnaire4WS.ServiceReferenceUsers.clsUsersEN@)">
+            <summary>
+            根据对象的关键字值,获取对象的全部属性
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecordProperty4Object)
+            </summary>
+            <param name = "objUsersEN">相关对象</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsUsersWS.GetFirstID_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的关键字值
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstID_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsUsersWS.GetFirstUsers_S(System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetFirstObject_S)
+            </summary>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsUsersWS.GetUserNameByUserId_Cache(System.String)">
+            <summary>
+            根据关键字获取相关名称, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetRecNameByKey_Cache)
+            </summary>
+            <param name = "strUserId">所给的关键字</param>
+            <returns>根据关键字获取的名称</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsUsersWS.InitListCache">
+            <summary>
+            初始化列表缓存.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_InitListCache)
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsUsersWS.GetObjByUserId_Cache(System.String)">
+            <summary>
+            根据关键字获取相关对象, 从缓存的对象列表中获取.
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetObjByKey_Cache)
+            </summary>
+            <param name = "strUserId">所给的关键字</param>
+            <returns>根据关键字获取的对象</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsUsersWS.UpdateBySqlWithCondition(Questionnaire4WS.ServiceReferenceUsers.clsUsersEN,System.String)">
+            <summary>
+            获取当前表满足条件的第一条记录的对象
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_UpdateBySqlWithCondition)
+            </summary>
+            <param name = "objUsersEN">需要修改的对象</param>
+            <param name = "strWhereCond">条件串</param>
+            <returns>返回的第一条记录的关键字值</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsUsersWS.GetMaxStrIdWs">
+            <summary>
+            获取当前表关键字值的最大值,再加1,避免重复
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetMaxStrId)
+            </summary>
+            <returns>当前表关键字值的最大值,再加1</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsUsersWS.GetMaxStrIdByPrefixWs(System.String)">
+            <summary>
+            根据前缀获取当前表关键字值的最大值,再加1,避免重复
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetMaxStrIdByPrefix)
+            </summary>
+            <returns>当前表关键字值的最大值,再加1</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsUsersWS.getStrLen(System.String)">
+            <summary>
+            获取字符串长度,其中汉字为2个字节,英文为1个字节
+            (AutoGCLib.AutoGCPubFuncV6:GengetStrLen)
+            </summary>
+            <param name = "strTemp">给定的原字符串</param>
+            <returns>返回字符串长度</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsUsersWS.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AutoGCLib.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsAnswerWSEx.GetObjLstByQuestionID(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="strQuestionID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperWSEx.Getcc_CourseExamPaperServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperWSEx.ApplyCourseExamPaperId(System.String,System.String,System.String,System.String)">
+            <summary>
+            申请试卷习题Id
+            </summary>
+            <param name="strCourseId">课程Id</param>
+            <param name="strExamPaperName">试卷习题名称</param>
+            <param name="strExamPaperTypeId">试卷习题类型</param>
+            <param name="strUserId">申请用户Id</param>
+            <returns>返回申请到的试卷习题Id</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseExamPaperWSEx.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AGC_CSV7.BusinessLogicEx.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="F:Questionnaire4WS.clscc_CourseTeacherRelationWSEx.arrcc_CourseTeacherRelationObjLst_Cache">
+            <summary>
+            静态的对象列表，用于缓存，针对记录较少，作为参数表可以使用
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clscc_CourseTeacherRelationWSEx.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseTeacherRelationWSEx.Getcc_CourseTeacherRelationServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseTeacherRelationWSEx.GetCourseIdLstByid_Teacher(System.String)">
+            <summary>
+            根据教师流水号获取相关课程Id列表
+            </summary>
+            <param name="strId_Teacher">教师流水号</param>
+            <returns>相关的课程Id列表</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseTeacherRelationWSEx.GetDataTable_cc_CourseTeacherRelationWs(System.String)">
+            <summary>
+            根据条件获取数据表，用DataTable表示
+            </summary>
+            <param name="strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clscc_CourseTeacherRelationWSEx.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AGC_CSV7.BusinessLogicEx.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:Questionnaire4WS.clsSysPara">
+            <summary>
+            clsSysPara。
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsSysPara.CurrPrjId">
+            <summary>
+            当前工程ID
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsSysPara.CurrSelPrjId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsSysPara.strUserId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsSysPara.strXMLFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsSysPara.strXMLFileName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsSysPara.strXMLDirectory">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsSysPara.strXmlSpParaFileName">
+            <summary>
+            用于定义SQL存储过程的XML文件名称
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsSysPara.ConfigFileName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsSysPara.strXmlDataSourceFileName">
+            <summary>
+            Xml数据源
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsSysPara.bolIsUseXmlDataSource">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsSysPara.strConnectStrName">
+            连接串名称
+        </member>
+        <member name="F:Questionnaire4WS.clsSysPara.bolIsUseConnectStrName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsSysPara.TempWebFolder">
+            <summary>
+            临时文件目录FOR WEB
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsSysPara.TempFileFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsSysPara.UpLoadFilesWebFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsSysPara.UpLoadFilesFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsSysPara.DownLoadFilesWebFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsSysPara.DownLoadFilesFolder">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsSysPara.FileSvrFileName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsSysPara.ErrorPage">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsSysPara.SuccessPage">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsSysPara.strCurrIPAddressAndPort">
+            <summary>
+            当前机器的IPAddress
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsSysPara.strCurrIPAddressAndPort2">
+            <summary>
+            当前机器的IPAddress(备用)
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsSysPara.bolIsUseBackupIpAddressAndCurrPrx">
+            <summary>
+            是否使用备用的统一平台服务地址
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsSysPara.strCurrIPAddressAndPort_Local">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsSysPara.strCurrPrx">
+            <summary>
+            当前机器的端口号
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsSysPara.strCurrPrx2">
+            <summary>
+            当前机器的端口号（备用）
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsSysPara.bolIsLocalHost">
+            <summary>
+            是否本机调试状态
+            </summary>
+        </member>
+        <member name="T:Questionnaire4WS.clsSysPara4WS">
+            <summary>
+            clsSysPara。
+            </summary>
+        </member>
+        <member name="P:Questionnaire4WS.clsSysPara4WS.strCurrIPAddressAndPort">
+            <summary>
+            当前机器的IPAddress
+            </summary>
+        </member>
+        <member name="P:Questionnaire4WS.clsSysPara4WS.strCurrIPAddressAndPort2">
+            <summary>
+            当前机器的IPAddress（备用）
+            </summary>
+        </member>
+        <member name="P:Questionnaire4WS.clsSysPara4WS.bolIsUseBackupIpAddressAndCurrPrx">
+            <summary>
+            是否使用备用的统一平台服务地址
+            </summary>
+        </member>
+        <member name="P:Questionnaire4WS.clsSysPara4WS.strCurrIPAddressAndPort_Local">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Questionnaire4WS.clsSysPara4WS.strCurrPrx">
+            <summary>
+            当前机器的端口号
+            </summary>
+        </member>
+        <member name="P:Questionnaire4WS.clsSysPara4WS.strCurrPrx2">
+            <summary>
+            当前机器的端口号（备用）
+            </summary>
+        </member>
+        <member name="P:Questionnaire4WS.clsSysPara4WS.bolIsLocalHost">
+            <summary>
+            是否本机调试状态
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsSysPara4WS.TestConnect(System.String@)">
+            <summary>
+            测试主连接
+            </summary>
+            <param name="strReturn">返回相关错误信息</param>
+            <returns>返回是否成功？</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsSysPara4WS.TestConnect2(System.String@)">
+            <summary>
+            测试备用连接
+            </summary>
+            <param name="strReturn">返回相关错误信息</param>
+            <returns>返回是否成功？</returns>
+        </member>
+        <member name="F:Questionnaire4WS.clsvcc_CourseTeacherRelationWSEx.arrvcc_CourseTeacherRelationObjLst_Cache">
+            <summary>
+            静态的对象列表，用于缓存，针对记录较少，作为参数表可以使用
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsvcc_CourseTeacherRelationWSEx.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseTeacherRelationWSEx.Getvcc_CourseTeacherRelationServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseTeacherRelationWSEx.GetCourseIdLstByTeacherId(System.String)">
+            <summary>
+            根据教师Id(工号)获取相关课程Id列表
+            </summary>
+            <param name="strTeacherID">教师Id(工号)</param>
+            <returns>相关的课程Id列表</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseTeacherRelationWSEx.GetDataTable_vcc_CourseTeacherRelationWs(System.String)">
+            <summary>
+            根据条件获取数据表，用DataTable表示
+            </summary>
+            <param name="strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvcc_CourseTeacherRelationWSEx.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AGC_CSV7.BusinessLogicEx.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="F:Questionnaire4WS.clsvCurrEduClsStuWSEx.arrvCurrEduClsStuObjLst_Cache">
+            <summary>
+            静态的对象列表，用于缓存，针对记录较少，作为参数表可以使用
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsvCurrEduClsStuWSEx.intFindFailCount">
+            <summary>
+            从缓存中查找失败的次数
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsvCurrEduClsStuWSEx.GetvCurrEduClsStuServiceSoapClient">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvCurrEduClsStuWSEx.GetCourseIdLstByid_Stu(System.String)">
+            <summary>
+            根据学生流水号获取相关的课程Id列表
+            </summary>
+            <param name="strId_Stu">学生流水号</param>
+            <returns>相关的课程Id列表</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvCurrEduClsStuWSEx.GetCourseIdLstByStuID(System.String)">
+            <summary>
+            根据学号获取相关的课程Id列表
+            </summary>
+            <param name="strStuId">学号</param>
+            <returns>相关的课程Id列表</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvCurrEduClsStuWSEx.GetDataTable_vCurrEduClsStuWs(System.String)">
+            <summary>
+            根据条件获取数据表，用DataTable表示
+            </summary>
+            <param name="strWhereCond">条件串</param>
+            <returns>返回满足条件一定范围的DataTable</returns>
+        </member>
+        <member name="M:Questionnaire4WS.clsvCurrEduClsStuWSEx.GetServiceUrl(System.String,System.String@)">
+            <summary>
+            获取Web服务的地址
+            (AGC_CSV7.BusinessLogicEx.AutoGC6Cs_WS:Gen_4Ws_GetServiceUrl)
+            </summary>
+            <returns>返回当前文件中Web服务的地址</returns>
+        </member>
+        <member name="T:Questionnaire4WS.clsDict_PageName_Dic">
+            <summary>
+            页面、目录字典
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsDict_PageName_Dic.arrPageName">
+            <summary>
+            页面名称
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsDict_PageName_Dic.arrDir">
+            <summary>
+            目录名称
+            </summary>
+        </member>
+        <member name="F:Questionnaire4WS.clsDict_PageName_Dic.mbolIsInitDict">
+            <summary>
+            是否初始化字典
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsDict_PageName_Dic.InitDict">
+            <summary>
+            初始化页面、目录字典
+            </summary>
+        </member>
+        <member name="M:Questionnaire4WS.clsDict_PageName_Dic.GetDir4PageName(System.String)">
+            <summary>
+            根据页面名称获取相应的目录
+            </summary>
+            <param name="strPageName"></param>
+            <returns></returns>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferenceAnswer.clsAnswerEN">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceAnswer.clsAnswerEN.AnswerID">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceAnswer.clsAnswerEN.QuestionID">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceAnswer.clsAnswerEN.AnswerIndex">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceAnswer.clsAnswerEN.AnswerOptionId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceAnswer.clsAnswerEN.AnswerMultiOptions">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceAnswer.clsAnswerEN.IsAutoCorrect">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceAnswer.clsAnswerEN.AnswerFillInBlank">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceAnswer.clsAnswerEN.AnswerTrueOrFalse">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceAnswer.clsAnswerEN.AnswerContent">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceAnswer.clsAnswerEN.Provider">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceAnswer.clsAnswerEN.Score">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceAnswer.clsAnswerEN.IsShow">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceAnswer.clsAnswerEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceAnswer.clsAnswerEN.UpdUser">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceAnswer.clsAnswerEN.Memo">
+            <remarks/>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferenceAnswer.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceAnswer.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceAnswer.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceAnswer.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceAnswer.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceAnswer.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceAnswer.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferencecc_CourseExamPaperRelationship.clscc_CourseExamPaperRelationshipEN">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaperRelationship.clscc_CourseExamPaperRelationshipEN.mId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaperRelationship.clscc_CourseExamPaperRelationshipEN.CourseExamPaperId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaperRelationship.clscc_CourseExamPaperRelationshipEN.CourseId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaperRelationship.clscc_CourseExamPaperRelationshipEN.QuestionID">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaperRelationship.clscc_CourseExamPaperRelationshipEN.UserId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaperRelationship.clscc_CourseExamPaperRelationshipEN.StartTime">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaperRelationship.clscc_CourseExamPaperRelationshipEN.PapersBigTopicId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaperRelationship.clscc_CourseExamPaperRelationshipEN.TopicOrderNum">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaperRelationship.clscc_CourseExamPaperRelationshipEN.OrderNum">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaperRelationship.clscc_CourseExamPaperRelationshipEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaperRelationship.clscc_CourseExamPaperRelationshipEN.UpdUser">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaperRelationship.clscc_CourseExamPaperRelationshipEN.Memo">
+            <remarks/>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferencecc_CourseExamPaperRelationship.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaperRelationship.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaperRelationship.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaperRelationship.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaperRelationship.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaperRelationship.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaperRelationship.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN.CourseExamPaperId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN.CourseId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN.ExamPaperName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN.PaperIndex">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN.ExamPaperTypeId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN.IsShow">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN.TotalScore">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN.ViewCount">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN.DoneNumber">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN.PaperTime">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN.DownloadNumber">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN.CollectionCount">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN.LikeCount">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN.id_XzMajor">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN.PaperDispModeId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN.ExamCreateTime">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN.CreateUserID">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN.IsOpenToAllStu">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN.IsOpenToSchool">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN.IsOpenToSocial">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN.CourseChapterId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN.IsAutoGeneQuestion">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN.IsCanMultiDo">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN.UpdUserId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clscc_CourseExamPaperEN.Memo">
+            <remarks/>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseExamPaper.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferencecc_CourseTeacherRelation.clscc_CourseTeacherRelationEN">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseTeacherRelation.clscc_CourseTeacherRelationEN.CourseTeacherRelationId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseTeacherRelation.clscc_CourseTeacherRelationEN.CourseId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseTeacherRelation.clscc_CourseTeacherRelationEN.id_Teacher">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseTeacherRelation.clscc_CourseTeacherRelationEN.IsCourseManager">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseTeacherRelation.clscc_CourseTeacherRelationEN.LastVisitedDate">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseTeacherRelation.clscc_CourseTeacherRelationEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseTeacherRelation.clscc_CourseTeacherRelationEN.UpdUser">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseTeacherRelation.clscc_CourseTeacherRelationEN.Memo">
+            <remarks/>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferencecc_CourseTeacherRelation.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseTeacherRelation.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseTeacherRelation.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseTeacherRelation.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseTeacherRelation.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseTeacherRelation.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_CourseTeacherRelation.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferencecc_Course.clscc_CourseEN">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_Course.clscc_CourseEN.CourseId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_Course.clscc_CourseEN.CourseCode">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_Course.clscc_CourseEN.CourseDescription">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_Course.clscc_CourseEN.CourseName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_Course.clscc_CourseEN.CourseTypeID">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_Course.clscc_CourseEN.CreateDate">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_Course.clscc_CourseEN.ExcellentTypeId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_Course.clscc_CourseEN.ExcellentYear">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_Course.clscc_CourseEN.IsBuildingCourse">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_Course.clscc_CourseEN.IsDoubleLanguageCourse">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_Course.clscc_CourseEN.IsOpen">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_Course.clscc_CourseEN.IsRecommendedCourse">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_Course.clscc_CourseEN.IsSelfPropelledCourse">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_Course.clscc_CourseEN.OperationDate">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_Course.clscc_CourseEN.OrderNum">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_Course.clscc_CourseEN.OuterLink">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_Course.clscc_CourseEN.ThemeID">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_Course.clscc_CourseEN.ViewCount">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_Course.clscc_CourseEN.id_XzMajor">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_Course.clscc_CourseEN.id_XzCollege">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_Course.clscc_CourseEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_Course.clscc_CourseEN.UpdUserId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_Course.clscc_CourseEN.Memo">
+            <remarks/>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferencecc_Course.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_Course.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_Course.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_Course.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_Course.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_Course.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_Course.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferencecc_ExamGrade.clscc_ExamGradeEN">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_ExamGrade.clscc_ExamGradeEN.ExamGradeId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_ExamGrade.clscc_ExamGradeEN.ExamGradeName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_ExamGrade.clscc_ExamGradeEN.Memo">
+            <remarks/>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferencecc_ExamGrade.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_ExamGrade.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_ExamGrade.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_ExamGrade.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_ExamGrade.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_ExamGrade.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencecc_ExamGrade.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.QuestionID">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.QuestionIndex">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.QuestionName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.QuestionContent">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.QuestionMemo">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.QuestionNo">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.ExamAnswer">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.CourseId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.CourseChapterId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.QuestionTypeId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.ExamGradeId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.AnswerTypeId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.GridTitle">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.AnswerModeId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.IsHaveAdditionalMemo">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.QuestionnaireSetId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.QuestionScore">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.QuestionName_Add">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.DefaultValue">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.TextDirectId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.FillInTextWidth">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.MemoTextWidth">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.CodeTab">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.CodeTab_Code">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.CodeTab_Name">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.CodeTab_Condition">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.RelaEvent">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.FirstIndent">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.DefaultSelectItem">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.IfLinkage">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.LinkageIndex">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.IsAutoGridTitle">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.FillInTextHeight">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.IsMulti4FillInText">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.CheckBoxLimitCount">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.RoleId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.IsShow">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.IsCast">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.LikeCount">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.AnswerAttLimitSize">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.LimitedResourceType">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.IsEffective">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.UpdUser">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsQuestionnaireEN.Memo">
+            <remarks/>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferenceQuestionnaire.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceQuestionnaire.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferenceTeachingSolution.clsTeachingSolutionEN">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceTeachingSolution.clsTeachingSolutionEN.TeachingSolutionId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceTeachingSolution.clsTeachingSolutionEN.TeachingSolutionName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceTeachingSolution.clsTeachingSolutionEN.CourseId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceTeachingSolution.clsTeachingSolutionEN.id_Teacher">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceTeachingSolution.clsTeachingSolutionEN.BriefIntroduction">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceTeachingSolution.clsTeachingSolutionEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceTeachingSolution.clsTeachingSolutionEN.UpdUser">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceTeachingSolution.clsTeachingSolutionEN.Memo">
+            <remarks/>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferenceTeachingSolution.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceTeachingSolution.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceTeachingSolution.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceTeachingSolution.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceTeachingSolution.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceTeachingSolution.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceTeachingSolution.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN.MinID">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN.QuestionID">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN.QuestionnaireSetId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN.CourseId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN.CourseExamPaperId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN.AnswerOptionId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN.BatchId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN.UserId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN.AnswerText">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN.AnswerDate">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN.AnswerTime">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN.AnswerIP">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN.IsAccess">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN.IsAccessC">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN.id_School">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN.School">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN.AnswerMode">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN.IsMarking">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN.IsRight">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN.Score">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN.MarkTime">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN.MarkerId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN.Comment">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN.IsAccessKnowledge">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN.UpdUser">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsUserAnswerResultEN.Memo">
+            <remarks/>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUserAnswerResult.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferenceUsers.clsUsersEN">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsUsersEN.UserId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsUsersEN.UserName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsUsersEN.DepartmentId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsUsersEN.UserStateId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsUsersEN.Password">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsUsersEN.IsGpUser">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsUsersEN.SchoolID1">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsUsersEN.BeginYearMonth">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsUsersEN.EndYearMonth">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsUsersEN.id_GradeBase">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsUsersEN.id_XzCollege">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsUsersEN.id_XzMajor">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsUsersEN.IsLeaved">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsUsersEN.StuIdTeacherId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsUsersEN.Email">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsUsersEN.PhoneNumber">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsUsersEN.AvatarsPicture">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsUsersEN.IdentityID">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsUsersEN.AuditDate">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsUsersEN.AuditUser">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsUsersEN.IsAudit">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsUsersEN.IsRegister">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsUsersEN.RegisterDate">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsUsersEN.MobilePhone">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsUsersEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsUsersEN.UpdUser">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsUsersEN.Memo">
+            <remarks/>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferenceUsers.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferenceUsers.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.mId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.CourseExamPaperId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.ExamPaperName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.CourseId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.CourseName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.QuestionID">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.QuestionIndex">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.QuestionName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.QuestionContent">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.ExamAnswer">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.CourseChapterId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.CourseChapterName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.ParentNodeID">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.ParentNodeName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.QuestionTypeId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.QuestionTypeName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.ExamGradeId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.ExamGradeName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.AnswerTypeId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.AnswerModeId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.IsHaveAdditionalMemo">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.QuestionScore">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.QuestionName_Add">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.DefaultValue">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.TextDirectId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.FillInTextWidth">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.MemoTextWidth">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.CodeTab">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.CodeTab_Code">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.CodeTab_Name">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.CodeTab_Condition">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.RelaEvent">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.FirstIndent">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.DefaultSelectItem">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.FillInTextHeight">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.IsMulti4FillInText">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.CheckBoxLimitCount">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.IsEffective">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.UserId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.StartTime">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.PapersBigTopicId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.PapersBigTopicName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.TopicDescription">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.TopicScores">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.TopicOrderNum">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.OrderNum">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsvcc_CourseExamPaperRelationshipEN.UpdUser">
+            <remarks/>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaperRelationship.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.CourseExamPaperId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.CourseId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.CourseName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.ExamPaperName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.PaperIndex">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.ExamPaperTypeId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.ExamPaperTypeName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.IsShow">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.TotalScore">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.ViewCount">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.DoneNumber">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.PaperTime">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.DownloadNumber">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.CollectionCount">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.LikeCount">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.id_XzMajor">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.MajorName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.PaperDispModeId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.PaperDispModeName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.ExamCreateTime">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.CreateUserID">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.UserName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.IsOpenToAllStu">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.IsOpenToSchool">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.IsOpenToSocial">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.CourseChapterId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.CourseChapterName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.ChapterId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.SectionId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.ChapterName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.SectionName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.ChapterName_Sim">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.SectionName_Sim">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.IsAutoGeneQuestion">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.IsCanMultiDo">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.UpdUserId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.Memo">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.QuestionNum">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsvcc_CourseExamPaperEN.BigTopicNum">
+            <remarks/>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseExamPaper.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.CourseTeacherRelationId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.CourseId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.CourseCode">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.CourseDescription">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.CourseName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.CourseTypeID">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.CreateDate">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.ExcellentTypeId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.ExcellentYear">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.IsBuildingCourse">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.IsDoubleLanguageCourse">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.IsOpen">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.IsRecommendedCourse">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.IsSelfPropelledCourse">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.OperationDate">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.OrderNum">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.OuterLink">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.ThemeID">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.ViewCount">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.id_XzMajor">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.id_XzCollege">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.id_Teacher">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.TeacherID">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.TeacherName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.CardNo">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.IsCourseManager">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.LastVisitedDate">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.UpdUser">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsvcc_CourseTeacherRelationEN.Memo">
+            <remarks/>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevcc_CourseTeacherRelation.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.id_EduClassStu">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.id_CurrEduClass">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.CurrEduClassID">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.EduClassName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.CourseId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.CourseCode">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.CourseName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.TeachingSolutionId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.TeachingSolutionName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.id_XzCollege">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.CollegeID">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.CollegeName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.LessonQtyPerWeek">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.Mark">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.id_UniZone">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.GradeBaseName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.IsEffective">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.id_CourseType">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.CourseTypeID">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.CourseTypeName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.IsDegree">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.CurrStuNum">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.id_Stu">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.StuID">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.StuName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.id_Sex">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.SexDesc">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.MajorID">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.MajorName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.id_AdminClass">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.Birthday">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.EduClsStuStateID">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.GetScoreTimes">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.Confirmed">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.SchoolTerm">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.SchoolYear">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.SignInDate">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.SignInStateID">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.SignInUser">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.ModifyDate">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.ModifyUserID">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsvCurrEduClsStuEN.CollegeName4Stu">
+            <remarks/>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevCurrEduClsStu.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferencevTeachingSolution.clsvTeachingSolutionEN">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevTeachingSolution.clsvTeachingSolutionEN.TeachingSolutionId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevTeachingSolution.clsvTeachingSolutionEN.TeachingSolutionName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevTeachingSolution.clsvTeachingSolutionEN.CourseId">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevTeachingSolution.clsvTeachingSolutionEN.CourseCode">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevTeachingSolution.clsvTeachingSolutionEN.CourseDescription">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevTeachingSolution.clsvTeachingSolutionEN.id_Teacher">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevTeachingSolution.clsvTeachingSolutionEN.TeacherID">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevTeachingSolution.clsvTeachingSolutionEN.TeacherName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevTeachingSolution.clsvTeachingSolutionEN.id_Sex">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevTeachingSolution.clsvTeachingSolutionEN.SexDesc">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevTeachingSolution.clsvTeachingSolutionEN.CollegeName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevTeachingSolution.clsvTeachingSolutionEN.id_ProfGrade">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevTeachingSolution.clsvTeachingSolutionEN.ProfenssionalGradeName">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevTeachingSolution.clsvTeachingSolutionEN.CollegeID">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevTeachingSolution.clsvTeachingSolutionEN.id_XzCollege">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevTeachingSolution.clsvTeachingSolutionEN.id_XzMajor">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevTeachingSolution.clsvTeachingSolutionEN.BriefIntroduction">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevTeachingSolution.clsvTeachingSolutionEN.UpdDate">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevTeachingSolution.clsvTeachingSolutionEN.UpdUser">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevTeachingSolution.clsvTeachingSolutionEN.Memo">
+            <remarks/>
+        </member>
+        <member name="T:Questionnaire4WS.ServiceReferencevTeachingSolution.clsEntityBase2">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevTeachingSolution.clsEntityBase2.IntTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevTeachingSolution.clsEntityBase2.StrTag">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevTeachingSolution.clsEntityBase2.IsCheckProperty">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevTeachingSolution.clsEntityBase2.ErrNo">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevTeachingSolution.clsEntityBase2.DispErrMsg">
+            <remarks/>
+        </member>
+        <member name="P:Questionnaire4WS.ServiceReferencevTeachingSolution.clsEntityBase2.TabKeyFldNames">
+            <remarks/>
+        </member>
+    </members>
+</doc>

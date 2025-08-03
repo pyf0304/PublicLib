@@ -1,0 +1,1342 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>PrintClass</name>
+    </assembly>
+    <members>
+        <member name="T:PrintClass.TextAlign">
+            <summary>
+            文本对齐方式
+            </summary>
+        </member>
+        <member name="F:PrintClass.TextAlign.TopLeft">
+            <summary>
+            左顶
+            </summary>
+        </member>
+        <member name="F:PrintClass.TextAlign.MiddleLeft">
+            <summary>
+            左中
+            </summary>
+        </member>
+        <member name="F:PrintClass.TextAlign.BottomLeft">
+            <summary>
+            左底
+            </summary>
+        </member>
+        <member name="F:PrintClass.TextAlign.TopCenter">
+            <summary>
+            顶中
+            </summary>
+        </member>
+        <member name="F:PrintClass.TextAlign.MiddleCenter">
+            <summary>
+            内部中中
+            </summary>
+        </member>
+        <member name="F:PrintClass.TextAlign.BottomCenter">
+            <summary>
+            底中
+            </summary>
+        </member>
+        <member name="F:PrintClass.TextAlign.TopRight">
+            <summary>
+            右顶
+            </summary>
+        </member>
+        <member name="F:PrintClass.TextAlign.MiddleRight">
+            <summary>
+            右中
+            </summary>
+        </member>
+        <member name="F:PrintClass.TextAlign.BottomRight">
+            <summary>
+            右底
+            </summary>
+        </member>
+        <member name="F:PrintClass.TextAlign.NULL">
+            <summary>
+            无定义
+            </summary>
+        </member>
+        <member name="T:PrintClass.CellPositionInTable">
+            <summary>
+            单元格在表格中关系
+            </summary>
+        </member>
+        <member name="F:PrintClass.CellPositionInTable.TopLeft">
+            <summary>
+            左顶
+            </summary>
+        </member>
+        <member name="F:PrintClass.CellPositionInTable.MiddleLeft">
+            <summary>
+            左中
+            </summary>
+        </member>
+        <member name="F:PrintClass.CellPositionInTable.BottomLeft">
+            <summary>
+            左底
+            </summary>
+        </member>
+        <member name="F:PrintClass.CellPositionInTable.TopCenter">
+            <summary>
+            顶中
+            </summary>
+        </member>
+        <member name="F:PrintClass.CellPositionInTable.MiddleCenter">
+            <summary>
+            内部中中
+            </summary>
+        </member>
+        <member name="F:PrintClass.CellPositionInTable.BottomCenter">
+            <summary>
+            底中
+            </summary>
+        </member>
+        <member name="F:PrintClass.CellPositionInTable.TopRight">
+            <summary>
+            右顶
+            </summary>
+        </member>
+        <member name="F:PrintClass.CellPositionInTable.MiddleRight">
+            <summary>
+            右中
+            </summary>
+        </member>
+        <member name="F:PrintClass.CellPositionInTable.BottomRight">
+            <summary>
+            右底
+            </summary>
+        </member>
+        <member name="F:PrintClass.CellPositionInTable.NULL">
+            <summary>
+            无定义
+            </summary>
+        </member>
+        <member name="T:PrintClass.CellPositionInRow">
+            <summary>
+            单元格在表行中关系
+            </summary>
+        </member>
+        <member name="F:PrintClass.CellPositionInRow.Left">
+            <summary>
+            左
+            </summary>
+        </member>
+        <member name="F:PrintClass.CellPositionInRow.Center">
+            <summary>
+            居中
+            </summary>
+        </member>
+        <member name="F:PrintClass.CellPositionInRow.Right">
+            <summary>
+            居右
+            </summary>
+        </member>
+        <member name="F:PrintClass.CellPositionInRow.NULL">
+            <summary>
+            无定义
+            </summary>
+        </member>
+        <member name="T:PrintClass.RowPositionInTable">
+            <summary>
+            表行在表格中关系
+            </summary>
+        </member>
+        <member name="F:PrintClass.RowPositionInTable.Top">
+            <summary>
+            居顶
+            </summary>
+        </member>
+        <member name="F:PrintClass.RowPositionInTable.Middle">
+            <summary>
+            居中
+            </summary>
+        </member>
+        <member name="F:PrintClass.RowPositionInTable.Bottom">
+            <summary>
+            居底
+            </summary>
+        </member>
+        <member name="F:PrintClass.RowPositionInTable.NULL">
+            <summary>
+            无定义
+            </summary>
+        </member>
+        <member name="T:PrintClass.clsBaseDrawObj">
+            <summary>
+            clsBaseDrawObj 的摘要说明。
+            </summary>
+        </member>
+        <member name="F:PrintClass.clsBaseDrawObj.pnlTable">
+            <summary>
+            显示容器
+            </summary>
+        </member>
+        <member name="F:PrintClass.clsBaseDrawObj.pnlHead">
+            <summary>
+            显示容器-针对标题行
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.TextHeight">
+            <summary>
+            文本的高度
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.IsHaveShading">
+            <summary>
+            是否有底纹
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.Id">
+            <summary>
+            ID
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.Tag">
+            <summary>
+            对象的Tag
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.IntTag">
+            <summary>
+            对象的Tag，针对Int型
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.BackColor">
+            <summary>
+            背景色
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.IsSetDrawLine">
+            <summary>
+            是否设置画线
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.CssClass">
+            <summary>
+            Css样式表
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.IsDrawLine">
+            <summary>
+            是否画线，即不画线就是无线表
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.PrintableSize">
+            <summary>
+            可打印的尺寸
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.CurLeft">
+            <summary>
+            当前距左边距的水平距离
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.CurTop">
+            <summary>
+            当前距上边距的垂直距离
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.Width">
+            <summary>
+            宽
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.Height">
+            <summary>
+            高
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.RowSpace">
+            <summary>
+            行距
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.FontHeight">
+            <summary>
+            字体高度
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.FontName">
+            <summary>
+            字体名称
+            </summary>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.CreateFont">
+            <summary>
+            建立字体对象
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.FontSize">
+            <summary>
+            字号
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.FontBold">
+            <summary>
+            是否粗体
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.FontItalic">
+            <summary>
+            是否斜体
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.FontUnderline">
+            <summary>
+            是否下划线
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.IsUseDefaultFont">
+            <summary>
+            是否使用默认字体
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.ParentObj">
+            <summary>
+            父对象
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.TextAlign">
+            <summary>
+            文本对齐方式
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.IsLineWrap">
+            <summary>
+            是否自动换行
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.DrawColor">
+            <summary>
+            绘图对象的颜色
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.DistFromParentObj">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.Lenght">
+            <summary>
+            绘图对象的长度，以毫米为单位
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.Thickness">
+            <summary>
+            绘图对象的厚度
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.LeftTop">
+            <summary>
+            绘图对象的左上角的位置坐标
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.RelativeLeftTop">
+            <summary>
+            绘图对象相对于父对象的左上角位置坐标
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.IsSeled">
+            <summary>
+            是否被选
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.Graph">
+            <summary>
+            画布
+            </summary>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.Draw(System.Drawing.Graphics)">
+            <summary>
+            画出绘图对象
+            </summary>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.Draw">
+            <summary>
+            画出绘图对象
+            </summary>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.Show">
+            <summary>
+            画出绘图对象
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.SelectRegion">
+            <summary>
+            用于选择该对象的矩形区域
+            </summary>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.GetSelectedSubObj(System.Drawing.Point)">
+            <summary>
+            获取本对象中被选的子对象
+            </summary>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.SetSelRect(System.Drawing.Rectangle)">
+            <summary>
+            设置选择矩形数组。当选取一个对象时在这个对象的四周显示8个矩形框，
+                该函数用来设置这8个矩形框
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.Name">
+            <summary>
+            对象的名称
+            </summary>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.DelSubObj(PrintClass.clsBaseDrawObj)">
+            <summary>
+            删除子对象
+            </summary>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.MoveSubObj(PrintClass.clsBaseDrawObj,System.Drawing.Size)">
+            <summary>
+            移动子对象
+            </summary>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.DelAllSubObjs">
+            <summary>
+            删除所有子对象
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsBaseDrawObj.TypeName">
+            <summary>
+            类型名称
+            </summary>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subCenterStringCR(System.String)">
+            <summary>
+            在当前行居中输出文字,输出后换行
+            </summary>
+            <param name="mstring"></param>
+            <param name="curY"></param>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subCenterStringCR(System.String,System.Single)">
+            <summary>
+            居中输出文字,输出后换行
+            </summary>
+            <param name="mstring"></param>
+            <param name="curY"></param>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subDrawImage(System.String,System.Int32,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            在当前行，当前位置输出字符串
+            </summary>
+            <param name="mstring">需要输出的字符串</param>
+            <param name="intLeft">距左边界的距离</param>
+            <param name="intHigh">距上边界的距离</param>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subDrawStringBak(System.String,System.Drawing.Font,PrintClass.TextAlign)">
+            <summary>
+            居中输出文字,输出后换行
+            </summary>
+            <param name="mstring"></param>
+            <param name="curY"></param>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subDrawStringWithFormat(System.String,System.Boolean)">
+            <summary>
+            在当前行，当前位置输出字符串,在字符串中带有格式
+            </summary>
+            <param name="mstring">需要输出的字符串</param>
+            <param name="intLeft">距左边界的距离</param>
+            <param name="intHigh">距上边界的距离</param>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subDrawStringWithFormatForEN(System.String)">
+            <summary>
+            在当前行，当前位置输出字符串,在字符串中带有格式,主要针对英文
+            </summary>
+            <param name="mstring">需要输出的字符串</param>
+            <param name="intLeft">距左边界的距离</param>
+            <param name="intHigh">距上边界的距离</param>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subDrawString(System.String)">
+            <summary>
+            在当前行，当前位置输出字符串
+            </summary>
+            <param name="mstring">需要输出的字符串</param>
+            <param name="intLeft">距左边界的距离</param>
+            <param name="intHigh">距上边界的距离</param>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subDrawStringEx(System.String)">
+            <summary>
+            在当前行，当前位置输出字符串, 在行尾加适当的宽度。
+            </summary>
+            <param name="mstring">需要输出的字符串</param>
+            <param name="intLeft">距左边界的距离</param>
+            <param name="intHigh">距上边界的距离</param>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.CalcTextHeight">
+            <summary>
+            计算文本的高度
+            </summary>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subDrawStringTest1(System.String)">
+            <summary>
+            在当前行，当前位置输出字符串
+            </summary>
+            <param name="mstring">需要输出的字符串</param>
+            <param name="intLeft">距左边界的距离</param>
+            <param name="intHigh">距上边界的距离</param>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subDrawString_UnderLine(System.String)">
+            <summary>
+            在当前行，当前位置输出字符串
+            </summary>
+            <param name="mstring">需要输出的字符串</param>
+            <param name="intLeft">距左边界的距离</param>
+            <param name="intHigh">距上边界的距离</param>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subDrawUnderLine(System.Single)">
+            <summary>
+            在当前行，当前位置画字符下划线，而不需要输出字符串
+            </summary>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subDrawString(System.String,System.Int32,System.Int32)">
+            <summary>
+            在指定位置输出字符串
+            </summary>
+            <param name="mstring">需要输出的字符串</param>
+            <param name="intLeft">距左边界的距离</param>
+            <param name="intHigh">距上边界的距离</param>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subLeftString(System.String)">
+            <summary>
+            在当前行居左输出文字,输出后不换行
+            </summary>
+            <param name="mstring">需要输出的字符串</param>
+            <param name="curY">当前垂直高度</param>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subLeftSpace(System.Single)">
+            <summary>
+            在当前行居左输出文字,输出后不换行
+            </summary>
+            <param name="mstring">需要输出的字符串</param>
+            <param name="curY">当前垂直高度</param>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subSpace(System.Single)">
+            <summary>
+            在当前行居左输出文字,输出后不换行
+            </summary>
+            <param name="mstring">需要输出的字符串</param>
+            <param name="curY">当前垂直高度</param>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.GetCharNumByWidth(System.String,System.Single)">
+            <summary>
+            根据一定的宽度来计算字符串中的字符数
+            </summary>
+            <param name="mString"></param>
+            <param name="fltStrWidth"></param>
+            <returns></returns>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.GetCharNumByWidth(System.String,System.Single,System.Drawing.Font)">
+            <summary>
+            根据一定的宽度来计算字符串中的字符数
+            </summary>
+            <param name="mString"></param>
+            <param name="fltStrWidth"></param>
+            <returns></returns>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.GetCharNumByWidthEx(System.String,System.Single)">
+            <summary>
+            根据一定的宽度来计算字符串中的字符数
+            </summary>
+            <param name="mString"></param>
+            <param name="fltStrWidth"></param>
+            <returns></returns>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.GetStringWidth(System.String,System.String,System.Single)">
+            <summary>
+            计算字符串的打印宽度
+            </summary>
+            <param name="mString">字符串</param>
+            <param name="strFontName">字体名</param>
+            <param name="fltFontSize">字体大小</param>
+            <returns>字符串的宽度</returns>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subLeftStringCR(System.String)">
+            <summary>
+            居左输出文字，输出后换行
+            </summary>
+            <param name="mString">需要输出的字符串</param>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subLeftString(System.String,System.Int32)">
+            <summary>
+            居左输出文字,输出后不换行
+            </summary>
+            <param name="mString">需要输出的字符串</param>
+            <param name="curY">当前垂直高度</param>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subLeftStringCR(System.String,System.Int32)">
+            <summary>
+            居左输出文字，输出后换行
+            </summary>
+            <param name="mString">需要输出的字符串</param>
+            <param name="curY">当前垂直高度</param>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subRightStringCR(System.String,System.Int32)">
+            <summary>
+            居右输出文字,输出后换行
+            </summary>
+            <param name="mString"></param>
+            <param name="curY"></param>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subRightStringCR＿UnderLine(System.String,System.Int32)">
+            <summary>
+            居右输出文字,输出后换行
+            </summary>
+            <param name="mString"></param>
+            <param name="curY"></param>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subRightStringCR(System.String)">
+            <summary>
+            居右输出文字,输出后换行
+            </summary>
+            <param name="mString"></param>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subGetStringWidth(System.String)">
+            <summary>
+            居右输出文字,输出后换行
+            </summary>
+            <param name="mString"></param>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subGetStrEndSpace">
+            <summary>
+            获取当前字体字号下，输出串尾的空白空间
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subDrawLine(System.Drawing.PointF,System.Drawing.PointF)">
+            <summary>
+            画细线
+            </summary>
+            <param name="P1"></param>
+            <param name="P2"></param>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subDrawShading(System.Single,System.Single,System.Single,System.Single)">
+            <summary>
+            画底纹
+            </summary>
+            <param name="strFileName"></param>
+            <param name="x"></param>
+            <param name="y"></param>
+            <param name="width"></param>
+            <param name="height"></param>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subDrawLine(System.Drawing.Point,System.Drawing.Point)">
+            <summary>
+            画细线
+            </summary>
+            <param name="P1"></param>
+            <param name="P2"></param>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subDrawLine(System.Drawing.Pen,System.Drawing.PointF,System.Drawing.PointF)">
+            <summary>
+            画细线
+            </summary>
+            <param name="P1"></param>
+            <param name="P2"></param>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subDrawBoldLine(System.Drawing.PointF,System.Drawing.PointF)">
+            <summary>
+            画粗线
+            </summary>
+            <param name="P1"></param>
+            <param name="P2"></param>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subDrawBoldLine(System.Drawing.Point,System.Drawing.Point)">
+            <summary>
+            画粗线
+            </summary>
+            <param name="P1"></param>
+            <param name="P2"></param>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subDrawHorizontalBoldLine(System.Drawing.PointF,System.Single)">
+            <summary>
+            画水平粗线
+            </summary>
+            <param name="P1"></param>
+            <param name="P2"></param>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subDrawHorizontalLine(System.Drawing.Pen,System.Drawing.PointF,System.Single)">
+            <summary>
+            画水平粗线
+            </summary>
+            <param name="P1"></param>
+            <param name="P2"></param>
+        </member>
+        <member name="M:PrintClass.clsBaseDrawObj.subSetPointPosition">
+            <summary>
+            设置除左上角之外，设置其他3点的位置
+            </summary>
+        </member>
+        <member name="T:PrintClass.clsDrawTable">
+            <summary>
+            clsPrintDoc 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:PrintClass.clsDrawTable.setColumnWidth(System.Int32,System.Single)">
+            <summary>
+            设置列宽
+            </summary>
+            <param name="index"></param>
+            <param name="fltValue"></param>
+        </member>
+        <member name="M:PrintClass.clsDrawTable.getColumnWidth(System.Int32)">
+            <summary>
+            获取列宽
+            </summary>
+            <param name="index"></param>
+            <returns></returns>
+        </member>
+        <member name="M:PrintClass.clsDrawTable.setColTitle(System.Int32,System.String)">
+            <summary>
+            设置列标题
+            </summary>
+            <param name="index"></param>
+            <param name="strValue"></param>
+        </member>
+        <member name="M:PrintClass.clsDrawTable.getColTitle(System.Int32)">
+            <summary>
+            获取列标题
+            </summary>
+            <param name="index"></param>
+            <param name="strValue"></param>
+        </member>
+        <member name="M:PrintClass.clsDrawTable.subDrawGridLine(System.Single)">
+            <summary>
+            画表格水平细线
+            </summary>
+            <param name="P1"></param>
+            <param name="P2"></param>
+        </member>
+        <member name="M:PrintClass.clsDrawTable.subDrawGridBoldLine(System.Single)">
+            <summary>
+            画表格水平粗线
+            </summary>
+            <param name="P1"></param>
+            <param name="P2"></param>
+        </member>
+        <member name="M:PrintClass.clsDrawTable.subDrawGridVertivalLine(System.Single,System.Single,System.Single)">
+            <summary>
+            画表格垂直细线
+            </summary>
+            <param name="P1"></param>
+            <param name="P2"></param>
+        </member>
+        <member name="M:PrintClass.clsDrawTable.subDrawGridVertivalLine(System.Single,System.Single)">
+            <summary>
+            画表格所有垂直细线
+            </summary>
+            <param name="P1"></param>
+            <param name="P2"></param>
+        </member>
+        <member name="M:PrintClass.clsDrawTable.subDrawGridVertivalBoldLine(System.Single,System.Single,System.Single)">
+            <summary>
+            画表格垂直粗线
+            </summary>
+            <param name="P1"></param>
+            <param name="P2"></param>
+        </member>
+        <member name="P:PrintClass.clsFormatText.Text">
+            <summary>
+            文本
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsFormatText.FontName">
+            <summary>
+            字体名称
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsFormatText.FontSize">
+            <summary>
+            字体大小
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsFormatText.FontStyle">
+            <summary>
+            字体类型
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsFormatText.OutputFont">
+            <summary>
+            输出字体
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsFormatText.IsCombined">
+            <summary>
+            是否被合并
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsFormatText.IsOutput">
+            <summary>
+            是否输出
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsFormatText.IsUnderline">
+            <summary>
+            是否下划线
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsFormatText.Width">
+            <summary>
+            输出文本宽度
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsFormatText.Height">
+            <summary>
+            输出文本高度
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsFormatText.OutputPosX">
+            <summary>
+            输出文本位置
+            </summary>
+        </member>
+        <member name="T:PrintClass.clsLabel">
+            <summary>
+            clsBaseDrawObj 的摘要说明。
+            </summary>
+        </member>
+        <member name="M:PrintClass.clsLabel.#ctor(System.String,System.String)">
+            <summary>
+            对象初始化
+            </summary>
+            <param name="pstrName"> 对象名</param>
+            <param name="pstrText">标签的文本</param>
+        </member>
+        <member name="M:PrintClass.clsLabel.Draw">
+            <summary>
+            画出绘图对象
+            </summary>
+        </member>
+        <member name="M:PrintClass.clsLabel.Show">
+            <summary>
+            画出绘图对象
+            </summary>
+        </member>
+        <member name="M:PrintClass.clsLabel.subDrawString(System.String,PrintClass.TextAlign)">
+            <summary>
+            居中输出文字,输出后换行
+            </summary>
+            <param name="mstring"></param>
+            <param name="curY"></param>
+        </member>
+        <member name="M:PrintClass.clsLabel.subDrawString(System.String,System.Drawing.Font,PrintClass.TextAlign)">
+            <summary>
+            居中输出文字,输出后换行
+            </summary>
+            <param name="mstring"></param>
+            <param name="curY"></param>
+        </member>
+        <member name="M:PrintClass.clsLabel.subDrawString(System.String,System.Boolean)">
+            <summary>
+            在当前行，当前位置输出字符串
+            </summary>
+            <param name="mstring">需要输出的字符串</param>
+            <param name="intLeft">距左边界的距离</param>
+            <param name="intHigh">距上边界的距离</param>
+        </member>
+        <member name="M:PrintClass.clsLabel.subDrawStringWithFormat(System.String,System.Boolean)">
+            <summary>
+            在当前行，当前位置输出字符串,在字符串中带有格式
+            </summary>
+            <param name="mstring">需要输出的字符串</param>
+            <param name="intLeft">距左边界的距离</param>
+            <param name="intHigh">距上边界的距离</param>
+        </member>
+        <member name="M:PrintClass.clsLabel.CalcTextHeight">
+            <summary>
+            计算文本的高度
+            </summary>
+        </member>
+        <member name="T:PrintClass.clsPageBody">
+            <summary>
+            clsPageBody 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:PrintClass.clsPageBottom">
+            <summary>
+            clsPageBottom 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:PrintClass.clsPageHead">
+            <summary>
+            clsPrintHead 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:PrintClass.clsPrint">
+            <summary>
+            Summary description for Class1.
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsPrint.Landscape">
+            <summary>
+            横向还是纵向,True为横向,False为纵向
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsPrint.PrinterName">
+            <summary>
+            打印机名称
+            </summary>
+        </member>
+        <member name="M:PrintClass.clsPrint.setFoneName(System.String)">
+            <summary>
+            设置字体名
+            </summary>
+            <param name="mFontName">新的字体名</param>
+            <returns>是否成功</returns>
+        </member>
+        <member name="M:PrintClass.clsPrint.setFoneSize(System.Single)">
+            <summary>
+            设置字号
+            </summary>
+            <param name="mFontSize"></param>
+            <returns></returns>
+        </member>
+        <member name="P:PrintClass.clsPrint.AdditionLeftSpace">
+            <summary>
+            附加的左边空
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsPrint.AdditionRightSpace">
+            <summary>
+            附加的右边空
+            </summary>
+        </member>
+        <member name="M:PrintClass.clsPrint.printDocument_PrintPage(System.Object,System.Drawing.Printing.PrintPageEventArgs)">
+            <summary>
+            打印事件
+            </summary>
+            <param name="sender"></param>
+            <param name="e"></param>
+        </member>
+        <member name="M:PrintClass.clsPrint.subCenterString(System.String,System.Int32)">
+            <summary>
+            居中输出文字
+            </summary>
+            <param name="mString">需要输出的字符串</param>
+            <param name="curY">当前的垂直位置</param>
+        </member>
+        <member name="M:PrintClass.clsPrint.subLeftString(System.String,System.Int32)">
+            <summary>
+            左对齐输出字符串
+            </summary>
+            <param name="mString"></param>
+            <param name="curY"></param>
+        </member>
+        <member name="M:PrintClass.clsPrint.subPrintPreview">
+            <summary>
+            打印预览
+            </summary>
+        </member>
+        <member name="M:PrintClass.clsPrint.subPrintPreview(PrintClass.clsBaseDrawObj)">
+            <summary>
+            打印预览
+            </summary>
+            <param name="objPrnObj"></param>
+        </member>
+        <member name="M:PrintClass.clsPrint.subPrint">
+            <summary>
+            打印。直接从打印机中输出
+            </summary>
+        </member>
+        <member name="M:PrintClass.clsPrint.subPrint(PrintClass.clsBaseDrawObj)">
+            <summary>
+            打印。直接从打印机中输出
+            </summary>
+            <param name="objPrnObj"></param>
+        </member>
+        <member name="T:PrintClass.clsPrintDoc">
+            <summary>
+            clsPrintDoc 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:PrintClass.clsTable">
+            <summary>
+            clsPrintDoc 的摘要说明。
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsTable.IsSpanRow4SameContent">
+            <summary>
+            是否跨行，针对上下相同单元格内容
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsTable.TableRealHeight">
+            <summary>
+            表实际的高度
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsTable.RowHeight">
+            <summary>
+            表行的高度
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsTable.CellSpace">
+            <summary>
+            表格的单元格间距
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsTable.Border">
+            <summary>
+            边框的线宽
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsTable.InnerBorder">
+            <summary>
+            表格内部线宽
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsTable.RecNumPerPage">
+            <summary>
+            每页记录数
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsTable.RealRecNum">
+            <summary>
+            实际记录数
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsTable.CurrRowNo">
+            <summary>
+            当前行号
+            </summary>
+        </member>
+        <member name="M:PrintClass.clsTable.getColTitle(System.Int32)">
+            <summary>
+            获取列标题
+            </summary>
+            <param name="index"></param>
+            <param name="strValue"></param>
+        </member>
+        <member name="M:PrintClass.clsTable.Draw">
+            <summary>
+            画表中的全部表行
+            </summary>
+        </member>
+        <member name="M:PrintClass.clsTable.Show">
+            <summary>
+            画表中的全部表行
+            </summary>
+        </member>
+        <member name="M:PrintClass.clsTable.subDrawGridLine(System.Single)">
+            <summary>
+            画表格水平细线
+            </summary>
+            <param name="P1"></param>
+            <param name="P2"></param>
+        </member>
+        <member name="M:PrintClass.clsTable.subDrawGridBoldLine(System.Single)">
+            <summary>
+            画表格水平粗线
+            </summary>
+            <param name="P1"></param>
+            <param name="P2"></param>
+        </member>
+        <member name="M:PrintClass.clsTable.subDrawGridVertivalLine(System.Single,System.Single,System.Single)">
+            <summary>
+            画表格垂直细线
+            </summary>
+            <param name="P1"></param>
+            <param name="P2"></param>
+        </member>
+        <member name="M:PrintClass.clsTable.subDrawGridVertivalLine(System.Single,System.Single)">
+            <summary>
+            画表格所有垂直细线
+            </summary>
+            <param name="P1"></param>
+            <param name="P2"></param>
+        </member>
+        <member name="M:PrintClass.clsTable.subDrawGridVertivalBoldLine(System.Single,System.Single,System.Single)">
+            <summary>
+            画表格垂直粗线
+            </summary>
+            <param name="P1"></param>
+            <param name="P2"></param>
+        </member>
+        <member name="M:PrintClass.clsTable.setColumnWidth(System.Int32,System.Single)">
+            <summary>
+            设置列宽
+            </summary>
+            <param name="index"></param>
+            <param name="fltValue"></param>
+        </member>
+        <member name="M:PrintClass.clsTable.getColumnWidth(System.Int32)">
+            <summary>
+            获取列宽
+            </summary>
+            <param name="index"></param>
+            <returns></returns>
+        </member>
+        <member name="M:PrintClass.clsTable.getRowHeight(System.Int32)">
+            <summary>
+            获取列宽
+            </summary>
+            <param name="index"></param>
+            <returns></returns>
+        </member>
+        <member name="M:PrintClass.clsTable.setColTitle(System.Int32,System.String)">
+            <summary>
+            设置列标题
+            </summary>
+            <param name="index"></param>
+            <param name="strValue"></param>
+        </member>
+        <member name="M:PrintClass.clsTable.AccessSpwnRow4SameContent">
+            <summary>
+            处理需要跨行的相同单元格内容
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:PrintClass.clsTable.CalcTextHeight">
+            <summary>
+            计算文本的高度
+            </summary>
+        </member>
+        <member name="T:PrintClass.clsTableCell">
+            <summary>
+            clsPrintDoc 的摘要说明。
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsTableCell.Text">
+            <summary>
+            单元格的文本内容
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsTableCell.IsRowSpaned">
+            <summary>
+            是否被跨行
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsTableCell.CellPosInTab">
+            <summary>
+            在表格中单元格的位置
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsTableCell.CellPosInRow">
+            <summary>
+            在表行中单元格的位置
+            </summary>
+        </member>
+        <member name="M:PrintClass.clsTableCell.CalcTextHeight">
+            <summary>
+            计算文本的高度
+            </summary>
+        </member>
+        <member name="T:PrintClass.clsTableRow">
+            <summary>
+            clsPrintDoc 的摘要说明。
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsTableRow.RowNo">
+            <summary>
+            行号
+            </summary>
+        </member>
+        <member name="P:PrintClass.clsTableRow.RowPosInTab">
+            <summary>
+            在表格中行的位置
+            </summary>
+        </member>
+        <member name="M:PrintClass.clsTableRow.#ctor(System.String)">
+            <summary>
+            表行类的构造函数，参数HTML，传递一行单元格的XML数据
+            </summary>
+            <param name="strHTML"></param>
+        </member>
+        <member name="M:PrintClass.clsTableRow.#ctor(System.Collections.ArrayList)">
+            <summary>
+            类构造函数，列表用来初始化表行的单元格列表
+            </summary>
+            <param name="arrList"></param>
+        </member>
+        <member name="M:PrintClass.clsTableRow.setColumnWidth(System.Int32,System.Single)">
+            <summary>
+            设置列宽
+            </summary>
+            <param name="index"></param>
+            <param name="fltValue"></param>
+        </member>
+        <member name="M:PrintClass.clsTableRow.getColumnWidth(System.Int32)">
+            <summary>
+            获取列宽
+            </summary>
+            <param name="index"></param>
+            <returns></returns>
+        </member>
+        <member name="P:PrintClass.clsTableRow.RowHeight">
+            <summary>
+            行高
+            </summary>
+        </member>
+        <member name="M:PrintClass.clsTableRow.setColTitle(System.Int32,System.String)">
+            <summary>
+            设置列标题
+            </summary>
+            <param name="index"></param>
+            <param name="strValue"></param>
+        </member>
+        <member name="M:PrintClass.clsTableRow.getColTitle(System.Int32)">
+            <summary>
+            获取列标题
+            </summary>
+            <param name="index"></param>
+            <param name="strValue"></param>
+        </member>
+        <member name="M:PrintClass.clsTableRow.subDrawGridLine(System.Single)">
+            <summary>
+            画表格水平细线
+            </summary>
+            <param name="P1"></param>
+            <param name="P2"></param>
+        </member>
+        <member name="M:PrintClass.clsTableRow.subDrawGridBoldLine(System.Single)">
+            <summary>
+            画表格水平粗线
+            </summary>
+            <param name="P1"></param>
+            <param name="P2"></param>
+        </member>
+        <member name="M:PrintClass.clsTableRow.subDrawGridVertivalLine(System.Single,System.Single,System.Single)">
+            <summary>
+            画表格垂直细线
+            </summary>
+            <param name="fltStartY">垂直细线的开始Y</param>
+            <param name="fltEndY">垂直细线的结束Y</param>
+            <param name="fltX">垂直细线的水平位置</param>
+        </member>
+        <member name="M:PrintClass.clsTableRow.subDrawGridVertivalLine(System.Single,System.Single)">
+            <summary>
+            画表格所有垂直细线，根据表格的所有格线的水平位置，垂直方向的起止由参数提供
+            </summary>
+            <param name="fltStartY">垂直细线的起始位置</param>
+            <param name="fltEndY">垂直细线的结束位置</param>
+        </member>
+        <member name="M:PrintClass.clsTableRow.subDrawGridVertivalBoldLine(System.Single,System.Single,System.Single)">
+            <summary>
+            画表格垂直粗线
+            </summary>
+            <param name="P1"></param>
+            <param name="P2"></param>
+        </member>
+        <member name="M:PrintClass.clsTableRow.subSetColLeft">
+            <summary>
+            根据表格的绝对左项点的X和每列的列宽来相应设置表格的每条线的的水平位置
+            </summary>
+        </member>
+        <member name="M:PrintClass.clsTableRow.subPrintPage(System.Int32,System.Single,System.String)">
+            <summary>
+            打印页码
+            </summary>
+            <param name="mPage"></param>
+            <param name="fltY"></param>
+            <param name="ss"></param>
+        </member>
+        <member name="M:PrintClass.clsTableRow.AddCell(PrintClass.clsTableCell)">
+            <summary>
+            在表行中添加新的单元格
+            </summary>
+            <param name="objCell"></param>
+        </member>
+        <member name="M:PrintClass.clsTableRow.AddCellAt(PrintClass.clsTableCell,System.Int32)">
+            <summary>
+            在表行中添加新的单元格
+            </summary>
+            <param name="objCell"></param>
+        </member>
+        <member name="M:PrintClass.clsTableRow.Insert(PrintClass.clsTableCell,System.Int32)">
+            <summary>
+            在表行中添加新的单元格
+            </summary>
+            <param name="objCell"></param>
+        </member>
+        <!-- 对于成员“M:PrintClass.clsTableRow.subAccessArrLsttoTabRow(System.Collections.ArrayList)”忽略有格式错误的 XML 注释 -->
+        <member name="M:PrintClass.clsTableRow.subAccessHTMLtoTabRow(System.String)">
+            <summary>
+            根据XML表示的行单元格列表来建立表格的单元格列表
+            </summary>
+            <param name="strHTML"></param>
+        </member>
+        <member name="M:PrintClass.clsTableRow.CalcTextHeight">
+            <summary>
+            计算文本的高度
+            </summary>
+        </member>
+        <member name="M:PrintClass.clsTextCount.GetHeightByText(System.String,System.Int32)">
+            <summary>
+            通过宽度测量文本高度
+            </summary>
+            <param name="text">文本</param>
+            <param name="Textwidth">文本高度</param>
+            <returns></returns>
+        </member>
+        <member name="M:PrintClass.clsTextCount.GetWidthByText(System.String,System.Int32)">
+            <summary>
+            通过宽度测量文本高度
+            </summary>
+            <param name="text">文本</param>
+            <param name="Textwidth">文本高度</param>
+            <returns></returns>
+        </member>
+        <member name="M:PrintClass.clsTextCount.GetWidthByText(System.String)">
+            <summary>
+            通过宽度测量文本高度
+            </summary>
+            <param name="text">文本</param>
+            <param name="Textwidth">文本高度</param>
+            <returns></returns>
+        </member>
+        <member name="T:PrintClass.clsWriteCommand">
+            <summary>
+            Summary description for clsWriteCommand.
+            </summary>
+        </member>
+        <member name="T:PrintClass.clsSysPara1">
+            <summary>
+            clsSysPara 的摘要说明。
+            </summary>
+        </member>
+        <member name="T:com.taishsoft.print.clsDebugBase_Print">
+            <summary>
+            用于处理Debug的底层类
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.print.clsDebugBase_Print.IsUseQueue">
+            <summary>
+            是否使用队列来保存日志
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.print.clsDebugBase_Print.IsDebug">
+            <summary>
+            是否Debug,如果Debug许多函数会记录被调用的情况
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.print.clsDebugBase_Print.TraceLevel">
+            <summary>
+            跟踪等级
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.print.clsDebugBase_Print.LogFile4Debug">
+            <summary>
+            用于Debug的日志文件名
+            </summary>
+        </member>
+        <member name="P:com.taishsoft.print.clsDebugBase_Print.LogDir4Debug">
+            <summary>
+            用于Debug的日志目录
+            </summary>
+        </member>
+        <member name="M:com.taishsoft.print.clsDebugBase_Print.WriteLog(System.String)">
+            <summary>
+            写日志内容
+            </summary>
+            <param name="strLogContent">需要写的内容</param>
+        </member>
+        <member name="M:com.taishsoft.print.clsDebugBase_Print.WriteLogByQueue(System.String)">
+            <summary>
+            写日志内容
+            </summary>
+            <param name="strLogContent">需要写的内容</param>
+        </member>
+    </members>
+</doc>

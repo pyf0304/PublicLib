@@ -1,0 +1,883 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>WebPager</name>
+    </assembly>
+    <members>
+        <member name="T:Hooyee.Utils.ResManager">
+            <summary>
+            资源管理器。
+            </summary>
+        </member>
+        <member name="F:Hooyee.Utils.ResManager._resources">
+            <summary>
+            用来存储资源文件中的文件内容
+            </summary>
+        </member>
+        <member name="M:Hooyee.Utils.ResManager.GetResource(System.String)">
+            <summary>
+            载入资源文件中的所有内容
+            </summary>
+            <param name="filename">资源文件名称</param>
+            <returns>返回 filename 文件中的内容</returns>
+            <remarks>
+            此文件为 Resx 内部使用,仅供 LoadFile 文件调用
+            </remarks>
+        </member>
+        <member name="M:Hooyee.Utils.ResManager.GetResource(System.Type,System.String)">
+            <summary>
+            载入资源文件中的所有内容
+            </summary>
+            <param name="assemblyType">资源所在程序集的某一类型</param>
+            <param name="filename">资源文件名称</param>
+            <returns>返回 filename 文件中的内容</returns>
+            <remarks>
+            此文件为 Resx 内部使用,仅供 LoadFile 文件调用
+            </remarks>
+        </member>
+        <member name="M:Hooyee.Utils.ResManager.GetImage(System.String)">
+            <summary>
+            得到Image文件内容
+            </summary>
+            <param name="filename">文件名</param>
+            <returns></returns>
+        </member>
+        <member name="M:Hooyee.Utils.ResManager.GetIcon(System.String)">
+            <summary>
+            得到Icon文件内容
+            </summary>
+            <param name="filename">文件名</param>
+            <returns></returns>
+        </member>
+        <member name="T:Hooyee.WebControls.AdvDataList">
+            <summary>
+            高级数据列表控件。
+            </summary>
+            <remarks>
+            支持翻页。
+            </remarks>
+            <example>
+            <code>
+            private void Page_Load() {
+            	AdvDataList list = new AdvDataList();
+            	list.AfterPageChanged += new DataGridPageChangedEventHandler(OnPageChanged);
+            }
+            
+            private void OnPageChanged(object sender, DataGridPageChangedEventArgs e) {
+            	AdvDataList list = sender as AdvDataList;
+            	string wkSql = "select * from Customers";
+            	list.DataSource = SqlScope.FillDataTable( wkSql, "Customers", list.PagerInfo.PageIndex, list.PagerInfo.PageSize );
+            	list.DataBind();
+            }
+            </code>
+            </example>
+        </member>
+        <member name="T:Hooyee.WebControls.IDataPagerContainer">
+            <summary>
+            翻页控件的容器对象的公共支持接口。
+            </summary>
+            <remarks>
+            如果某个控件希望成为翻页控件的容器，则必须实现该接口。<BR/>
+            该接口包括数据翻页信息（ <see cref="P:Hooyee.WebControls.IDataPagerContainer.PagerInfo"/> ）。请在 <see cref="M:Hooyee.WebControls.IDataPagerContainer.ChangePageIndex(System.Int32)"/> 方法内实现改变当前页面索引时，容器类所需要进行的操作，例如改变容器状态、触发 <see cref="E:Hooyee.WebControls.IDataPagerContainer.AfterPageChanged"/> 事件。 <B>AfterPageChanged</B> 事件一般发生在页面索引被修改以后。该事件留给容器外界来处理翻页。
+            </remarks>
+            <version>
+            20050118	Kriss
+            20050121	Kriss	PagerClass, DataPager, PagerInfo
+            </version>
+        </member>
+        <member name="M:Hooyee.WebControls.IDataPagerContainer.ChangePageIndex(System.Int32)">
+            <summary>
+            改变页面索引。
+            </summary>
+            <param name="newIndex">新的页面索引</param>
+            <event cref="E:Hooyee.WebControls.IDataPagerContainer.AfterPageChanged">当进行翻页时触发，进行绑顶数据</event>
+            <note>一般需要在该方法内触发 <B>AfterPageChanged</B> 事件。</note>
+        </member>
+        <member name="P:Hooyee.WebControls.IDataPagerContainer.PagerInfo">
+            <summary>
+            获得或设置数据翻页信息。
+            </summary>
+        </member>
+        <member name="P:Hooyee.WebControls.IDataPagerContainer.DataPager">
+            <summary>
+            获得数据翻页对象。
+            </summary>
+        </member>
+        <member name="P:Hooyee.WebControls.IDataPagerContainer.PagerClass">
+            <summary>
+            获取或设置翻页控件名称。
+            </summary>
+        </member>
+        <member name="P:Hooyee.WebControls.IDataPagerContainer.BaseDir">
+            <summary>
+            获得或设置基本路径。
+            </summary>
+            <remarks>
+            基本路径是指该控件所用到的各种资源的基本相对路径。
+            </remarks>
+        </member>
+        <member name="P:Hooyee.WebControls.IDataPagerContainer.PageApplyType">
+            <summary>
+            获得或设置使用哪种方式进行 Web 翻页。
+            </summary>
+        </member>
+        <member name="P:Hooyee.WebControls.IDataPagerContainer.PageSize">
+            <summary>
+            在单页上显示的项数。
+            </summary>
+        </member>
+        <member name="E:Hooyee.WebControls.IDataPagerContainer.AfterPageChanged">
+            <summary>
+            当进行翻页时触发，一般进行数据绑定。
+            </summary>
+            <remarks>
+            该事件一般发生在页面索引被修改以后，留给容器外界来处理翻页。<BR/>
+            <note>请不要在该事件处理方法中再次调用 <B>ChangePageIndex</B> 方法。这将可能造成死循环。</note>
+            </remarks>
+        </member>
+        <member name="M:Hooyee.WebControls.AdvDataList.OnLoad(System.EventArgs)">
+            <summary>
+            重写 <see cref="M:System.Web.UI.Control.OnLoad(System.EventArgs)"/> 方法。
+            </summary>
+            <param name="e">包含事件数据的 <see cref="T:System.EventArgs"/> 对象。</param>
+        </member>
+        <member name="M:Hooyee.WebControls.AdvDataList.ChangePageIndex(System.Int32)">
+            <summary>
+            改变页面索引。
+            </summary>
+            <param name="newIndex">新的页面索引</param>
+            <event cref="E:Hooyee.WebControls.AdvDataList.AfterPageChanged">当进行翻页时触发，进行绑顶数据</event>
+        </member>
+        <member name="M:Hooyee.WebControls.AdvDataList.CreateDataPager">
+            <summary>
+            创建翻页控件
+            </summary>
+            <returns>翻页控件</returns>
+        </member>
+        <member name="P:Hooyee.WebControls.AdvDataList.AllowPaging">
+            <summary>
+            设置是否允许翻页。
+            </summary>
+        </member>
+        <member name="P:Hooyee.WebControls.AdvDataList.PageSize">
+            <summary>
+            在单页上显示的项数。
+            </summary>
+        </member>
+        <member name="P:Hooyee.WebControls.AdvDataList.PagerInfo">
+            <summary>
+            获得或设置数据翻页信息。
+            </summary>
+        </member>
+        <member name="P:Hooyee.WebControls.AdvDataList.DataPager">
+            <summary>
+            获得数据翻页对象。
+            </summary>
+        </member>
+        <member name="P:Hooyee.WebControls.AdvDataList.BaseDir">
+            <summary>
+            获得或设置基本路径。
+            </summary>
+            <remarks>
+            基本路径是指该控件所用到的各种资源的基本相对路径。
+            </remarks>
+        </member>
+        <member name="P:Hooyee.WebControls.AdvDataList.PageApplyType">
+            <summary>
+            获得或设置使用哪种方式进行 Web 翻页。
+            </summary>
+        </member>
+        <member name="P:Hooyee.WebControls.AdvDataList.PagerClass">
+            <summary>
+            获取或设置翻页控件名称。
+            </summary>
+        </member>
+        <member name="E:Hooyee.WebControls.AdvDataList.AfterPageChanged">
+            <summary>
+            当进行翻页时触发，一般进行数据绑定。
+            </summary>
+            <remarks>
+            该事件一般发生在页面索引被修改以后，留给容器外界来处理翻页。<BR/>
+            <note>请不要在该事件处理方法中再次调用 <B>ChangePageIndex</B> 方法。这将可能造成死循环。</note>
+            </remarks>
+        </member>
+        <member name="T:Hooyee.WebControls.PreNextListJumpPager">
+            <summary>
+            前页后页以及列表跳转翻页控件。
+            </summary>
+            <version>
+            20040827	Kriss
+            20050119	Kriss	Instance It
+            </version>
+        </member>
+        <member name="T:Hooyee.WebControls.DataPagerBase">
+            <summary>
+            用于实现数据翻页功能的用户控件的公共抽象基类。
+            </summary>
+            <remarks>
+            请使用 <see cref="M:Hooyee.WebControls.DataPagerBase.AcceptContainer(Hooyee.WebControls.IDataPagerContainer)"/> 方法为该控件指定容器。然后在容器中调用 <see cref="M:Hooyee.WebControls.DataPagerBase.Render"/> 方法来呈现内容。也可以使用默认的容器（<see cref="T:Hooyee.WebControls.DataPagerContainer"/>）来独立呈现该翻页控件。<BR/>
+            翻页控件可以通过访问 <see cref="P:Hooyee.WebControls.DataPagerBase.Container"/> 属性访问其容器。也可以通过 <see cref="P:Hooyee.WebControls.DataPagerBase.PagerInfo">Container.PagerInfo</see> 访问容器的分页信息。
+            </remarks>
+            <exception cref="T:Hooyee.WebControls.MissingDataPagerContainerException">未指定数据翻页控件的容器类时所触发的错误。</exception>
+            <example>
+            为了实现 Url 翻页方式，容器类必须在其 OnLoad 事件写入以下代码。
+            <code>
+            protected override void OnLoad( EventArgs e ) {
+            	if ( PageApplyType == PageApplyType.ByUrl ) {
+            		PagerInfo.WebSupport.ApplyPageUrl( Page );
+            		ChangePageIndex( PagerInfo.WebSupport.UrlPageIndex );
+            	}
+            	base.OnLoad( e );
+            }
+            </code>
+            容器类在改变页面索引时，必须同时改变分页信息的索引。
+            <code>
+            public void ChangePageIndex( int newIndex ) {
+            	pagerInfo.PageIndex = newIndex;
+            }
+            </code>
+            </example>
+            <version>
+            20040827	Kriss
+            20050119	Kriss	Update Interface and Content
+            </version>
+        </member>
+        <member name="T:Hooyee.WebControls.IDataPager">
+            <summary>
+            实现数据翻页功能的用户控件的公共接口。
+            </summary>
+            <remarks>
+            如果某个用户控件希望能够作为翻页子控件加入到某个容器，则必须实现该接口，以保证其可以被加载到实现 <see cref="T:Hooyee.WebControls.IDataPagerContainer"/> 接口的容器控件（使用 <see cref="M:Hooyee.WebControls.IDataPager.AcceptContainer(Hooyee.WebControls.IDataPagerContainer)"/> 方法）。<BR/>
+            翻页控件可以通过访问 <see cref="P:Hooyee.WebControls.IDataPager.Container"/> 属性访问其容器。也可以通过 <see cref="T:Hooyee.Utils.PagerInfo">Container.PagerInfo</see> 访问容器的分页信息。
+            </remarks>
+        </member>
+        <member name="M:Hooyee.WebControls.IDataPager.AcceptContainer(Hooyee.WebControls.IDataPagerContainer)">
+            <summary>
+            接受翻页控件容器。
+            </summary>
+            <remarks>
+            指定翻页控件的容器对象。如果要将翻页控件呈现到容器中，请调用 <see cref="M:Hooyee.WebControls.IDataPager.Render"/> 方法。
+            </remarks>
+            <param name="continer">翻页控件容器</param>
+        </member>
+        <member name="M:Hooyee.WebControls.IDataPager.Render">
+            <summary>
+            呈现控件内容。
+            </summary>
+        </member>
+        <member name="M:Hooyee.WebControls.IDataPager.Render(System.Web.UI.Control)">
+            <summary>
+            呈现控件内容。
+            </summary>
+            <param name="control">包含翻页控件的控件对象。</param>
+        </member>
+        <member name="P:Hooyee.WebControls.IDataPager.Container">
+            <summary>
+            翻页控件容器。
+            </summary>
+        </member>
+        <member name="P:Hooyee.WebControls.IDataPager.PageApplyType">
+            <summary>
+            获得或设置使用哪种方式进行 Web 翻页。
+            </summary>
+        </member>
+        <member name="M:Hooyee.WebControls.DataPagerBase.#ctor">
+            <summary>
+            默认构造函数
+            </summary>
+        </member>
+        <member name="M:Hooyee.WebControls.DataPagerBase.OnPageLinkClick(System.Object,System.EventArgs)">
+            <summary>
+            在跳转页面时所触发的事件
+            </summary>
+            <param name="sender"></param>
+            <param name="e"></param>
+        </member>
+        <member name="M:Hooyee.WebControls.DataPagerBase.CreateGotoPageLink(System.String,System.Int32,System.String)">
+            <summary>
+            创建跳转页面按钮
+            </summary>
+            <param name="caption"></param>
+            <param name="newIndex"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Hooyee.WebControls.DataPagerBase.GetSpace(System.Int32)">
+            <summary>
+            获得指定数量的空格
+            </summary>
+            <param name="num"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Hooyee.WebControls.DataPagerBase.Render">
+            <summary>
+            呈现控件内容。
+            </summary>
+        </member>
+        <member name="M:Hooyee.WebControls.DataPagerBase.Render(System.Web.UI.Control)">
+            <summary>
+            呈现控件内容。
+            </summary>
+            <param name="control">包含翻页控件的控件对象。</param>
+        </member>
+        <member name="M:Hooyee.WebControls.DataPagerBase.AcceptContainer(Hooyee.WebControls.IDataPagerContainer)">
+            <summary>
+            接受翻页控件容器。
+            </summary>
+            <remarks>
+            指定翻页控件的容器对象。如果要将翻页控件呈现到容器中，请调用 <see cref="M:Hooyee.WebControls.DataPagerBase.Render"/> 方法。
+            </remarks>
+            <param name="container">翻页控件容器</param>
+        </member>
+        <member name="P:Hooyee.WebControls.DataPagerBase.HasContainer">
+            <summary>
+            是否含有容器。
+            </summary>
+        </member>
+        <member name="P:Hooyee.WebControls.DataPagerBase.Container">
+            <summary>
+            翻页控件容器。
+            </summary>
+            <exception cref="T:Hooyee.WebControls.MissingDataPagerContainerException">未指定数据翻页控件的容器类时所触发的错误。</exception>
+        </member>
+        <member name="P:Hooyee.WebControls.DataPagerBase.PagerInfo">
+            <summary>
+            获得数据翻页对象。
+            </summary>
+        </member>
+        <member name="P:Hooyee.WebControls.DataPagerBase.BaseDir">
+            <summary>
+            获得基本路径。
+            </summary>
+            <remarks>
+            基本路径是指该控件所用到的各种资源的基本相对路径。
+            </remarks>
+        </member>
+        <member name="P:Hooyee.WebControls.DataPagerBase.PageApplyType">
+            <summary>
+            获得或设置使用哪种方式进行 Web 翻页。
+            </summary>
+        </member>
+        <member name="M:Hooyee.WebControls.PreNextListJumpPager.#ctor">
+            <summary>
+            初始化 PreNextListJumpPager 类的新实例。
+            </summary>
+        </member>
+        <member name="M:Hooyee.WebControls.PreNextListJumpPager.Render(System.Web.UI.Control)">
+            <summary>
+            呈现控件内容。
+            </summary>
+            <param name="control">包含翻页控件的控件对象。</param>
+        </member>
+        <member name="T:Hooyee.WebControls.PageApplyType">
+            <summary>
+            Web 翻页方式。
+            </summary>
+        </member>
+        <member name="F:Hooyee.WebControls.PageApplyType.PostBack">
+            <summary>
+            利用回馈事件。
+            </summary>
+            <remarks>
+            使用控件自身的回发事件进行翻页。例如 LinkButton.Click。
+            </remarks>
+        </member>
+        <member name="F:Hooyee.WebControls.PageApplyType.ByUrl">
+            <summary>
+            利用URL。
+            </summary>
+            <remarks>
+            通过 Url 访问分页数据。例如 DataPager.aspx?page=1。
+            </remarks>
+        </member>
+        <member name="T:Hooyee.WebControls.DataPagerContainer">
+            <summary>
+            通用的数据翻页控件的容器类。
+            </summary>
+            <remarks>
+            该类可以作为翻页控件独立使用时的默认容器。该容器本身没有外观。
+            </remarks>
+        </member>
+        <member name="M:Hooyee.WebControls.DataPagerContainer.#ctor">
+            <summary>
+            初始化 DataPagerContainer 类的新实例。
+            </summary>
+        </member>
+        <member name="M:Hooyee.WebControls.DataPagerContainer.#ctor(Hooyee.Utils.PagerInfo)">
+            <summary>
+            使用指定的分页信息初始化 DataPagerContainer 类的新实例。
+            </summary>
+            <param name="pagerInfo">分页信息</param>
+        </member>
+        <member name="M:Hooyee.WebControls.DataPagerContainer.OnLoad(System.EventArgs)">
+            <summary>
+            重写 <see cref="M:System.Web.UI.Control.OnLoad(System.EventArgs)"/> 方法。
+            </summary>
+            <param name="e">包含事件数据的 <see cref="T:System.EventArgs"/> 对象。</param>
+        </member>
+        <member name="M:Hooyee.WebControls.DataPagerContainer.CreateDataPager">
+            <summary>
+            创建翻页控件
+            </summary>
+            <returns>翻页控件</returns>
+        </member>
+        <member name="M:Hooyee.WebControls.DataPagerContainer.ChangePageIndex(System.Int32)">
+            <summary>
+            改变页面索引。
+            </summary>
+            <param name="newIndex">新的页面索引</param>
+        </member>
+        <member name="P:Hooyee.WebControls.DataPagerContainer.PageApplyType">
+            <summary>
+            获得或设置使用哪种方式进行 Web 翻页。
+            </summary>
+        </member>
+        <member name="P:Hooyee.WebControls.DataPagerContainer.PageSize">
+            <summary>
+            在单页上显示的项数。
+            </summary>
+        </member>
+        <member name="P:Hooyee.WebControls.DataPagerContainer.PagerClass">
+            <summary>
+            获取或设置翻页控件名称。
+            </summary>
+        </member>
+        <member name="P:Hooyee.WebControls.DataPagerContainer.PagerInfo">
+            <summary>
+            获得或设置数据翻页对象。
+            </summary>
+        </member>
+        <member name="P:Hooyee.WebControls.DataPagerContainer.BaseDir">
+            <summary>
+            获得或设置基本路径。
+            </summary>
+            <remarks>
+            基本路径是指该控件所用到的各种资源的基本相对路径。
+            </remarks>
+        </member>
+        <member name="P:Hooyee.WebControls.DataPagerContainer.DataPager">
+            <summary>
+            获得数据翻页对象。
+            </summary>
+        </member>
+        <member name="E:Hooyee.WebControls.DataPagerContainer.AfterPageChanged">
+            <summary>
+            当进行翻页时触发，一般进行数据绑定。
+            </summary>
+            <remarks>
+            该事件一般发生在页面索引被修改以后，留给容器外界来处理翻页。<BR/>
+            <note>请不要在该事件处理方法中再次调用 <B>ChangePageIndex</B> 方法。这将可能造成死循环。</note>
+            </remarks>
+        </member>
+        <member name="T:Hooyee.WebControls.MissingDataPagerContainerException">
+            <summary>
+            未指定数据翻页控件的容器类时所触发的错误。
+            </summary>
+            <version>
+            20050120	Kriss
+            </version>
+        </member>
+        <member name="M:Hooyee.WebControls.MissingDataPagerContainerException.#ctor">
+            <summary>
+            初始化新的 MissingDataPagerContainerException 实例。
+            </summary>
+        </member>
+        <member name="T:Hooyee.WebControls.DataPagerFactory">
+            <summary>
+            用于创建翻页控件的工厂类。
+            </summary>
+            <version>
+            20050121	Kriss
+            </version>
+        </member>
+        <member name="M:Hooyee.WebControls.DataPagerFactory.CreateDataPager(System.String)">
+            <summary>
+            根据翻页控件名称创建翻页控件的实例。
+            </summary>
+            <param name="pagerName">翻页控件名称</param>
+            <returns>翻页控件的实例</returns>
+        </member>
+        <member name="T:Hooyee.WebControls.SimplePager">
+            <summary>
+            翻页控件。演示用。
+            </summary>
+        </member>
+        <member name="M:Hooyee.WebControls.SimplePager.Render(System.Web.UI.Control)">
+            <summary>
+            呈现控件内容。
+            </summary>
+            <param name="control">包含翻页控件的控件对象。</param>
+        </member>
+        <member name="T:Hooyee.Utils.NameObjectCollection">
+            <summary>
+            命名的对象集合。
+            </summary>
+            <remarks>
+            <see cref="T:System.Collections.Specialized.NameObjectCollectionBase"/> 的一个具体实现。
+            </remarks>
+        </member>
+        <member name="T:Hooyee.WebControls.AdvDataGrid">
+            <summary>
+            高级数据表格控件。
+            </summary>
+            <remarks>
+            支持自定义翻页子控件。支持定制 CSS 。支持单行和双行的动态交错效果。
+            </remarks>
+            <example>
+            <code>
+            private void Page_Load() {
+            	AdvDataGrid grid = new AdvDataGrid();
+            	grid.AfterPageChanged += new DataGridPageChangedEventHandler(OnPageChanged);
+            }
+            
+            private void OnPageChanged(object sender, DataGridPageChangedEventArgs e) {
+            	AdvDataGrid grid = sender as AdvDataGrid;
+            	string wkSql = "select * from Customers";
+            	grid.DataSource = SqlScope.FillDataTable( wkSql, "Customers", grid.PagerInfo.PageIndex, grid.PageSize );
+            	grid.DataBind();
+            }
+            </code>
+            </example>
+        </member>
+        <member name="M:Hooyee.WebControls.AdvDataGrid.#ctor">
+            <summary>
+            初始化 AdvDataGrid 类的新实例。
+            </summary>
+        </member>
+        <member name="M:Hooyee.WebControls.AdvDataGrid.ChangePageIndex(System.Int32)">
+            <summary>
+            改变页面索引。
+            </summary>
+            <param name="newIndex">新的页面索引</param>
+            <event cref="E:Hooyee.WebControls.AdvDataGrid.AfterPageChanged">当进行翻页时触发，进行绑顶数据</event>
+        </member>
+        <member name="M:Hooyee.WebControls.AdvDataGrid.OnLoad(System.EventArgs)">
+            <summary>
+            重写 <see cref="M:System.Web.UI.Control.OnLoad(System.EventArgs)"/> 方法。
+            </summary>
+            <param name="e">包含事件数据的 <see cref="T:System.EventArgs"/> 对象。</param>
+        </member>
+        <member name="M:Hooyee.WebControls.AdvDataGrid.CreateDataPager">
+            <summary>
+            创建翻页控件
+            </summary>
+            <returns>翻页控件</returns>
+        </member>
+        <member name="P:Hooyee.WebControls.AdvDataGrid.PageSize">
+            <summary>
+            要在 <see cref="T:System.Web.UI.WebControls.DataGrid"/> 控件的单页上显示的项数。默认值为 10。
+            </summary>
+        </member>
+        <member name="P:Hooyee.WebControls.AdvDataGrid.VirtualItemCount">
+            <summary>
+            在使用自定义分页时 <see cref="T:System.Web.UI.WebControls.DataGrid"/> 控件中的实际项数。
+            </summary>
+        </member>
+        <member name="P:Hooyee.WebControls.AdvDataGrid.BaseDir">
+            <summary>
+            获得或设置基本路径。
+            </summary>
+            <remarks>
+            基本路径是指该控件所用到的各种资源的基本相对路径。
+            </remarks>
+        </member>
+        <member name="P:Hooyee.WebControls.AdvDataGrid.StyleGroup">
+            <summary>
+            CSS样式组
+            </summary>
+        </member>
+        <member name="P:Hooyee.WebControls.AdvDataGrid.PageApplyType">
+            <summary>
+            获得或设置使用哪种方式进行 Web 翻页。
+            </summary>
+        </member>
+        <member name="P:Hooyee.WebControls.AdvDataGrid.PagerClass">
+            <summary>
+            获取或设置翻页控件名称。
+            </summary>
+        </member>
+        <member name="P:Hooyee.WebControls.AdvDataGrid.StyleEnabled">
+            <summary>
+            是否使用 CSS 式样
+            </summary>
+        </member>
+        <member name="P:Hooyee.WebControls.AdvDataGrid.SelectionEffect">
+            <summary>
+            是否使用选择列动态效果
+            </summary>
+        </member>
+        <member name="E:Hooyee.WebControls.AdvDataGrid.AfterPageChanged">
+            <summary>
+            当进行翻页时触发，一般进行数据绑定。
+            </summary>
+            <remarks>
+            该事件一般发生在页面索引被修改以后，留给容器外界来处理翻页。<BR/>
+            <note>请不要在该事件处理方法中再次调用 <B>ChangePageIndex</B> 方法。这将可能造成死循环。</note>
+            </remarks>
+        </member>
+        <member name="P:Hooyee.WebControls.AdvDataGrid.DataPager">
+            <summary>
+            获得数据翻页对象。
+            </summary>
+        </member>
+        <member name="P:Hooyee.WebControls.AdvDataGrid.PagerInfo">
+            <summary>
+            获得或设置数据翻页信息。
+            </summary>
+        </member>
+        <member name="T:Hooyee.Utils.PagerInfo">
+            <summary>
+            封装数据分页信息。
+            </summary>
+            <remarks>
+            该类封装了与数据分页相关的信息和操作，可以支持Web与非Web环境。共有三个公共可写属性，分别是 <see cref="P:Hooyee.Utils.PagerInfo.PageIndex">PageIndex</see> 、 <see cref="P:Hooyee.Utils.PagerInfo.PageSize">PageSize</see> 、 <see cref="P:Hooyee.Utils.PagerInfo.ItemCount">ItemCount</see> 。通过 <B>PageSize</B> 指定每页可显示的记录数。通过 <B>ItemCount</B> 指定需要分页的所有记录的总数。此后便可通过 <B>PageIndex</B> 属性修改当前页面的索引。其余各项翻页信息将自动根据以上三个属性计算出来。<BR/>
+            默认情况，以上三个属性的改变都将自动导致所有信息的重新计算。通过 <see cref="P:Hooyee.Utils.PagerInfo.AutoCompute">AutoCompute</see> 属性可以设置是否启动自动计算。也可调用 <see cref="M:Hooyee.Utils.PagerInfo.Compute">Compute</see> 方法来计算分页信息。<BR/>
+            在 Web 环境中，可以通过 <see cref="P:Hooyee.Utils.PagerInfo.WebSupport">WebSupport</see> 对象获得翻页支持。如果提供 ViewState ，则可以利用它来持久化 PageIndex 、 PageSize 、ItemCount 属性。
+            </remarks>
+            <example>
+            <code>
+            public static void Main() {
+            	PagerInfo pagerInfo = new PagerInfo();
+            	pagerInfo.PageSize = 10;
+            	pagerInfo.ItemCount = 225;
+            
+            	pagerInfo.PageIndex = 1;
+            	PrintTable( GetPagedData( pagerInfo ); 
+            	Console.WriteLine();
+            	
+            	pagerInfo.PageIndex = 2;
+            	PrintTable( GetPagedData( pagerInfo );
+            }
+            
+            private static void PrintTable( DataTable table ) {
+            	foreach( DataRow row in table.Rows ) {
+            		Console.WriteLine( row["Name"].ToString() );
+            	}
+            }
+            
+            private static DataTable GetPagedData( PagerInfo pagerInfo ) {
+            	return SqlScope.FillDataTable( "select * from Customers", "Customers", pagerInfo.ItemStart, pagerInfo.PageSize );
+            }
+            </code>
+            </example>
+            <version>
+            20031225	Kriss
+            20050118	Kriss	Refactory and Add PagerWebSupport
+            </version>
+        </member>
+        <member name="M:Hooyee.Utils.PagerInfo.#ctor">
+            <summary>
+            初始化 <see cref="T:Hooyee.Utils.PagerInfo">PagerInfo</see> 类的新实例。
+            </summary>
+        </member>
+        <member name="M:Hooyee.Utils.PagerInfo.#ctor(System.Boolean)">
+            <summary>
+            初始化 <see cref="T:Hooyee.Utils.PagerInfo">PagerInfo</see> 类的新实例。并指定是否自动计算分页。
+            </summary>
+            <param name="autoCompute">是否自动计算分页</param>
+        </member>
+        <member name="M:Hooyee.Utils.PagerInfo.#ctor(System.Web.UI.StateBag)">
+            <summary>
+            使用指定的 ViewState 初始化 <see cref="T:Hooyee.Utils.PagerInfo">PagerInfo</see> 类的新实例。针对Web环境。
+            </summary>
+            <param name="viewState">Web环境中所使用的ViewState</param>
+        </member>
+        <member name="M:Hooyee.Utils.PagerInfo.Compute">
+            <summary>
+            计算分页信息
+            </summary>
+        </member>
+        <member name="M:Hooyee.Utils.PagerInfo.CheckIndex(System.Int32)">
+            <summary>
+            检查索引范围
+            </summary>
+            <param name="pageIndex"></param>
+            <returns></returns>
+        </member>
+        <member name="P:Hooyee.Utils.PagerInfo.AutoCompute">
+            <summary>
+            获取或设置是否自动计算分页信息。
+            </summary>
+            <version>
+            20040704	Kriss
+            </version>
+        </member>
+        <member name="P:Hooyee.Utils.PagerInfo.WebSupport">
+            <summary>
+            获取分页信息的Web环境支持对象。
+            </summary>
+            <version>
+            20050119	Kriss
+            </version>
+        </member>
+        <member name="P:Hooyee.Utils.PagerInfo.IsWebContext">
+            <summary>
+            是否是Web环境
+            </summary>
+            <version>
+            20050118	Kriss
+            </version>
+        </member>
+        <member name="P:Hooyee.Utils.PagerInfo.PageSize">
+            <summary>
+            获取或设置每页显示的记录数。
+            </summary>
+        </member>
+        <member name="P:Hooyee.Utils.PagerInfo.PageCount">
+            <summary>
+            获取所有要分页的记录需要的总页数。
+            </summary>
+            <mark>
+            注意由于很多翻页信息都需要根据 PageCount 计算，同时如果在 Web 环境，从 ViewState 取出旧的翻页信息后，虽然 PageIndex, PageSize, ItemCount 没有变，但由于 PagerInfo 已经是新实例，而数值未变，故不会进行计算。这样的 PageCount 会默认置零。所以 PageCount 必须是动态计算。
+            </mark>
+        </member>
+        <member name="P:Hooyee.Utils.PagerInfo.PagesRemain">
+            <summary>
+            获取当前页之后未显示的页的总数。
+            </summary>
+        </member>
+        <member name="P:Hooyee.Utils.PagerInfo.PageItemCount">
+            <summary>
+            当前页记录数
+            </summary>
+        </member>
+        <member name="P:Hooyee.Utils.PagerInfo.ItemCount">
+            <summary>
+            获取或设置需要分页的所有记录的总数。
+            </summary>
+        </member>
+        <member name="P:Hooyee.Utils.PagerInfo.ItemStart">
+            <summary>
+            获取当前页记录的开始位置。
+            </summary>
+        </member>
+        <member name="P:Hooyee.Utils.PagerInfo.ItemEnd">
+            <summary>
+            获取当前页记录的结束位置。
+            </summary>
+        </member>
+        <member name="P:Hooyee.Utils.PagerInfo.ItemsRemain">
+            <summary>
+            获取在当前页之后剩余记录的项数。
+            </summary>
+        </member>
+        <member name="P:Hooyee.Utils.PagerInfo.PageIndex">
+            <summary>
+            获取或设置当前页面的索引。
+            </summary>
+        </member>
+        <member name="P:Hooyee.Utils.PagerInfo.PreIndex">
+            <summary>
+            获得上一页索引。
+            </summary>
+        </member>
+        <member name="P:Hooyee.Utils.PagerInfo.NextIndex">
+            <summary>
+            获得下一页索引。
+            </summary>
+        </member>
+        <member name="P:Hooyee.Utils.PagerInfo.FirstIndex">
+            <summary>
+            获得第一页索引。
+            </summary>
+        </member>
+        <member name="P:Hooyee.Utils.PagerInfo.LastIndex">
+            <summary>
+            获得最后一页索引。
+            </summary>
+        </member>
+        <member name="T:Hooyee.Utils.PagerInfo.PagerWebSupport">
+            <summary>
+            <see cref="T:Hooyee.Utils.PagerInfo">数据分页信息</see> 的 Web 支持类。
+            </summary>
+            <remarks>
+            该类主要提供 Web 环境中，利用 Url 方式进行数据分页的支持。<BR/>
+            在使用该类的属性和方法前，必须先调用 <see cref="M:Hooyee.Utils.PagerInfo.PagerWebSupport.ApplyPageUrl(System.Web.UI.Page)">ApplyPageUrl</see> 方法取得页面的 Url 信息。通过 <see cref="P:Hooyee.Utils.PagerInfo.PagerWebSupport.UrlPageIndex">UrlPageIndex</see> 属性可以获得 Url 中的当前页面索引。通过 <see cref="M:Hooyee.Utils.PagerInfo.PagerWebSupport.GetPagingUrl(System.Int32)">GetPagingUrl</see> 方法可以为新的索引页面获得 Url 地址。
+            </remarks>
+            <example>
+            <code>
+            以下代码展示从 Url 中获得当前页面索引。
+            PagerInfo pagerInfo = new PagerInfo();
+            pagerInfo.WebSupport.ApplyPageUrl( this.Page );
+            this.ChangePageIndex( pagerInfo.WebSupport.UrlPageIndex );
+            </code>
+            
+            以下代码展示获得新的页面索引的 Url 地址。
+            <code>
+            PagerInfo pagerInfo = new PagerInfo();
+            pagerInfo.WebSupport.ApplyPageUrl( this.Page );
+            string newUrl = pagerInfo.WebSupport.GetPagingUrl( 2 );
+            Response.Redirect( newUrl );
+            </code>
+            </example>
+            <version>
+            20050118	Kriss
+            </version>
+        </member>
+        <member name="M:Hooyee.Utils.PagerInfo.PagerWebSupport.ApplyPageUrl(System.Web.UI.Page)">
+            <summary>
+            应用Web页面 Url 信息。
+            </summary>
+            <remarks>
+            该方法取得当前页面的 Url 及其参数，通过这些信息才可以生成新的索引页面的 Url 地址。获得 <see cref="P:Hooyee.Utils.PagerInfo.PagerWebSupport.UrlPageIndex">UrlPageIndex</see>属性，或执行 <see cref="M:Hooyee.Utils.PagerInfo.PagerWebSupport.GetPagingUrl(System.Int32)">GetPagingUrl</see> 方法前必须先调用本方法。
+            </remarks>
+            <param name="page">Web页面对象</param>
+        </member>
+        <member name="M:Hooyee.Utils.PagerInfo.PagerWebSupport.GetPagingUrl(System.Int32)">
+            <summary>
+            获取指定页面索引的 Url 翻页路径。
+            </summary>
+            <remarks>
+            执行该方法前必须先通过执行 <see cref="M:Hooyee.Utils.PagerInfo.PagerWebSupport.ApplyPageUrl(System.Web.UI.Page)">ApplyPageUrl</see> 方法获得必要的 Url 信息。
+            </remarks>
+            <param name="newIndex">页面索引</param>
+            <returns> Url 翻页路径</returns>
+        </member>
+        <member name="M:Hooyee.Utils.PagerInfo.PagerWebSupport.BuildUrlString(System.Collections.Specialized.NameValueCollection)">
+            <summary>
+            当使用Url分页方式时，在当前Url上加入分页参数，若该参数存在，则改变其值。
+            </summary>
+            <param name = "col">要加入到新Url中的参数名和值的集合。</param>
+            <returns>分页导航按钮的超链接字符串，包括分页参数。</returns>
+        </member>
+        <member name="P:Hooyee.Utils.PagerInfo.PagerWebSupport.UrlPageIndexName">
+            <summary>
+            获取或设置使用 Url 方式翻页时，页面索引参数的名称。
+            </summary>
+            <remarks>
+            例如某网页通过 Url 访问其分页数据的第2页，其 Url 为：DataPager.aspx?page=1。那么其页面索引参数为 <B>page</B>。
+            </remarks>
+            <value>
+            默认值，"page"
+            </value>
+        </member>
+        <member name="P:Hooyee.Utils.PagerInfo.PagerWebSupport.ViewState">
+            <summary>
+            获取或设置用来持久化翻页信息的Web页面状态视图对象。
+            </summary>
+            <remarks>
+            使用Web页面状态视图保存 <see cref="P:Hooyee.Utils.PagerInfo.PageIndex">PageIndex</see> 、 <see cref="P:Hooyee.Utils.PagerInfo.PageSize">PageSize</see> 、 <see cref="P:Hooyee.Utils.PagerInfo.ItemCount">ItemCount</see> 属性。
+            </remarks>
+        </member>
+        <member name="P:Hooyee.Utils.PagerInfo.PagerWebSupport.UrlPageIndex">
+            <summary>
+            获取 Url 中的当前页面索引。
+            </summary>
+            <remarks>
+            获取本属性前必须先通过执行 <see cref="M:Hooyee.Utils.PagerInfo.PagerWebSupport.ApplyPageUrl(System.Web.UI.Page)">ApplyPageUrl</see> 方法获得必要的 Url 信息。
+            </remarks>
+        </member>
+        <member name="T:Hooyee.WebControls.DataPagerEditor">
+            <summary>
+            翻页控件属性编辑器。
+            </summary>
+            <version>
+            20040827	Kriss
+            </version>
+        </member>
+        <member name="F:Hooyee.WebControls.DataPagerEditor.PAGER_INTERFACE">
+            <summary>
+            翻页子控件公共接口名
+            </summary>
+        </member>
+    </members>
+</doc>

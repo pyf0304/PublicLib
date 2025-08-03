@@ -1,0 +1,20 @@
+    /// <summary>
+    /// 两个ArrayList取交集
+    /// </summary>
+    /// <param name="arr1">ArrayList1</param>
+    /// <param name="arr2">ArrayList2</param>
+    /// <returns>ArrayList</returns>
+    public static ArrayList TwoAggrDiff(ArrayList arr1,ArrayList arr2)
+    {
+        ArrayList arrAggrate = new ArrayList();
+        
+                foreach (object obj1 in arr1)
+                {
+                    if (arr2.Contains(obj1))
+                    {
+                        arrAggrate.Add(obj1);
+                    }
+                }
+            
+        return arrAggrate;
+    }
